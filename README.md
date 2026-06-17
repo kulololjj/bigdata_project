@@ -242,37 +242,6 @@ make test-airflow   # 测试 Airflow
 
 WSL 建议配置 8GB+ 内存（在 `C:\Users\<user>\.wslconfig` 中设置）。
 
----
 
-## FAQ
 
-**Q: 数据会丢吗？**
-A: 不会。Kafka 数据保留 7 天，HDFS/MySQL/Redis/PostgreSQL 全部挂载宿主机 volume，Docker 重启不丢。
 
-**Q: 能接真实数据吗？**
-A: 能。Spark 原生支持 CSV/JSON/Parquet/JDBC/Kafka/Avro/Delta/Iceberg 等格式，改一行代码即可切换数据源。
-
-**Q: 为什么是单节点？**
-A: 学习目的。生产环境将 HDFS 副本数改为 3，加 Kafka 多 Broker，Spark 用 YARN/K8s 集群模式即可。
-
-**Q: 怎么扩展？**
-A: `docker-compose.yml` 中修改 `deploy.replicas` 或增加 worker 节点，Spark 改为 `spark://master:7077` 集群模式。
-
----
-
-## 面试可讲
-
-- **架构设计**：为什么选 Kafka 做缓冲层、Hive 做数仓分层、Redis 做查询加速
-- **数据量**：模拟 100 万条，可扩展到 TB 级（Spark 原生支持分区并行）
-- **踩坑经历**：Docker 网络隔离 → Kafka Dual Listener、Hive Metastore PostgreSQL 迁移、Airflow Scheduler PATH 问题
-- **指标产出**：PV/UV、转化漏斗、留存分析、地域分布、品类排行
-
----
-
-## License
-
-MIT
-
----
-
-🤖 Built with [Claude Code](https://claude.com/claude-code)
