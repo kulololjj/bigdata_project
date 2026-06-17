@@ -362,3 +362,7 @@ FileNotFoundError: [Errno 2] No such file or directory: 'airflow'
 2026-06-17 12:17:00,946 INFO - Adopting or resetting orphaned tasks for active dag runs
 2026-06-17 12:22:01,262 INFO - Adopting or resetting orphaned tasks for active dag runs
 2026-06-17 12:27:01,502 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-06-17 12:32:01,741 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-06-17 12:37:01,870 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-06-17 12:42:01,922 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-06-17 12:47:02,144 INFO - Adopting or resetting orphaned tasks for active dag runs
