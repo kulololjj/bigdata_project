@@ -1,0 +1,240 @@
+[2026-06-17T01:06:58.693+0800] {processor.py:186} INFO - Started process (PID=34121) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-06-17T01:06:58.694+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-06-17T01:06:58.694+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:06:58.694+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-06-17T01:06:58.698+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:06:58.696+0800] {dagbag.py:387} ERROR - Failed to import: /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 164, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 469, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-06-17T01:06:58.698+0800] {processor.py:927} WARNING - No viable dags retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-06-17T01:06:58.725+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.035 seconds
+[2026-06-17T01:15:18.236+0800] {processor.py:186} INFO - Started process (PID=34748) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-06-17T01:15:18.261+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-06-17T01:15:18.262+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:15:18.262+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-06-17T01:15:18.267+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:15:18.266+0800] {dagbag.py:387} ERROR - Failed to import: /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 164, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 469, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-06-17T01:15:18.268+0800] {processor.py:927} WARNING - No viable dags retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-06-17T01:15:18.350+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.121 seconds
+[2026-06-17T01:16:27.316+0800] {processor.py:186} INFO - Started process (PID=35065) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-06-17T01:16:27.340+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-06-17T01:16:27.341+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:16:27.341+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-06-17T01:16:27.344+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:16:27.343+0800] {dagbag.py:387} ERROR - Failed to import: /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 164, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 469, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-06-17T01:16:27.345+0800] {processor.py:927} WARNING - No viable dags retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-06-17T01:16:27.366+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.054 seconds
+[2026-06-17T01:17:27.623+0800] {processor.py:186} INFO - Started process (PID=35265) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-06-17T01:17:27.625+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-06-17T01:17:27.625+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:17:27.625+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-06-17T01:17:27.629+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:17:27.628+0800] {dagbag.py:387} ERROR - Failed to import: /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 164, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 469, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-06-17T01:17:27.630+0800] {processor.py:927} WARNING - No viable dags retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-06-17T01:17:27.651+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.032 seconds
+[2026-06-17T01:18:26.304+0800] {processor.py:186} INFO - Started process (PID=35411) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-06-17T01:18:26.328+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-06-17T01:18:26.330+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:18:26.329+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-06-17T01:18:26.333+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:18:26.332+0800] {dagbag.py:387} ERROR - Failed to import: /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 164, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 469, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-06-17T01:18:26.333+0800] {processor.py:927} WARNING - No viable dags retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-06-17T01:18:26.356+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.056 seconds
+[2026-06-17T01:19:22.182+0800] {processor.py:186} INFO - Started process (PID=35612) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-06-17T01:19:22.186+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-06-17T01:19:22.189+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:19:22.188+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-06-17T01:19:22.194+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:19:22.192+0800] {dagbag.py:387} ERROR - Failed to import: /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 164, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 469, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-06-17T01:19:22.195+0800] {processor.py:927} WARNING - No viable dags retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-06-17T01:19:22.230+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.053 seconds
+[2026-06-17T01:20:28.153+0800] {processor.py:186} INFO - Started process (PID=35775) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-06-17T01:20:28.160+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-06-17T01:20:28.161+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:20:28.161+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-06-17T01:20:28.167+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:20:28.165+0800] {dagbag.py:387} ERROR - Failed to import: /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 164, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 469, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-06-17T01:20:28.168+0800] {processor.py:927} WARNING - No viable dags retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-06-17T01:20:28.200+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.053 seconds
+[2026-06-17T01:21:31.816+0800] {processor.py:186} INFO - Started process (PID=35858) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-06-17T01:21:31.842+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-06-17T01:21:31.843+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:21:31.843+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-06-17T01:21:31.853+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:21:31.849+0800] {dagbag.py:387} ERROR - Failed to import: /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 164, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 469, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-06-17T01:21:31.854+0800] {processor.py:927} WARNING - No viable dags retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-06-17T01:21:31.889+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.086 seconds
+[2026-06-17T01:22:33.635+0800] {processor.py:186} INFO - Started process (PID=35941) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-06-17T01:22:33.660+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-06-17T01:22:33.661+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:22:33.661+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-06-17T01:22:33.665+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:22:33.664+0800] {dagbag.py:387} ERROR - Failed to import: /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 164, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 469, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-06-17T01:22:33.666+0800] {processor.py:927} WARNING - No viable dags retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-06-17T01:22:33.688+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.058 seconds
+[2026-06-17T01:23:31.784+0800] {processor.py:186} INFO - Started process (PID=36024) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-06-17T01:23:31.786+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-06-17T01:23:31.795+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:23:31.787+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-06-17T01:23:31.801+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:23:31.798+0800] {dagbag.py:387} ERROR - Failed to import: /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 164, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 469, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-06-17T01:23:31.801+0800] {processor.py:927} WARNING - No viable dags retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-06-17T01:23:31.901+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.123 seconds
+[2026-06-17T01:24:30.192+0800] {processor.py:186} INFO - Started process (PID=36105) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-06-17T01:24:30.217+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-06-17T01:24:30.219+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:24:30.218+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-06-17T01:24:30.224+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:24:30.222+0800] {dagbag.py:387} ERROR - Failed to import: /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 164, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 469, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-06-17T01:24:30.225+0800] {processor.py:927} WARNING - No viable dags retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-06-17T01:24:30.259+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.073 seconds
+[2026-06-17T01:25:32.363+0800] {processor.py:186} INFO - Started process (PID=36186) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-06-17T01:25:32.365+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-06-17T01:25:32.367+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:25:32.366+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-06-17T01:25:32.373+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:25:32.370+0800] {dagbag.py:387} ERROR - Failed to import: /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 164, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 469, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-06-17T01:25:32.374+0800] {processor.py:927} WARNING - No viable dags retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-06-17T01:25:32.404+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.047 seconds

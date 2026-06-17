@@ -1,0 +1,120 @@
+[2026-06-17T01:06:28.155+0800] {processor.py:186} INFO - Started process (PID=34050) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:06:28.156+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-06-17T01:06:28.157+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:06:28.157+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:06:28.187+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:06:28.187+0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T01:06:28.192+0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:06:28.279+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:06:28.279+0800] {override.py:1930} INFO - Created Permission View: can read on DAG:example_python_operator
+[2026-06-17T01:06:28.290+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:06:28.290+0800] {override.py:1930} INFO - Created Permission View: can edit on DAG:example_python_operator
+[2026-06-17T01:06:28.302+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:06:28.302+0800] {override.py:1930} INFO - Created Permission View: can delete on DAG:example_python_operator
+[2026-06-17T01:06:28.322+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:06:28.322+0800] {override.py:1930} INFO - Created Permission View: can read on DAG Run:example_python_operator
+[2026-06-17T01:06:28.330+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:06:28.330+0800] {override.py:1930} INFO - Created Permission View: menu access on DAG Run:example_python_operator
+[2026-06-17T01:06:28.340+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:06:28.340+0800] {override.py:1930} INFO - Created Permission View: can delete on DAG Run:example_python_operator
+[2026-06-17T01:06:28.350+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:06:28.349+0800] {override.py:1930} INFO - Created Permission View: can create on DAG Run:example_python_operator
+[2026-06-17T01:06:28.350+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:06:28.350+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T01:06:28.358+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:06:28.358+0800] {dag.py:3262} INFO - Creating ORM DAG for example_python_operator
+[2026-06-17T01:06:28.358+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:06:28.358+0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-06-17T01:06:28.376+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py took 0.225 seconds
+[2026-06-17T01:14:51.335+0800] {processor.py:186} INFO - Started process (PID=34719) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:14:51.360+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-06-17T01:14:51.361+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:14:51.361+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:14:51.398+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:14:51.398+0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T01:14:51.402+0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:14:51.421+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:14:51.421+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T01:14:51.429+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:14:51.429+0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-06-17T01:14:51.451+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py took 0.121 seconds
+[2026-06-17T01:15:58.803+0800] {processor.py:186} INFO - Started process (PID=34940) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:15:58.827+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-06-17T01:15:58.828+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:15:58.828+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:15:58.873+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:15:58.873+0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T01:15:58.875+0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:15:58.888+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:15:58.888+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T01:15:58.898+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:15:58.898+0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-06-17T01:15:58.921+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py took 0.122 seconds
+[2026-06-17T01:16:35.553+0800] {processor.py:186} INFO - Started process (PID=35115) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:16:35.559+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-06-17T01:16:35.560+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:16:35.560+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:16:35.589+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:16:35.588+0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T01:16:35.590+0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:16:35.603+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:16:35.603+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T01:16:35.612+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:16:35.612+0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-06-17T01:16:35.632+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py took 0.083 seconds
+[2026-06-17T01:17:34.503+0800] {processor.py:186} INFO - Started process (PID=35272) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:17:34.530+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-06-17T01:17:34.532+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:17:34.531+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:17:34.597+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:17:34.597+0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T01:17:34.599+0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:17:34.611+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:17:34.611+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T01:17:34.619+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:17:34.619+0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-06-17T01:17:34.639+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py took 0.142 seconds
+[2026-06-17T01:18:32.583+0800] {processor.py:186} INFO - Started process (PID=35420) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:18:32.585+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-06-17T01:18:32.587+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:18:32.586+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:18:32.698+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:18:32.698+0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T01:18:32.701+0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:18:32.723+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:18:32.723+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T01:18:32.737+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:18:32.737+0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-06-17T01:18:32.795+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py took 0.218 seconds
+[2026-06-17T01:19:27.341+0800] {processor.py:186} INFO - Started process (PID=35617) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:19:27.367+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-06-17T01:19:27.368+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:19:27.368+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:19:27.463+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:19:27.462+0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T01:19:27.466+0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:19:27.483+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:19:27.483+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T01:19:27.497+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:19:27.496+0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-06-17T01:19:27.534+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py took 0.198 seconds
+[2026-06-17T01:20:01.240+0800] {processor.py:186} INFO - Started process (PID=35747) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:20:01.242+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-06-17T01:20:01.243+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:20:01.243+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:20:01.572+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:20:01.571+0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T01:20:01.573+0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:20:01.587+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:20:01.587+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T01:20:01.599+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:20:01.599+0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-06-17T01:20:01.638+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py took 0.401 seconds
+[2026-06-17T01:20:35.168+0800] {processor.py:186} INFO - Started process (PID=35782) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:20:35.169+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-06-17T01:20:35.170+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:20:35.170+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:20:35.200+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:20:35.200+0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T01:20:35.202+0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:20:35.215+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:20:35.214+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T01:20:35.226+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:20:35.226+0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-06-17T01:20:35.250+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py took 0.087 seconds
+[2026-06-17T01:21:07.418+0800] {processor.py:186} INFO - Started process (PID=35831) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:21:07.421+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-06-17T01:21:07.422+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:21:07.422+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:21:07.512+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:21:07.511+0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T01:21:07.515+0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:21:07.532+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:21:07.532+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T01:21:07.546+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:21:07.546+0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-06-17T01:21:07.604+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py took 0.192 seconds
+[2026-06-17T01:22:08.880+0800] {processor.py:186} INFO - Started process (PID=35916) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:22:08.904+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-06-17T01:22:08.906+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:22:08.905+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:22:09.004+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:22:09.003+0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T01:22:09.006+0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:22:09.023+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:22:09.023+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T01:22:09.036+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:22:09.036+0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-06-17T01:22:09.090+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py took 0.217 seconds
+[2026-06-17T01:23:08.597+0800] {processor.py:186} INFO - Started process (PID=35999) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:23:08.599+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-06-17T01:23:08.601+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:23:08.600+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:23:08.726+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:23:08.725+0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T01:23:08.728+0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:23:08.755+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:23:08.754+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T01:23:08.768+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:23:08.768+0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-06-17T01:23:08.801+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py took 0.209 seconds
+[2026-06-17T01:24:07.123+0800] {processor.py:186} INFO - Started process (PID=36080) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:24:07.149+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-06-17T01:24:07.150+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:24:07.150+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:24:07.226+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:24:07.226+0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T01:24:07.230+0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:24:07.251+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:24:07.250+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T01:24:07.269+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:24:07.269+0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-06-17T01:24:07.304+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py took 0.186 seconds
+[2026-06-17T01:25:07.674+0800] {processor.py:186} INFO - Started process (PID=36159) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:25:07.698+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-06-17T01:25:07.700+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:25:07.699+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:25:07.799+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:25:07.799+0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T01:25:07.802+0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py
+[2026-06-17T01:25:07.819+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:25:07.819+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T01:25:07.831+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:25:07.831+0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-06-17T01:25:07.861+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_python_operator.py took 0.193 seconds

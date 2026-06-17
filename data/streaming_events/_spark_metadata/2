@@ -1,0 +1,5 @@
+v1
+{"path":"file:///home/kulolo/bigdata-project/data/streaming_events/event_date=2026-06-17/part-00000-d7181637-e7ea-4ecf-860e-2e8466158a4c.c000.snappy.parquet","size":36368,"isDir":false,"modificationTime":1781627840622,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///home/kulolo/bigdata-project/data/streaming_events/event_date=2026-06-18/part-00000-673cffe3-cdeb-4f7e-aa3f-0a13c7a0519b.c000.snappy.parquet","size":5023,"isDir":false,"modificationTime":1781627840638,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///home/kulolo/bigdata-project/data/streaming_events/event_date=2026-06-17/part-00001-20afbf3f-8099-4908-9719-6c8ec16ddf16.c000.snappy.parquet","size":39039,"isDir":false,"modificationTime":1781627840618,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///home/kulolo/bigdata-project/data/streaming_events/event_date=2026-06-18/part-00001-6ef4080f-77e8-40cd-ba6d-82c813193636.c000.snappy.parquet","size":4172,"isDir":false,"modificationTime":1781627840638,"blockReplication":1,"blockSize":33554432,"action":"add"}

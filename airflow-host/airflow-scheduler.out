@@ -1,0 +1,875 @@
+  ____________       _____________
+ ____    |__( )_________  __/__  /________      __
+____  /| |_  /__  ___/_  /_ __  /_  __ \_ | /| / /
+___  ___ |  / _  /   _  __/ _  / / /_/ /_ |/ |/ /
+ _/_/  |_/_/  /_/    /_/    /_/  \____/____/|__/
+[2026-06-17T01:14:47.053+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T01:14:47.057+0800] {executor_loader.py:258} INFO - Loaded executor: SequentialExecutor
+[2026-06-17T01:14:47.095+0800] {scheduler_job_runner.py:950} INFO - Starting the scheduler
+[2026-06-17T01:14:47.096+0800] {scheduler_job_runner.py:957} INFO - Processing each file at most -1 times
+[2026-06-17T01:14:47.100+0800] {manager.py:174} INFO - Launched DagFileProcessorManager with pid: 34696
+[2026-06-17T01:14:47.101+0800] {scheduler_job_runner.py:1949} INFO - Adopting or resetting orphaned tasks for active dag runs
+[2026-06-17T01:14:47.103+0800] {settings.py:63} INFO - Configured default timezone UTC
+[2026-06-17T01:14:47.120+0800] {scheduler_job_runner.py:2012} INFO - Reset the following 1 orphaned TaskInstances:
+	<TaskInstance: ecommerce_etl_pipeline.generate_data scheduled__2026-06-16T16:00:00+00:00 [queued]>
+[2026-06-17T01:14:47.124+0800] {manager.py:406} WARNING - Because we cannot use more than 1 thread (parsing_processes = 2) when using sqlite. So we set parallelism to 1.
+[2026-06-17T01:14:47.331+0800] {scheduler_job_runner.py:435} INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.generate_data scheduled__2026-06-16T16:00:00+00:00 [scheduled]>
+[2026-06-17T01:14:47.332+0800] {scheduler_job_runner.py:507} INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+[2026-06-17T01:14:47.332+0800] {scheduler_job_runner.py:646} INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.generate_data scheduled__2026-06-16T16:00:00+00:00 [scheduled]>
+[2026-06-17T01:14:47.333+0800] {scheduler_job_runner.py:748} INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.generate_data scheduled__2026-06-16T16:00:00+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+[2026-06-17T01:14:47.333+0800] {scheduler_job_runner.py:692} INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='generate_data', run_id='scheduled__2026-06-16T16:00:00+00:00', try_number=2, map_index=-1) to SequentialExecutor with priority 5 and queue default
+[2026-06-17T01:14:47.334+0800] {base_executor.py:169} INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'generate_data', 'scheduled__2026-06-16T16:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T01:14:47.344+0800] {sequential_executor.py:84} INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'generate_data', 'scheduled__2026-06-16T16:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T01:14:48.196+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T01:14:48.203+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T01:14:48.297+0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T01:14:48.465+0800] {example_kubernetes_executor.py:39} WARNING - The example_kubernetes_executor example DAG requires the kubernetes provider. Please install it with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T01:14:48.538+0800] {tutorial_taskflow_api_virtualenv.py:29} WARNING - The tutorial_taskflow_api_virtualenv example DAG requires virtualenv, please install it.
+[2026-06-17T01:14:48.583+0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T01:14:48.586+0800] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-06-17T01:14:48.586+0800] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T01:14:48.596+0800] {dagbag.py:387} ERROR - Failed to import: /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 164, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 469, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-06-17T01:14:48.600+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T01:14:48.618+0800] {task_command.py:467} INFO - Running <TaskInstance: ecommerce_etl_pipeline.generate_data scheduled__2026-06-16T16:00:00+00:00 [queued]> on host LAPTOP-LM30PIHT.localdomain
+[2026-06-17T01:14:49.192+0800] {scheduler_job_runner.py:776} INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='generate_data', run_id='scheduled__2026-06-16T16:00:00+00:00', try_number=2, map_index=-1)
+[2026-06-17T01:14:49.197+0800] {scheduler_job_runner.py:813} INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=generate_data, run_id=scheduled__2026-06-16T16:00:00+00:00, map_index=-1, run_start_date=2026-06-16 17:14:48.673248+00:00, run_end_date=2026-06-16 17:14:48.822814+00:00, run_duration=0.149566, state=success, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=2, max_tries=1, job_id=3, pool=default_pool, queue=default, priority_weight=5, operator=BashOperator, queued_dttm=2026-06-16 17:14:47.332687+00:00, queued_by_job_id=2, pid=34705
+[2026-06-17T01:14:49.347+0800] {scheduler_job_runner.py:435} INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-16T16:00:00+00:00 [scheduled]>
+[2026-06-17T01:14:49.347+0800] {scheduler_job_runner.py:507} INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+[2026-06-17T01:14:49.347+0800] {scheduler_job_runner.py:646} INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-16T16:00:00+00:00 [scheduled]>
+[2026-06-17T01:14:49.348+0800] {scheduler_job_runner.py:748} INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-16T16:00:00+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+[2026-06-17T01:14:49.348+0800] {scheduler_job_runner.py:692} INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='scheduled__2026-06-16T16:00:00+00:00', try_number=1, map_index=-1) to SequentialExecutor with priority 4 and queue default
+[2026-06-17T01:14:49.349+0800] {base_executor.py:169} INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'scheduled__2026-06-16T16:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T01:14:49.358+0800] {sequential_executor.py:84} INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'scheduled__2026-06-16T16:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T01:14:50.222+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T01:14:50.227+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T01:14:50.307+0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T01:14:50.507+0800] {example_kubernetes_executor.py:39} WARNING - The example_kubernetes_executor example DAG requires the kubernetes provider. Please install it with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T01:14:50.609+0800] {tutorial_taskflow_api_virtualenv.py:29} WARNING - The tutorial_taskflow_api_virtualenv example DAG requires virtualenv, please install it.
+[2026-06-17T01:14:50.662+0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T01:14:50.664+0800] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-06-17T01:14:50.665+0800] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T01:14:50.678+0800] {dagbag.py:387} ERROR - Failed to import: /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 164, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 469, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-06-17T01:14:50.685+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T01:14:50.718+0800] {task_command.py:467} INFO - Running <TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-16T16:00:00+00:00 [queued]> on host LAPTOP-LM30PIHT.localdomain
+[2026-06-17T01:14:51.308+0800] {scheduler_job_runner.py:776} INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='scheduled__2026-06-16T16:00:00+00:00', try_number=1, map_index=-1)
+[2026-06-17T01:14:51.310+0800] {scheduler_job_runner.py:813} INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=spark_batch_analysis, run_id=scheduled__2026-06-16T16:00:00+00:00, map_index=-1, run_start_date=2026-06-16 17:14:50.759511+00:00, run_end_date=2026-06-16 17:14:50.893017+00:00, run_duration=0.133506, state=up_for_retry, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=1, max_tries=1, job_id=4, pool=default_pool, queue=default, priority_weight=4, operator=PythonOperator, queued_dttm=2026-06-16 17:14:49.347881+00:00, queued_by_job_id=2, pid=34714
+[2026-06-17T01:15:52.773+0800] {scheduler_job_runner.py:435} INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-16T16:00:00+00:00 [scheduled]>
+[2026-06-17T01:15:52.773+0800] {scheduler_job_runner.py:507} INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+[2026-06-17T01:15:52.774+0800] {scheduler_job_runner.py:646} INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-16T16:00:00+00:00 [scheduled]>
+[2026-06-17T01:15:52.774+0800] {scheduler_job_runner.py:748} INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-16T16:00:00+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+[2026-06-17T01:15:52.775+0800] {scheduler_job_runner.py:692} INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='scheduled__2026-06-16T16:00:00+00:00', try_number=2, map_index=-1) to SequentialExecutor with priority 4 and queue default
+[2026-06-17T01:15:52.775+0800] {base_executor.py:169} INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'scheduled__2026-06-16T16:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T01:15:52.785+0800] {sequential_executor.py:84} INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'scheduled__2026-06-16T16:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T01:15:53.573+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T01:15:53.579+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T01:15:53.633+0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T01:15:53.793+0800] {example_kubernetes_executor.py:39} WARNING - The example_kubernetes_executor example DAG requires the kubernetes provider. Please install it with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T01:15:53.867+0800] {tutorial_taskflow_api_virtualenv.py:29} WARNING - The tutorial_taskflow_api_virtualenv example DAG requires virtualenv, please install it.
+[2026-06-17T01:15:53.907+0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T01:15:53.910+0800] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-06-17T01:15:53.910+0800] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T01:15:53.919+0800] {dagbag.py:387} ERROR - Failed to import: /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 164, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 469, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-06-17T01:15:53.925+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T01:15:53.945+0800] {task_command.py:467} INFO - Running <TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-16T16:00:00+00:00 [queued]> on host LAPTOP-LM30PIHT.localdomain
+[2026-06-17T01:15:54.471+0800] {scheduler_job_runner.py:776} INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='scheduled__2026-06-16T16:00:00+00:00', try_number=2, map_index=-1)
+[2026-06-17T01:15:54.474+0800] {scheduler_job_runner.py:813} INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=spark_batch_analysis, run_id=scheduled__2026-06-16T16:00:00+00:00, map_index=-1, run_start_date=2026-06-16 17:15:53.994346+00:00, run_end_date=2026-06-16 17:15:54.100244+00:00, run_duration=0.105898, state=failed, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=2, max_tries=1, job_id=5, pool=default_pool, queue=default, priority_weight=4, operator=PythonOperator, queued_dttm=2026-06-16 17:15:52.774281+00:00, queued_by_job_id=2, pid=34929
+[2026-06-17T01:15:55.765+0800] {scheduler_job_runner.py:435} INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.data_quality_check scheduled__2026-06-16T16:00:00+00:00 [scheduled]>
+[2026-06-17T01:15:55.765+0800] {scheduler_job_runner.py:507} INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+[2026-06-17T01:15:55.766+0800] {scheduler_job_runner.py:646} INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.data_quality_check scheduled__2026-06-16T16:00:00+00:00 [scheduled]>
+[2026-06-17T01:15:55.766+0800] {scheduler_job_runner.py:748} INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.data_quality_check scheduled__2026-06-16T16:00:00+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+[2026-06-17T01:15:55.767+0800] {scheduler_job_runner.py:692} INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='data_quality_check', run_id='scheduled__2026-06-16T16:00:00+00:00', try_number=1, map_index=-1) to SequentialExecutor with priority 1 and queue default
+[2026-06-17T01:15:55.767+0800] {base_executor.py:169} INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'data_quality_check', 'scheduled__2026-06-16T16:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T01:15:55.776+0800] {sequential_executor.py:84} INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'data_quality_check', 'scheduled__2026-06-16T16:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T01:15:56.597+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T01:15:56.603+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T01:15:56.687+0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T01:15:56.866+0800] {example_kubernetes_executor.py:39} WARNING - The example_kubernetes_executor example DAG requires the kubernetes provider. Please install it with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T01:15:56.957+0800] {tutorial_taskflow_api_virtualenv.py:29} WARNING - The tutorial_taskflow_api_virtualenv example DAG requires virtualenv, please install it.
+[2026-06-17T01:15:57.008+0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T01:15:57.011+0800] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-06-17T01:15:57.012+0800] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T01:15:57.021+0800] {dagbag.py:387} ERROR - Failed to import: /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 164, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 469, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-06-17T01:15:57.025+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T01:15:57.044+0800] {task_command.py:467} INFO - Running <TaskInstance: ecommerce_etl_pipeline.data_quality_check scheduled__2026-06-16T16:00:00+00:00 [queued]> on host LAPTOP-LM30PIHT.localdomain
+[2026-06-17T01:15:57.623+0800] {scheduler_job_runner.py:776} INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='data_quality_check', run_id='scheduled__2026-06-16T16:00:00+00:00', try_number=1, map_index=-1)
+[2026-06-17T01:15:57.625+0800] {scheduler_job_runner.py:813} INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=data_quality_check, run_id=scheduled__2026-06-16T16:00:00+00:00, map_index=-1, run_start_date=2026-06-16 17:15:57.074966+00:00, run_end_date=2026-06-16 17:15:57.201661+00:00, run_duration=0.126695, state=success, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=1, max_tries=1, job_id=6, pool=default_pool, queue=default, priority_weight=1, operator=PythonOperator, queued_dttm=2026-06-16 17:15:55.766428+00:00, queued_by_job_id=2, pid=34936
+[2026-06-17T01:15:57.763+0800] {dagrun.py:854} INFO - Marking run <DagRun ecommerce_etl_pipeline @ 2026-06-16 16:00:00+00:00: scheduled__2026-06-16T16:00:00+00:00, state:running, queued_at: 2026-06-16 17:07:02.493995+00:00. externally triggered: False> successful
+Dag run in success state
+Dag run start:2026-06-16 17:07:02.521893+00:00 end:2026-06-16 17:15:57.763482+00:00
+[2026-06-17T01:15:57.763+0800] {dagrun.py:905} INFO - DagRun Finished: dag_id=ecommerce_etl_pipeline, execution_date=2026-06-16 16:00:00+00:00, run_id=scheduled__2026-06-16T16:00:00+00:00, run_start_date=2026-06-16 17:07:02.521893+00:00, run_end_date=2026-06-16 17:15:57.763482+00:00, run_duration=535.241589, state=success, external_trigger=False, run_type=scheduled, data_interval_start=2026-06-16 16:00:00+00:00, data_interval_end=2026-06-16 17:00:00+00:00, dag_hash=58017b42e50a6ccb25b624ce0455248b
+[2026-06-17T01:15:57.765+0800] {scheduler_job_runner.py:1526} INFO - DAG ecommerce_etl_pipeline is at (or above) max_active_runs (1 of 1), not creating any more runs
+Dag run  in running state
+Dag information Queued at: 2026-06-16 17:07:03.732857+00:00 hash info: 58017b42e50a6ccb25b624ce0455248b
+[2026-06-17T01:15:59.034+0800] {scheduler_job_runner.py:435} INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.generate_data manual__2026-06-16T17:07:03+00:00 [scheduled]>
+[2026-06-17T01:15:59.034+0800] {scheduler_job_runner.py:507} INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+[2026-06-17T01:15:59.034+0800] {scheduler_job_runner.py:646} INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.generate_data manual__2026-06-16T17:07:03+00:00 [scheduled]>
+[2026-06-17T01:15:59.035+0800] {scheduler_job_runner.py:748} INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.generate_data manual__2026-06-16T17:07:03+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+[2026-06-17T01:15:59.036+0800] {scheduler_job_runner.py:692} INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='generate_data', run_id='manual__2026-06-16T17:07:03+00:00', try_number=1, map_index=-1) to SequentialExecutor with priority 5 and queue default
+[2026-06-17T01:15:59.036+0800] {base_executor.py:169} INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'generate_data', 'manual__2026-06-16T17:07:03+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T01:15:59.047+0800] {sequential_executor.py:84} INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'generate_data', 'manual__2026-06-16T17:07:03+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T01:15:59.845+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T01:15:59.850+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T01:15:59.909+0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T01:16:00.073+0800] {example_kubernetes_executor.py:39} WARNING - The example_kubernetes_executor example DAG requires the kubernetes provider. Please install it with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T01:16:00.173+0800] {tutorial_taskflow_api_virtualenv.py:29} WARNING - The tutorial_taskflow_api_virtualenv example DAG requires virtualenv, please install it.
+[2026-06-17T01:16:00.259+0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T01:16:00.268+0800] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-06-17T01:16:00.269+0800] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T01:16:00.286+0800] {dagbag.py:387} ERROR - Failed to import: /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 164, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 469, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-06-17T01:16:00.290+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T01:16:00.315+0800] {task_command.py:467} INFO - Running <TaskInstance: ecommerce_etl_pipeline.generate_data manual__2026-06-16T17:07:03+00:00 [queued]> on host LAPTOP-LM30PIHT.localdomain
+[2026-06-17T01:16:00.908+0800] {scheduler_job_runner.py:776} INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='generate_data', run_id='manual__2026-06-16T17:07:03+00:00', try_number=1, map_index=-1)
+[2026-06-17T01:16:00.911+0800] {scheduler_job_runner.py:813} INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=generate_data, run_id=manual__2026-06-16T17:07:03+00:00, map_index=-1, run_start_date=2026-06-16 17:16:00.391235+00:00, run_end_date=2026-06-16 17:16:00.553824+00:00, run_duration=0.162589, state=success, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=1, max_tries=1, job_id=7, pool=default_pool, queue=default, priority_weight=5, operator=BashOperator, queued_dttm=2026-06-16 17:15:59.035097+00:00, queued_by_job_id=2, pid=35005
+[2026-06-17T01:16:01.055+0800] {scheduler_job_runner.py:435} INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis manual__2026-06-16T17:07:03+00:00 [scheduled]>
+[2026-06-17T01:16:01.055+0800] {scheduler_job_runner.py:507} INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+[2026-06-17T01:16:01.056+0800] {scheduler_job_runner.py:646} INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis manual__2026-06-16T17:07:03+00:00 [scheduled]>
+[2026-06-17T01:16:01.056+0800] {scheduler_job_runner.py:748} INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis manual__2026-06-16T17:07:03+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+[2026-06-17T01:16:01.057+0800] {scheduler_job_runner.py:692} INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='manual__2026-06-16T17:07:03+00:00', try_number=1, map_index=-1) to SequentialExecutor with priority 4 and queue default
+[2026-06-17T01:16:01.057+0800] {base_executor.py:169} INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'manual__2026-06-16T17:07:03+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T01:16:01.066+0800] {sequential_executor.py:84} INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'manual__2026-06-16T17:07:03+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T01:16:01.919+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T01:16:01.925+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T01:16:01.993+0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T01:16:02.190+0800] {example_kubernetes_executor.py:39} WARNING - The example_kubernetes_executor example DAG requires the kubernetes provider. Please install it with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T01:16:02.280+0800] {tutorial_taskflow_api_virtualenv.py:29} WARNING - The tutorial_taskflow_api_virtualenv example DAG requires virtualenv, please install it.
+[2026-06-17T01:16:02.331+0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T01:16:02.334+0800] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-06-17T01:16:02.335+0800] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T01:16:02.347+0800] {dagbag.py:387} ERROR - Failed to import: /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 164, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 469, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-06-17T01:16:02.352+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T01:16:02.374+0800] {task_command.py:467} INFO - Running <TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis manual__2026-06-16T17:07:03+00:00 [queued]> on host LAPTOP-LM30PIHT.localdomain
+[2026-06-17T01:16:03.026+0800] {scheduler_job_runner.py:776} INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='manual__2026-06-16T17:07:03+00:00', try_number=1, map_index=-1)
+[2026-06-17T01:16:03.029+0800] {scheduler_job_runner.py:813} INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=spark_batch_analysis, run_id=manual__2026-06-16T17:07:03+00:00, map_index=-1, run_start_date=2026-06-16 17:16:02.449729+00:00, run_end_date=2026-06-16 17:16:02.581591+00:00, run_duration=0.131862, state=up_for_retry, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=1, max_tries=1, job_id=8, pool=default_pool, queue=default, priority_weight=4, operator=PythonOperator, queued_dttm=2026-06-16 17:16:01.056399+00:00, queued_by_job_id=2, pid=35015
+[2026-06-17T01:17:03.100+0800] {scheduler_job_runner.py:435} INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis manual__2026-06-16T17:07:03+00:00 [scheduled]>
+[2026-06-17T01:17:03.101+0800] {scheduler_job_runner.py:507} INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+[2026-06-17T01:17:03.101+0800] {scheduler_job_runner.py:646} INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis manual__2026-06-16T17:07:03+00:00 [scheduled]>
+[2026-06-17T01:17:03.102+0800] {scheduler_job_runner.py:748} INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis manual__2026-06-16T17:07:03+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+[2026-06-17T01:17:03.102+0800] {scheduler_job_runner.py:692} INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='manual__2026-06-16T17:07:03+00:00', try_number=2, map_index=-1) to SequentialExecutor with priority 4 and queue default
+[2026-06-17T01:17:03.102+0800] {base_executor.py:169} INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'manual__2026-06-16T17:07:03+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T01:17:03.114+0800] {sequential_executor.py:84} INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'manual__2026-06-16T17:07:03+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T01:17:03.989+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T01:17:03.996+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T01:17:04.050+0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T01:17:04.219+0800] {example_kubernetes_executor.py:39} WARNING - The example_kubernetes_executor example DAG requires the kubernetes provider. Please install it with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T01:17:04.300+0800] {tutorial_taskflow_api_virtualenv.py:29} WARNING - The tutorial_taskflow_api_virtualenv example DAG requires virtualenv, please install it.
+[2026-06-17T01:17:04.344+0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T01:17:04.347+0800] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-06-17T01:17:04.347+0800] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T01:17:04.359+0800] {dagbag.py:387} ERROR - Failed to import: /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 164, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 469, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-06-17T01:17:04.362+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T01:17:04.380+0800] {task_command.py:467} INFO - Running <TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis manual__2026-06-16T17:07:03+00:00 [queued]> on host LAPTOP-LM30PIHT.localdomain
+[2026-06-17T01:17:04.910+0800] {scheduler_job_runner.py:776} INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='manual__2026-06-16T17:07:03+00:00', try_number=2, map_index=-1)
+[2026-06-17T01:17:04.913+0800] {scheduler_job_runner.py:813} INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=spark_batch_analysis, run_id=manual__2026-06-16T17:07:03+00:00, map_index=-1, run_start_date=2026-06-16 17:17:04.413317+00:00, run_end_date=2026-06-16 17:17:04.538092+00:00, run_duration=0.124775, state=failed, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=2, max_tries=1, job_id=9, pool=default_pool, queue=default, priority_weight=4, operator=PythonOperator, queued_dttm=2026-06-16 17:17:03.101624+00:00, queued_by_job_id=2, pid=35181
+[2026-06-17T01:17:05.446+0800] {scheduler_job_runner.py:435} INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.data_quality_check manual__2026-06-16T17:07:03+00:00 [scheduled]>
+[2026-06-17T01:17:05.446+0800] {scheduler_job_runner.py:507} INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+[2026-06-17T01:17:05.446+0800] {scheduler_job_runner.py:646} INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.data_quality_check manual__2026-06-16T17:07:03+00:00 [scheduled]>
+[2026-06-17T01:17:05.447+0800] {scheduler_job_runner.py:748} INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.data_quality_check manual__2026-06-16T17:07:03+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+[2026-06-17T01:17:05.447+0800] {scheduler_job_runner.py:692} INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='data_quality_check', run_id='manual__2026-06-16T17:07:03+00:00', try_number=1, map_index=-1) to SequentialExecutor with priority 1 and queue default
+[2026-06-17T01:17:05.447+0800] {base_executor.py:169} INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'data_quality_check', 'manual__2026-06-16T17:07:03+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T01:17:05.457+0800] {sequential_executor.py:84} INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'data_quality_check', 'manual__2026-06-16T17:07:03+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T01:17:06.270+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T01:17:06.275+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T01:17:06.344+0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T01:17:06.502+0800] {example_kubernetes_executor.py:39} WARNING - The example_kubernetes_executor example DAG requires the kubernetes provider. Please install it with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T01:17:06.626+0800] {tutorial_taskflow_api_virtualenv.py:29} WARNING - The tutorial_taskflow_api_virtualenv example DAG requires virtualenv, please install it.
+[2026-06-17T01:17:06.674+0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T01:17:06.676+0800] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-06-17T01:17:06.677+0800] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T01:17:06.686+0800] {dagbag.py:387} ERROR - Failed to import: /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 164, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 469, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-06-17T01:17:06.690+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T01:17:06.710+0800] {task_command.py:467} INFO - Running <TaskInstance: ecommerce_etl_pipeline.data_quality_check manual__2026-06-16T17:07:03+00:00 [queued]> on host LAPTOP-LM30PIHT.localdomain
+[2026-06-17T01:17:07.271+0800] {scheduler_job_runner.py:776} INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='data_quality_check', run_id='manual__2026-06-16T17:07:03+00:00', try_number=1, map_index=-1)
+[2026-06-17T01:17:07.273+0800] {scheduler_job_runner.py:813} INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=data_quality_check, run_id=manual__2026-06-16T17:07:03+00:00, map_index=-1, run_start_date=2026-06-16 17:17:06.771461+00:00, run_end_date=2026-06-16 17:17:06.910182+00:00, run_duration=0.138721, state=success, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=1, max_tries=1, job_id=10, pool=default_pool, queue=default, priority_weight=1, operator=PythonOperator, queued_dttm=2026-06-16 17:17:05.446917+00:00, queued_by_job_id=2, pid=35188
+[2026-06-17T01:17:07.437+0800] {dagrun.py:854} INFO - Marking run <DagRun ecommerce_etl_pipeline @ 2026-06-16 17:07:03+00:00: manual__2026-06-16T17:07:03+00:00, state:running, queued_at: 2026-06-16 17:07:03.732857+00:00. externally triggered: True> successful
+Dag run in success state
+Dag run start:2026-06-16 17:15:59.004689+00:00 end:2026-06-16 17:17:07.438155+00:00
+[2026-06-17T01:17:07.438+0800] {dagrun.py:905} INFO - DagRun Finished: dag_id=ecommerce_etl_pipeline, execution_date=2026-06-16 17:07:03+00:00, run_id=manual__2026-06-16T17:07:03+00:00, run_start_date=2026-06-16 17:15:59.004689+00:00, run_end_date=2026-06-16 17:17:07.438155+00:00, run_duration=68.433466, state=success, external_trigger=True, run_type=manual, data_interval_start=2026-06-16 16:00:00+00:00, data_interval_end=2026-06-16 17:00:00+00:00, dag_hash=58017b42e50a6ccb25b624ce0455248b
+[2026-06-17T01:19:47.316+0800] {scheduler_job_runner.py:1949} INFO - Adopting or resetting orphaned tasks for active dag runs
+[2026-06-17T01:24:47.661+0800] {scheduler_job_runner.py:1949} INFO - Adopting or resetting orphaned tasks for active dag runs
+[2026-06-17T02:24:40.732+0800] {scheduler_job_runner.py:1526} INFO - DAG ecommerce_etl_pipeline is at (or above) max_active_runs (1 of 1), not creating any more runs
+Dag run  in running state
+Dag information Queued at: 2026-06-16 18:24:40.717394+00:00 hash info: 58017b42e50a6ccb25b624ce0455248b
+[2026-06-17T02:24:40.816+0800] {scheduler_job_runner.py:435} INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.generate_data scheduled__2026-06-16T17:00:00+00:00 [scheduled]>
+[2026-06-17T02:24:40.816+0800] {scheduler_job_runner.py:507} INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+[2026-06-17T02:24:40.817+0800] {scheduler_job_runner.py:646} INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.generate_data scheduled__2026-06-16T17:00:00+00:00 [scheduled]>
+[2026-06-17T02:24:40.818+0800] {scheduler_job_runner.py:748} INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.generate_data scheduled__2026-06-16T17:00:00+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+[2026-06-17T02:24:40.822+0800] {scheduler_job_runner.py:692} INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='generate_data', run_id='scheduled__2026-06-16T17:00:00+00:00', try_number=1, map_index=-1) to SequentialExecutor with priority 5 and queue default
+[2026-06-17T02:24:40.825+0800] {base_executor.py:169} INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'generate_data', 'scheduled__2026-06-16T17:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T02:24:40.839+0800] {sequential_executor.py:84} INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'generate_data', 'scheduled__2026-06-16T17:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T02:52:27.428+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T02:52:27.437+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T02:52:27.667+0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T02:52:28.080+0800] {example_kubernetes_executor.py:39} WARNING - The example_kubernetes_executor example DAG requires the kubernetes provider. Please install it with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T02:52:28.155+0800] {tutorial_taskflow_api_virtualenv.py:29} WARNING - The tutorial_taskflow_api_virtualenv example DAG requires virtualenv, please install it.
+[2026-06-17T02:52:28.195+0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T02:52:28.198+0800] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-06-17T02:52:28.199+0800] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T02:52:28.229+0800] {dagbag.py:387} ERROR - Failed to import: /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 164, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 469, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-06-17T02:52:28.239+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T02:52:28.283+0800] {task_command.py:467} INFO - Running <TaskInstance: ecommerce_etl_pipeline.generate_data scheduled__2026-06-16T17:00:00+00:00 [queued]> on host LAPTOP-LM30PIHT.localdomain
+[2026-06-17T02:52:28.923+0800] {scheduler_job_runner.py:776} INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='generate_data', run_id='scheduled__2026-06-16T17:00:00+00:00', try_number=1, map_index=-1)
+[2026-06-17T02:52:28.927+0800] {scheduler_job_runner.py:813} INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=generate_data, run_id=scheduled__2026-06-16T17:00:00+00:00, map_index=-1, run_start_date=2026-06-16 18:52:28.348861+00:00, run_end_date=2026-06-16 18:52:28.505829+00:00, run_duration=0.156968, state=success, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=1, max_tries=1, job_id=11, pool=default_pool, queue=default, priority_weight=5, operator=BashOperator, queued_dttm=2026-06-16 18:24:40.817607+00:00, queued_by_job_id=2, pid=36251
+[2026-06-17T02:52:28.954+0800] {job.py:229} INFO - Heartbeat recovered after 5195.87 seconds
+[2026-06-17T02:52:28.963+0800] {manager.py:537} INFO - DAG example_complex is missing and will be deactivated.
+[2026-06-17T02:52:28.966+0800] {manager.py:549} INFO - Deactivated 1 DAGs which are no longer present in file.
+[2026-06-17T02:52:28.972+0800] {manager.py:553} INFO - Deleted DAG example_complex in serialized_dag table
+[2026-06-17T02:52:29.232+0800] {scheduler_job_runner.py:435} INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-16T17:00:00+00:00 [scheduled]>
+[2026-06-17T02:52:29.233+0800] {scheduler_job_runner.py:507} INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+[2026-06-17T02:52:29.233+0800] {scheduler_job_runner.py:646} INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-16T17:00:00+00:00 [scheduled]>
+[2026-06-17T02:52:29.233+0800] {scheduler_job_runner.py:748} INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-16T17:00:00+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+[2026-06-17T02:52:29.234+0800] {scheduler_job_runner.py:692} INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='scheduled__2026-06-16T17:00:00+00:00', try_number=1, map_index=-1) to SequentialExecutor with priority 4 and queue default
+[2026-06-17T02:52:29.234+0800] {base_executor.py:169} INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'scheduled__2026-06-16T17:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T02:52:29.241+0800] {sequential_executor.py:84} INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'scheduled__2026-06-16T17:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T02:52:30.129+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T02:52:30.146+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T06:01:24.736+0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T06:01:25.141+0800] {example_kubernetes_executor.py:39} WARNING - The example_kubernetes_executor example DAG requires the kubernetes provider. Please install it with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T06:01:25.295+0800] {tutorial_taskflow_api_virtualenv.py:29} WARNING - The tutorial_taskflow_api_virtualenv example DAG requires virtualenv, please install it.
+[2026-06-17T06:01:25.347+0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T06:01:25.351+0800] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-06-17T06:01:25.352+0800] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T06:01:25.361+0800] {dagbag.py:387} ERROR - Failed to import: /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 164, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 469, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-06-17T06:01:25.365+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T06:01:25.396+0800] {task_command.py:467} INFO - Running <TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-16T17:00:00+00:00 [queued]> on host LAPTOP-LM30PIHT.localdomain
+[2026-06-17T06:01:25.866+0800] {scheduler_job_runner.py:776} INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='scheduled__2026-06-16T17:00:00+00:00', try_number=1, map_index=-1)
+[2026-06-17T06:01:25.869+0800] {scheduler_job_runner.py:813} INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=spark_batch_analysis, run_id=scheduled__2026-06-16T17:00:00+00:00, map_index=-1, run_start_date=2026-06-16 22:01:25.429434+00:00, run_end_date=2026-06-16 22:01:25.531469+00:00, run_duration=0.102035, state=up_for_retry, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=1, max_tries=1, job_id=12, pool=default_pool, queue=default, priority_weight=4, operator=PythonOperator, queued_dttm=2026-06-16 18:52:29.233473+00:00, queued_by_job_id=2, pid=36262
+[2026-06-17T06:01:25.890+0800] {job.py:229} INFO - Heartbeat recovered after 11336.95 seconds
+[2026-06-17T11:03:17.993+0800] {scheduler_job_runner.py:435} INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-16T17:00:00+00:00 [scheduled]>
+[2026-06-17T11:03:17.997+0800] {scheduler_job_runner.py:507} INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+[2026-06-17T11:03:17.997+0800] {scheduler_job_runner.py:646} INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-16T17:00:00+00:00 [scheduled]>
+[2026-06-17T11:03:17.999+0800] {scheduler_job_runner.py:748} INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-16T17:00:00+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+[2026-06-17T11:03:18.000+0800] {scheduler_job_runner.py:692} INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='scheduled__2026-06-16T17:00:00+00:00', try_number=2, map_index=-1) to SequentialExecutor with priority 4 and queue default
+[2026-06-17T11:03:18.000+0800] {base_executor.py:169} INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'scheduled__2026-06-16T17:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T11:03:18.094+0800] {sequential_executor.py:84} INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'scheduled__2026-06-16T17:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T11:03:20.420+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T11:03:20.432+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:03:20.994+0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T11:03:21.436+0800] {example_kubernetes_executor.py:39} WARNING - The example_kubernetes_executor example DAG requires the kubernetes provider. Please install it with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T11:03:21.791+0800] {tutorial_taskflow_api_virtualenv.py:29} WARNING - The tutorial_taskflow_api_virtualenv example DAG requires virtualenv, please install it.
+[2026-06-17T11:03:21.918+0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T11:03:21.922+0800] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-06-17T11:03:21.923+0800] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T11:03:21.938+0800] {dagbag.py:387} ERROR - Failed to import: /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 164, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 469, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-06-17T11:03:21.945+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T11:03:21.995+0800] {task_command.py:467} INFO - Running <TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-16T17:00:00+00:00 [queued]> on host LAPTOP-LM30PIHT.localdomain
+[2026-06-17T11:03:22.926+0800] {scheduler_job_runner.py:776} INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='scheduled__2026-06-16T17:00:00+00:00', try_number=2, map_index=-1)
+[2026-06-17T11:03:22.931+0800] {scheduler_job_runner.py:813} INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=spark_batch_analysis, run_id=scheduled__2026-06-16T17:00:00+00:00, map_index=-1, run_start_date=2026-06-17 03:03:22.080099+00:00, run_end_date=2026-06-17 03:03:22.277325+00:00, run_duration=0.197226, state=failed, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=2, max_tries=1, job_id=13, pool=default_pool, queue=default, priority_weight=4, operator=PythonOperator, queued_dttm=2026-06-17 03:03:17.998816+00:00, queued_by_job_id=2, pid=36370
+[2026-06-17T11:03:22.954+0800] {job.py:229} INFO - Heartbeat recovered after 18117.07 seconds
+[2026-06-17T11:03:23.865+0800] {scheduler_job_runner.py:435} INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.data_quality_check scheduled__2026-06-16T17:00:00+00:00 [scheduled]>
+[2026-06-17T11:03:23.865+0800] {scheduler_job_runner.py:507} INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+[2026-06-17T11:03:23.865+0800] {scheduler_job_runner.py:646} INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.data_quality_check scheduled__2026-06-16T17:00:00+00:00 [scheduled]>
+[2026-06-17T11:03:23.866+0800] {scheduler_job_runner.py:748} INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.data_quality_check scheduled__2026-06-16T17:00:00+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+[2026-06-17T11:03:23.866+0800] {scheduler_job_runner.py:692} INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='data_quality_check', run_id='scheduled__2026-06-16T17:00:00+00:00', try_number=1, map_index=-1) to SequentialExecutor with priority 1 and queue default
+[2026-06-17T11:03:23.866+0800] {base_executor.py:169} INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'data_quality_check', 'scheduled__2026-06-16T17:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T11:03:23.872+0800] {sequential_executor.py:84} INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'data_quality_check', 'scheduled__2026-06-16T17:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T11:03:24.848+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T11:03:24.854+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:03:24.909+0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T11:03:25.092+0800] {example_kubernetes_executor.py:39} WARNING - The example_kubernetes_executor example DAG requires the kubernetes provider. Please install it with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T11:03:25.171+0800] {tutorial_taskflow_api_virtualenv.py:29} WARNING - The tutorial_taskflow_api_virtualenv example DAG requires virtualenv, please install it.
+[2026-06-17T11:03:25.214+0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T11:03:25.218+0800] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-06-17T11:03:25.218+0800] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T11:03:25.229+0800] {dagbag.py:387} ERROR - Failed to import: /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 164, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 469, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-06-17T11:03:25.235+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T11:03:25.250+0800] {task_command.py:467} INFO - Running <TaskInstance: ecommerce_etl_pipeline.data_quality_check scheduled__2026-06-16T17:00:00+00:00 [queued]> on host LAPTOP-LM30PIHT.localdomain
+[2026-06-17T11:03:25.776+0800] {scheduler_job_runner.py:776} INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='data_quality_check', run_id='scheduled__2026-06-16T17:00:00+00:00', try_number=1, map_index=-1)
+[2026-06-17T11:03:25.778+0800] {scheduler_job_runner.py:813} INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=data_quality_check, run_id=scheduled__2026-06-16T17:00:00+00:00, map_index=-1, run_start_date=2026-06-17 03:03:25.291938+00:00, run_end_date=2026-06-17 03:03:25.434118+00:00, run_duration=0.14218, state=success, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=1, max_tries=1, job_id=14, pool=default_pool, queue=default, priority_weight=1, operator=PythonOperator, queued_dttm=2026-06-17 03:03:23.865984+00:00, queued_by_job_id=2, pid=36379
+[2026-06-17T11:03:25.908+0800] {dagrun.py:854} INFO - Marking run <DagRun ecommerce_etl_pipeline @ 2026-06-16 17:00:00+00:00: scheduled__2026-06-16T17:00:00+00:00, state:running, queued_at: 2026-06-16 18:24:40.717394+00:00. externally triggered: False> successful
+Dag run in success state
+Dag run start:2026-06-16 18:24:40.768637+00:00 end:2026-06-17 03:03:25.908724+00:00
+[2026-06-17T11:03:25.908+0800] {dagrun.py:905} INFO - DagRun Finished: dag_id=ecommerce_etl_pipeline, execution_date=2026-06-16 17:00:00+00:00, run_id=scheduled__2026-06-16T17:00:00+00:00, run_start_date=2026-06-16 18:24:40.768637+00:00, run_end_date=2026-06-17 03:03:25.908724+00:00, run_duration=31125.140087, state=success, external_trigger=False, run_type=scheduled, data_interval_start=2026-06-16 17:00:00+00:00, data_interval_end=2026-06-16 18:00:00+00:00, dag_hash=58017b42e50a6ccb25b624ce0455248b
+[2026-06-17T11:03:25.912+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 02:00:00+00:00, run_after=2026-06-17 03:00:00+00:00
+[2026-06-17T11:03:27.045+0800] {scheduler_job_runner.py:1526} INFO - DAG ecommerce_etl_pipeline is at (or above) max_active_runs (1 of 1), not creating any more runs
+Dag run  in running state
+Dag information Queued at: 2026-06-17 03:03:27.043682+00:00 hash info: 58017b42e50a6ccb25b624ce0455248b
+[2026-06-17T11:03:27.077+0800] {scheduler_job_runner.py:435} INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.generate_data scheduled__2026-06-17T02:00:00+00:00 [scheduled]>
+[2026-06-17T11:03:27.078+0800] {scheduler_job_runner.py:507} INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+[2026-06-17T11:03:27.078+0800] {scheduler_job_runner.py:646} INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.generate_data scheduled__2026-06-17T02:00:00+00:00 [scheduled]>
+[2026-06-17T11:03:27.079+0800] {scheduler_job_runner.py:748} INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.generate_data scheduled__2026-06-17T02:00:00+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+[2026-06-17T11:03:27.079+0800] {scheduler_job_runner.py:692} INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='generate_data', run_id='scheduled__2026-06-17T02:00:00+00:00', try_number=1, map_index=-1) to SequentialExecutor with priority 5 and queue default
+[2026-06-17T11:03:27.080+0800] {base_executor.py:169} INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'generate_data', 'scheduled__2026-06-17T02:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T11:03:27.086+0800] {sequential_executor.py:84} INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'generate_data', 'scheduled__2026-06-17T02:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T11:03:27.789+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T11:03:27.795+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:03:27.839+0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T11:03:27.969+0800] {example_kubernetes_executor.py:39} WARNING - The example_kubernetes_executor example DAG requires the kubernetes provider. Please install it with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T11:03:28.021+0800] {tutorial_taskflow_api_virtualenv.py:29} WARNING - The tutorial_taskflow_api_virtualenv example DAG requires virtualenv, please install it.
+[2026-06-17T11:03:28.052+0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T11:03:28.055+0800] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-06-17T11:03:28.055+0800] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T11:03:28.062+0800] {dagbag.py:387} ERROR - Failed to import: /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 164, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 469, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-06-17T11:03:28.065+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T11:03:28.078+0800] {task_command.py:467} INFO - Running <TaskInstance: ecommerce_etl_pipeline.generate_data scheduled__2026-06-17T02:00:00+00:00 [queued]> on host LAPTOP-LM30PIHT.localdomain
+[2026-06-17T11:03:28.510+0800] {scheduler_job_runner.py:776} INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='generate_data', run_id='scheduled__2026-06-17T02:00:00+00:00', try_number=1, map_index=-1)
+[2026-06-17T11:03:28.512+0800] {scheduler_job_runner.py:813} INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=generate_data, run_id=scheduled__2026-06-17T02:00:00+00:00, map_index=-1, run_start_date=2026-06-17 03:03:28.103767+00:00, run_end_date=2026-06-17 03:03:28.221218+00:00, run_duration=0.117451, state=success, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=1, max_tries=1, job_id=15, pool=default_pool, queue=default, priority_weight=5, operator=BashOperator, queued_dttm=2026-06-17 03:03:27.078877+00:00, queued_by_job_id=2, pid=36385
+[2026-06-17T11:03:28.657+0800] {scheduler_job_runner.py:435} INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-17T02:00:00+00:00 [scheduled]>
+[2026-06-17T11:03:28.657+0800] {scheduler_job_runner.py:507} INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+[2026-06-17T11:03:28.658+0800] {scheduler_job_runner.py:646} INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-17T02:00:00+00:00 [scheduled]>
+[2026-06-17T11:03:28.658+0800] {scheduler_job_runner.py:748} INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-17T02:00:00+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+[2026-06-17T11:03:28.659+0800] {scheduler_job_runner.py:692} INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='scheduled__2026-06-17T02:00:00+00:00', try_number=1, map_index=-1) to SequentialExecutor with priority 4 and queue default
+[2026-06-17T11:03:28.659+0800] {base_executor.py:169} INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'scheduled__2026-06-17T02:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T11:03:28.669+0800] {sequential_executor.py:84} INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'scheduled__2026-06-17T02:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T11:03:29.362+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T11:03:29.367+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:03:29.407+0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T11:03:29.547+0800] {example_kubernetes_executor.py:39} WARNING - The example_kubernetes_executor example DAG requires the kubernetes provider. Please install it with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T11:03:29.599+0800] {tutorial_taskflow_api_virtualenv.py:29} WARNING - The tutorial_taskflow_api_virtualenv example DAG requires virtualenv, please install it.
+[2026-06-17T11:03:29.630+0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T11:03:29.633+0800] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-06-17T11:03:29.633+0800] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T11:03:29.640+0800] {dagbag.py:387} ERROR - Failed to import: /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 164, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 469, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-06-17T11:03:29.643+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T11:03:29.658+0800] {task_command.py:467} INFO - Running <TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-17T02:00:00+00:00 [queued]> on host LAPTOP-LM30PIHT.localdomain
+[2026-06-17T11:03:30.017+0800] {scheduler_job_runner.py:776} INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='scheduled__2026-06-17T02:00:00+00:00', try_number=1, map_index=-1)
+[2026-06-17T11:03:30.019+0800] {scheduler_job_runner.py:813} INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=spark_batch_analysis, run_id=scheduled__2026-06-17T02:00:00+00:00, map_index=-1, run_start_date=2026-06-17 03:03:29.685626+00:00, run_end_date=2026-06-17 03:03:29.767201+00:00, run_duration=0.081575, state=up_for_retry, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=1, max_tries=1, job_id=16, pool=default_pool, queue=default, priority_weight=4, operator=PythonOperator, queued_dttm=2026-06-17 03:03:28.658337+00:00, queued_by_job_id=2, pid=36394
+[2026-06-17T11:04:30.170+0800] {scheduler_job_runner.py:435} INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-17T02:00:00+00:00 [scheduled]>
+[2026-06-17T11:04:30.170+0800] {scheduler_job_runner.py:507} INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+[2026-06-17T11:04:30.170+0800] {scheduler_job_runner.py:646} INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-17T02:00:00+00:00 [scheduled]>
+[2026-06-17T11:04:30.171+0800] {scheduler_job_runner.py:748} INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-17T02:00:00+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+[2026-06-17T11:04:30.171+0800] {scheduler_job_runner.py:692} INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='scheduled__2026-06-17T02:00:00+00:00', try_number=2, map_index=-1) to SequentialExecutor with priority 4 and queue default
+[2026-06-17T11:04:30.171+0800] {base_executor.py:169} INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'scheduled__2026-06-17T02:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T11:04:30.176+0800] {sequential_executor.py:84} INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'scheduled__2026-06-17T02:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T11:04:30.749+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T11:04:30.752+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:04:30.787+0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T11:04:30.899+0800] {example_kubernetes_executor.py:39} WARNING - The example_kubernetes_executor example DAG requires the kubernetes provider. Please install it with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T11:04:30.949+0800] {tutorial_taskflow_api_virtualenv.py:29} WARNING - The tutorial_taskflow_api_virtualenv example DAG requires virtualenv, please install it.
+[2026-06-17T11:04:30.978+0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T11:04:30.981+0800] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-06-17T11:04:30.981+0800] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T11:04:30.988+0800] {dagbag.py:387} ERROR - Failed to import: /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 164, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 469, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-06-17T11:04:30.991+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T11:04:31.002+0800] {task_command.py:467} INFO - Running <TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-17T02:00:00+00:00 [queued]> on host LAPTOP-LM30PIHT.localdomain
+[2026-06-17T11:04:31.338+0800] {scheduler_job_runner.py:776} INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='scheduled__2026-06-17T02:00:00+00:00', try_number=2, map_index=-1)
+[2026-06-17T11:04:31.340+0800] {scheduler_job_runner.py:813} INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=spark_batch_analysis, run_id=scheduled__2026-06-17T02:00:00+00:00, map_index=-1, run_start_date=2026-06-17 03:04:31.026672+00:00, run_end_date=2026-06-17 03:04:31.103647+00:00, run_duration=0.076975, state=failed, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=2, max_tries=1, job_id=17, pool=default_pool, queue=default, priority_weight=4, operator=PythonOperator, queued_dttm=2026-06-17 03:04:30.171187+00:00, queued_by_job_id=2, pid=38487
+[2026-06-17T11:04:32.615+0800] {scheduler_job_runner.py:435} INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.data_quality_check scheduled__2026-06-17T02:00:00+00:00 [scheduled]>
+[2026-06-17T11:04:32.615+0800] {scheduler_job_runner.py:507} INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+[2026-06-17T11:04:32.616+0800] {scheduler_job_runner.py:646} INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.data_quality_check scheduled__2026-06-17T02:00:00+00:00 [scheduled]>
+[2026-06-17T11:04:32.616+0800] {scheduler_job_runner.py:748} INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.data_quality_check scheduled__2026-06-17T02:00:00+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+[2026-06-17T11:04:32.616+0800] {scheduler_job_runner.py:692} INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='data_quality_check', run_id='scheduled__2026-06-17T02:00:00+00:00', try_number=1, map_index=-1) to SequentialExecutor with priority 1 and queue default
+[2026-06-17T11:04:32.617+0800] {base_executor.py:169} INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'data_quality_check', 'scheduled__2026-06-17T02:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T11:04:32.620+0800] {sequential_executor.py:84} INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'data_quality_check', 'scheduled__2026-06-17T02:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T11:04:33.230+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T11:04:33.234+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:04:33.276+0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T11:04:33.393+0800] {example_kubernetes_executor.py:39} WARNING - The example_kubernetes_executor example DAG requires the kubernetes provider. Please install it with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T11:04:33.446+0800] {tutorial_taskflow_api_virtualenv.py:29} WARNING - The tutorial_taskflow_api_virtualenv example DAG requires virtualenv, please install it.
+[2026-06-17T11:04:33.475+0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T11:04:33.478+0800] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-06-17T11:04:33.478+0800] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T11:04:33.485+0800] {dagbag.py:387} ERROR - Failed to import: /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 164, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 469, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-06-17T11:04:33.489+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T11:04:33.504+0800] {task_command.py:467} INFO - Running <TaskInstance: ecommerce_etl_pipeline.data_quality_check scheduled__2026-06-17T02:00:00+00:00 [queued]> on host LAPTOP-LM30PIHT.localdomain
+[2026-06-17T11:04:33.911+0800] {scheduler_job_runner.py:776} INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='data_quality_check', run_id='scheduled__2026-06-17T02:00:00+00:00', try_number=1, map_index=-1)
+[2026-06-17T11:04:33.913+0800] {scheduler_job_runner.py:813} INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=data_quality_check, run_id=scheduled__2026-06-17T02:00:00+00:00, map_index=-1, run_start_date=2026-06-17 03:04:33.531624+00:00, run_end_date=2026-06-17 03:04:33.642727+00:00, run_duration=0.111103, state=success, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=1, max_tries=1, job_id=18, pool=default_pool, queue=default, priority_weight=1, operator=PythonOperator, queued_dttm=2026-06-17 03:04:32.616243+00:00, queued_by_job_id=2, pid=38496
+[2026-06-17T11:04:34.038+0800] {dagrun.py:854} INFO - Marking run <DagRun ecommerce_etl_pipeline @ 2026-06-17 02:00:00+00:00: scheduled__2026-06-17T02:00:00+00:00, state:running, queued_at: 2026-06-17 03:03:27.043682+00:00. externally triggered: False> successful
+Dag run in success state
+Dag run start:2026-06-17 03:03:27.055458+00:00 end:2026-06-17 03:04:34.038591+00:00
+[2026-06-17T11:04:34.038+0800] {dagrun.py:905} INFO - DagRun Finished: dag_id=ecommerce_etl_pipeline, execution_date=2026-06-17 02:00:00+00:00, run_id=scheduled__2026-06-17T02:00:00+00:00, run_start_date=2026-06-17 03:03:27.055458+00:00, run_end_date=2026-06-17 03:04:34.038591+00:00, run_duration=66.983133, state=success, external_trigger=False, run_type=scheduled, data_interval_start=2026-06-17 02:00:00+00:00, data_interval_end=2026-06-17 03:00:00+00:00, dag_hash=58017b42e50a6ccb25b624ce0455248b
+[2026-06-17T11:04:34.040+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:06:58.625+0800] {scheduler_job_runner.py:1949} INFO - Adopting or resetting orphaned tasks for active dag runs
+[2026-06-17T11:11:58.749+0800] {scheduler_job_runner.py:1949} INFO - Adopting or resetting orphaned tasks for active dag runs
+[2026-06-17T11:16:58.874+0800] {scheduler_job_runner.py:1949} INFO - Adopting or resetting orphaned tasks for active dag runs
+[2026-06-17T11:21:59.101+0800] {scheduler_job_runner.py:1949} INFO - Adopting or resetting orphaned tasks for active dag runs
+[2026-06-17T11:26:59.099+0800] {scheduler_job_runner.py:1949} INFO - Adopting or resetting orphaned tasks for active dag runs
+[2026-06-17T11:31:59.302+0800] {scheduler_job_runner.py:1949} INFO - Adopting or resetting orphaned tasks for active dag runs
+[2026-06-17T11:36:59.518+0800] {scheduler_job_runner.py:1949} INFO - Adopting or resetting orphaned tasks for active dag runs
+[2026-06-17T11:41:59.635+0800] {scheduler_job_runner.py:1949} INFO - Adopting or resetting orphaned tasks for active dag runs
+[2026-06-17T11:46:59.750+0800] {scheduler_job_runner.py:1949} INFO - Adopting or resetting orphaned tasks for active dag runs
+[2026-06-17T11:51:59.868+0800] {scheduler_job_runner.py:1949} INFO - Adopting or resetting orphaned tasks for active dag runs
+[2026-06-17T11:57:00.184+0800] {scheduler_job_runner.py:1949} INFO - Adopting or resetting orphaned tasks for active dag runs
+[2026-06-17T12:00:01.526+0800] {scheduler_job_runner.py:1526} INFO - DAG ecommerce_etl_pipeline is at (or above) max_active_runs (1 of 1), not creating any more runs
+Dag run  in running state
+Dag information Queued at: 2026-06-17 04:00:01.519649+00:00 hash info: 58017b42e50a6ccb25b624ce0455248b
+[2026-06-17T12:00:01.625+0800] {scheduler_job_runner.py:435} INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.generate_data scheduled__2026-06-17T03:00:00+00:00 [scheduled]>
+[2026-06-17T12:00:01.626+0800] {scheduler_job_runner.py:507} INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+[2026-06-17T12:00:01.626+0800] {scheduler_job_runner.py:646} INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.generate_data scheduled__2026-06-17T03:00:00+00:00 [scheduled]>
+[2026-06-17T12:00:01.629+0800] {scheduler_job_runner.py:748} INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.generate_data scheduled__2026-06-17T03:00:00+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+[2026-06-17T12:00:01.630+0800] {scheduler_job_runner.py:692} INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='generate_data', run_id='scheduled__2026-06-17T03:00:00+00:00', try_number=1, map_index=-1) to SequentialExecutor with priority 5 and queue default
+[2026-06-17T12:00:01.631+0800] {base_executor.py:169} INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'generate_data', 'scheduled__2026-06-17T03:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T12:00:01.645+0800] {sequential_executor.py:84} INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'generate_data', 'scheduled__2026-06-17T03:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T12:00:03.650+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T12:00:03.658+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:00:03.797+0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T12:00:04.122+0800] {example_kubernetes_executor.py:39} WARNING - The example_kubernetes_executor example DAG requires the kubernetes provider. Please install it with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T12:00:04.385+0800] {tutorial_taskflow_api_virtualenv.py:29} WARNING - The tutorial_taskflow_api_virtualenv example DAG requires virtualenv, please install it.
+[2026-06-17T12:00:04.504+0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T12:00:04.508+0800] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-06-17T12:00:04.509+0800] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T12:00:04.524+0800] {dagbag.py:387} ERROR - Failed to import: /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 164, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 469, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-06-17T12:00:04.530+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T12:00:04.557+0800] {task_command.py:467} INFO - Running <TaskInstance: ecommerce_etl_pipeline.generate_data scheduled__2026-06-17T03:00:00+00:00 [queued]> on host LAPTOP-LM30PIHT.localdomain
+[2026-06-17T12:00:05.528+0800] {scheduler_job_runner.py:776} INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='generate_data', run_id='scheduled__2026-06-17T03:00:00+00:00', try_number=1, map_index=-1)
+[2026-06-17T12:00:05.532+0800] {scheduler_job_runner.py:813} INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=generate_data, run_id=scheduled__2026-06-17T03:00:00+00:00, map_index=-1, run_start_date=2026-06-17 04:00:04.613749+00:00, run_end_date=2026-06-17 04:00:04.914233+00:00, run_duration=0.300484, state=success, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=1, max_tries=1, job_id=19, pool=default_pool, queue=default, priority_weight=5, operator=BashOperator, queued_dttm=2026-06-17 04:00:01.627540+00:00, queued_by_job_id=2, pid=45260
+[2026-06-17T12:00:05.741+0800] {scheduler_job_runner.py:435} INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-17T03:00:00+00:00 [scheduled]>
+[2026-06-17T12:00:05.741+0800] {scheduler_job_runner.py:507} INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+[2026-06-17T12:00:05.741+0800] {scheduler_job_runner.py:646} INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-17T03:00:00+00:00 [scheduled]>
+[2026-06-17T12:00:05.743+0800] {scheduler_job_runner.py:748} INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-17T03:00:00+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+[2026-06-17T12:00:05.743+0800] {scheduler_job_runner.py:692} INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='scheduled__2026-06-17T03:00:00+00:00', try_number=1, map_index=-1) to SequentialExecutor with priority 4 and queue default
+[2026-06-17T12:00:05.743+0800] {base_executor.py:169} INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'scheduled__2026-06-17T03:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T12:00:05.758+0800] {sequential_executor.py:84} INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'scheduled__2026-06-17T03:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T12:00:06.905+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T12:00:06.913+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:00:07.061+0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T12:00:07.376+0800] {example_kubernetes_executor.py:39} WARNING - The example_kubernetes_executor example DAG requires the kubernetes provider. Please install it with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T12:00:07.601+0800] {tutorial_taskflow_api_virtualenv.py:29} WARNING - The tutorial_taskflow_api_virtualenv example DAG requires virtualenv, please install it.
+[2026-06-17T12:00:07.713+0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T12:00:07.717+0800] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-06-17T12:00:07.718+0800] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T12:00:07.736+0800] {dagbag.py:387} ERROR - Failed to import: /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 164, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 469, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-06-17T12:00:07.741+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T12:00:07.770+0800] {task_command.py:467} INFO - Running <TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-17T03:00:00+00:00 [queued]> on host LAPTOP-LM30PIHT.localdomain
+[2026-06-17T12:00:08.477+0800] {scheduler_job_runner.py:776} INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='scheduled__2026-06-17T03:00:00+00:00', try_number=1, map_index=-1)
+[2026-06-17T12:00:08.481+0800] {scheduler_job_runner.py:813} INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=spark_batch_analysis, run_id=scheduled__2026-06-17T03:00:00+00:00, map_index=-1, run_start_date=2026-06-17 04:00:07.825957+00:00, run_end_date=2026-06-17 04:00:08.010852+00:00, run_duration=0.184895, state=up_for_retry, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=1, max_tries=1, job_id=20, pool=default_pool, queue=default, priority_weight=4, operator=PythonOperator, queued_dttm=2026-06-17 04:00:05.742270+00:00, queued_by_job_id=2, pid=45270
+[2026-06-17T12:01:08.049+0800] {scheduler_job_runner.py:435} INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-17T03:00:00+00:00 [scheduled]>
+[2026-06-17T12:01:08.050+0800] {scheduler_job_runner.py:507} INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+[2026-06-17T12:01:08.050+0800] {scheduler_job_runner.py:646} INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-17T03:00:00+00:00 [scheduled]>
+[2026-06-17T12:01:08.051+0800] {scheduler_job_runner.py:748} INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-17T03:00:00+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+[2026-06-17T12:01:08.052+0800] {scheduler_job_runner.py:692} INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='scheduled__2026-06-17T03:00:00+00:00', try_number=2, map_index=-1) to SequentialExecutor with priority 4 and queue default
+[2026-06-17T12:01:08.052+0800] {base_executor.py:169} INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'scheduled__2026-06-17T03:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T12:01:08.067+0800] {sequential_executor.py:84} INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'scheduled__2026-06-17T03:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T12:01:09.457+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T12:01:09.467+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:01:09.597+0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T12:01:09.889+0800] {example_kubernetes_executor.py:39} WARNING - The example_kubernetes_executor example DAG requires the kubernetes provider. Please install it with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T12:01:10.104+0800] {tutorial_taskflow_api_virtualenv.py:29} WARNING - The tutorial_taskflow_api_virtualenv example DAG requires virtualenv, please install it.
+[2026-06-17T12:01:10.218+0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T12:01:10.222+0800] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-06-17T12:01:10.223+0800] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T12:01:10.236+0800] {dagbag.py:387} ERROR - Failed to import: /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 164, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 469, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-06-17T12:01:10.242+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T12:01:10.267+0800] {task_command.py:467} INFO - Running <TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-17T03:00:00+00:00 [queued]> on host LAPTOP-LM30PIHT.localdomain
+[2026-06-17T12:01:11.205+0800] {scheduler_job_runner.py:776} INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='scheduled__2026-06-17T03:00:00+00:00', try_number=2, map_index=-1)
+[2026-06-17T12:01:11.209+0800] {scheduler_job_runner.py:813} INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=spark_batch_analysis, run_id=scheduled__2026-06-17T03:00:00+00:00, map_index=-1, run_start_date=2026-06-17 04:01:10.352379+00:00, run_end_date=2026-06-17 04:01:10.561570+00:00, run_duration=0.209191, state=failed, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=2, max_tries=1, job_id=21, pool=default_pool, queue=default, priority_weight=4, operator=PythonOperator, queued_dttm=2026-06-17 04:01:08.051039+00:00, queued_by_job_id=2, pid=45357
+[2026-06-17T12:01:12.791+0800] {scheduler_job_runner.py:435} INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.data_quality_check scheduled__2026-06-17T03:00:00+00:00 [scheduled]>
+[2026-06-17T12:01:12.791+0800] {scheduler_job_runner.py:507} INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+[2026-06-17T12:01:12.792+0800] {scheduler_job_runner.py:646} INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.data_quality_check scheduled__2026-06-17T03:00:00+00:00 [scheduled]>
+[2026-06-17T12:01:12.793+0800] {scheduler_job_runner.py:748} INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.data_quality_check scheduled__2026-06-17T03:00:00+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+[2026-06-17T12:01:12.794+0800] {scheduler_job_runner.py:692} INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='data_quality_check', run_id='scheduled__2026-06-17T03:00:00+00:00', try_number=1, map_index=-1) to SequentialExecutor with priority 1 and queue default
+[2026-06-17T12:01:12.794+0800] {base_executor.py:169} INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'data_quality_check', 'scheduled__2026-06-17T03:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T12:01:12.807+0800] {sequential_executor.py:84} INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'data_quality_check', 'scheduled__2026-06-17T03:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+[2026-06-17T12:01:14.215+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T12:01:14.224+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:01:14.382+0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T12:01:14.679+0800] {example_kubernetes_executor.py:39} WARNING - The example_kubernetes_executor example DAG requires the kubernetes provider. Please install it with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T12:01:14.912+0800] {tutorial_taskflow_api_virtualenv.py:29} WARNING - The tutorial_taskflow_api_virtualenv example DAG requires virtualenv, please install it.
+[2026-06-17T12:01:15.041+0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-06-17T12:01:15.045+0800] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-06-17T12:01:15.046+0800] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-06-17T12:01:15.064+0800] {dagbag.py:387} ERROR - Failed to import: /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 164, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/upath/core.py", line 469, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-06-17T12:01:15.071+0800] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2026-06-17T12:01:15.100+0800] {task_command.py:467} INFO - Running <TaskInstance: ecommerce_etl_pipeline.data_quality_check scheduled__2026-06-17T03:00:00+00:00 [queued]> on host LAPTOP-LM30PIHT.localdomain
+[2026-06-17T12:01:15.882+0800] {scheduler_job_runner.py:776} INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='data_quality_check', run_id='scheduled__2026-06-17T03:00:00+00:00', try_number=1, map_index=-1)
+[2026-06-17T12:01:15.884+0800] {scheduler_job_runner.py:813} INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=data_quality_check, run_id=scheduled__2026-06-17T03:00:00+00:00, map_index=-1, run_start_date=2026-06-17 04:01:15.193259+00:00, run_end_date=2026-06-17 04:01:15.498741+00:00, run_duration=0.305482, state=success, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=1, max_tries=1, job_id=22, pool=default_pool, queue=default, priority_weight=1, operator=PythonOperator, queued_dttm=2026-06-17 04:01:12.792653+00:00, queued_by_job_id=2, pid=45364
+[2026-06-17T12:01:16.010+0800] {dagrun.py:854} INFO - Marking run <DagRun ecommerce_etl_pipeline @ 2026-06-17 03:00:00+00:00: scheduled__2026-06-17T03:00:00+00:00, state:running, queued_at: 2026-06-17 04:00:01.519649+00:00. externally triggered: False> successful
+Dag run in success state
+Dag run start:2026-06-17 04:00:01.555924+00:00 end:2026-06-17 04:01:16.011615+00:00
+[2026-06-17T12:01:16.011+0800] {dagrun.py:905} INFO - DagRun Finished: dag_id=ecommerce_etl_pipeline, execution_date=2026-06-17 03:00:00+00:00, run_id=scheduled__2026-06-17T03:00:00+00:00, run_start_date=2026-06-17 04:00:01.555924+00:00, run_end_date=2026-06-17 04:01:16.011615+00:00, run_duration=74.455691, state=success, external_trigger=False, run_type=scheduled, data_interval_start=2026-06-17 03:00:00+00:00, data_interval_end=2026-06-17 04:00:00+00:00, dag_hash=58017b42e50a6ccb25b624ce0455248b
+[2026-06-17T12:01:16.015+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 04:00:00+00:00, run_after=2026-06-17 05:00:00+00:00
+[2026-06-17T12:02:00.411+0800] {scheduler_job_runner.py:1949} INFO - Adopting or resetting orphaned tasks for active dag runs
+[2026-06-17T12:07:00.698+0800] {scheduler_job_runner.py:1949} INFO - Adopting or resetting orphaned tasks for active dag runs
+[2026-06-17T12:12:00.817+0800] {scheduler_job_runner.py:1949} INFO - Adopting or resetting orphaned tasks for active dag runs
+[2026-06-17T12:17:00.946+0800] {scheduler_job_runner.py:1949} INFO - Adopting or resetting orphaned tasks for active dag runs
+[2026-06-17T12:22:01.262+0800] {scheduler_job_runner.py:1949} INFO - Adopting or resetting orphaned tasks for active dag runs
+[2026-06-17T12:27:01.502+0800] {scheduler_job_runner.py:1949} INFO - Adopting or resetting orphaned tasks for active dag runs

@@ -1,0 +1,54 @@
+  ____________       _____________
+ ____    |__( )_________  __/__  /________      __
+____  /| |_  /__  ___/_  /_ __  /_  __ \_ | /| / /
+___  ___ |  / _  /   _  __/ _  / / /_/ /_ |/ |/ /
+ _/_/  |_/_/  /_/    /_/    /_/  \____/____/|__/
+2026-06-16T15:14:38.854284Z [warning  ] Could not import pandas. Holidays will not be considered. [airflow.example_dags.plugins.workday] loc=workday.py:41
+2026-06-16T15:14:38.871136Z [info     ] Loaded executor: :LocalExecutor: [airflow.executors.executor_loader] loc=executor_loader.py:376
+2026-06-16T15:14:38.968671Z [info     ] Starting log server on http://[::]:8793 [airflow.utils.serve_logs.core] loc=core.py:50
+2026-06-16T15:14:38.974552Z [info     ] Starting the scheduler         [airflow.jobs.scheduler_job_runner.SchedulerJobRunner] loc=scheduler_job_runner.py:1525
+2026-06-16T15:14:38.981369Z [info     ] Worker starting up pid=19872   [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:80
+2026-06-16T15:14:38.982432Z [info     ] Worker starting up pid=19873   [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:80
+2026-06-16T15:14:38.984134Z [info     ] Worker starting up pid=19874   [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:80
+2026-06-16T15:14:38.985565Z [info     ] Worker starting up pid=19875   [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:80
+2026-06-16T15:14:38.988410Z [info     ] Worker starting up pid=19876   [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:80
+2026-06-16T15:14:38.989921Z [info     ] Worker starting up pid=19877   [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:80
+2026-06-16T15:14:38.991513Z [info     ] Worker starting up pid=19878   [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:80
+2026-06-16T15:14:38.992797Z [info     ] Worker starting up pid=19879   [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:80
+2026-06-16T15:14:38.994250Z [info     ] Worker starting up pid=19880   [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:80
+2026-06-16T15:14:38.995387Z [info     ] Worker starting up pid=19881   [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:80
+2026-06-16T15:14:38.996731Z [info     ] Worker starting up pid=19882   [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:80
+2026-06-16T15:14:38.998374Z [info     ] Worker starting up pid=19883   [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:80
+2026-06-16T15:14:38.999626Z [warning  ] ASGI app factory detected. Using it, but please consider setting the --factory flag explicitly. [uvicorn.error] loc=config.py:491
+2026-06-16T15:14:38.999677Z [info     ] Worker starting up pid=19884   [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:80
+2026-06-16T15:14:39.000603Z [info     ] Started server process [19870] [uvicorn.error] loc=server.py:92
+2026-06-16T15:14:39.000695Z [info     ] Waiting for application startup. [uvicorn.error] loc=on.py:48
+2026-06-16T15:14:39.001383Z [info     ] Application startup complete.  [uvicorn.error] loc=on.py:62
+2026-06-16T15:14:39.001320Z [info     ] Worker starting up pid=19885   [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:80
+2026-06-16T15:14:39.002716Z [info     ] Uvicorn running on http://:8793 (Press CTRL+C to quit) [uvicorn.error] loc=server.py:224
+2026-06-16T15:14:39.002951Z [info     ] Worker starting up pid=19886   [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:80
+2026-06-16T15:14:39.004321Z [info     ] Worker starting up pid=19891   [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:80
+2026-06-16T15:14:39.006672Z [info     ] Worker starting up pid=19892   [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:80
+2026-06-16T15:14:39.009203Z [info     ] Worker starting up pid=19893   [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:80
+2026-06-16T15:14:39.010811Z [info     ] Worker starting up pid=19894   [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:80
+2026-06-16T15:14:39.013254Z [info     ] Worker starting up pid=19895   [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:80
+2026-06-16T15:14:39.015828Z [info     ] Worker starting up pid=19896   [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:80
+2026-06-16T15:14:39.016567Z [info     ] Worker starting up pid=19897   [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:80
+2026-06-16T15:14:39.018776Z [info     ] Worker starting up pid=19898   [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:80
+2026-06-16T15:14:39.020710Z [info     ] Worker starting up pid=19899   [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:80
+2026-06-16T15:14:39.021796Z [info     ] Worker starting up pid=19900   [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:80
+2026-06-16T15:14:39.024255Z [info     ] Worker starting up pid=19901   [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:80
+2026-06-16T15:14:39.026769Z [info     ] Worker starting up pid=19902   [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:80
+2026-06-16T15:14:39.029676Z [info     ] Worker starting up pid=19903   [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:80
+2026-06-16T15:14:39.032420Z [info     ] Worker starting up pid=19904   [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:80
+2026-06-16T15:14:39.034487Z [info     ] Worker starting up pid=19905   [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:80
+2026-06-16T15:14:39.035389Z [info     ] Adopting or resetting orphaned tasks for active dag runs [airflow.jobs.scheduler_job_runner.SchedulerJobRunner] loc=scheduler_job_runner.py:2811
+2026-06-16T15:14:39.036150Z [info     ] Worker starting up pid=19906   [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:80
+2026-06-16T15:14:39.037779Z [info     ] Worker starting up pid=19907   [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:80
+2026-06-16T15:17:41.834876Z [info     ] Exiting gracefully upon receiving signal 15 [airflow.jobs.scheduler_job_runner.SchedulerJobRunner] loc=scheduler_job_runner.py:453
+2026-06-16T15:17:41.835195Z [info     ] Shutting down LocalExecutor; waiting for running tasks to finish.  Signal again if you don't want to wait. [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:305
+2026-06-16T15:17:41.851135Z [info     ] Exited execute loop            [airflow.jobs.scheduler_job_runner.SchedulerJobRunner] loc=scheduler_job_runner.py:1563
+2026-06-16T15:17:41.931085Z [info     ] Shutting down                  [uvicorn.error] loc=server.py:272
+2026-06-16T15:17:42.031819Z [info     ] Waiting for application shutdown. [uvicorn.error] loc=on.py:67
+2026-06-16T15:17:42.032077Z [info     ] Application shutdown complete. [uvicorn.error] loc=on.py:76
+2026-06-16T15:17:42.032165Z [info     ] Finished server process [19870] [uvicorn.error] loc=server.py:102

@@ -1,0 +1,21 @@
+  ____________       _____________
+ ____    |__( )_________  __/__  /________      __
+____  /| |_  /__  ___/_  /_ __  /_  __ \_ | /| / /
+___  ___ |  / _  /   _  __/ _  / / /_/ /_ |/ |/ /
+ _/_/  |_/_/  /_/    /_/    /_/  \____/____/|__/
+Running the API server with uvicorn:
+Apps: all
+Workers: 1
+Host: 0.0.0.0:8080
+Timeout: 120
+Logfiles: -
+=================================================================
+Simple auth manager | Password for user 'admin': K9SAweenZMf3QhzQ
+2026-06-16T15:17:17.351603Z [info     ] Started server process [20316] [uvicorn.error] loc=server.py:92
+2026-06-16T15:17:17.351729Z [info     ] Waiting for application startup. [uvicorn.error] loc=on.py:48
+2026-06-16T15:17:17.352255Z [info     ] Application startup complete.  [uvicorn.error] loc=on.py:62
+2026-06-16T15:17:17.353548Z [info     ] Uvicorn running on http://0.0.0.0:8080 (Press CTRL+C to quit) [uvicorn.error] loc=server.py:224
+2026-06-16T15:17:41.923283Z [info     ] Shutting down                  [uvicorn.error] loc=server.py:272
+2026-06-16T15:17:42.023868Z [info     ] Waiting for application shutdown. [uvicorn.error] loc=on.py:67
+2026-06-16T15:17:42.024144Z [info     ] Application shutdown complete. [uvicorn.error] loc=on.py:76
+2026-06-16T15:17:42.024211Z [info     ] Finished server process [20316] [uvicorn.error] loc=server.py:102

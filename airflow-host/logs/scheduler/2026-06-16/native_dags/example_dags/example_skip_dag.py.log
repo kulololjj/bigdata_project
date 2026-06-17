@@ -1,0 +1,92 @@
+[2026-06-17T01:06:35.399+0800] {processor.py:186} INFO - Started process (PID=34062) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py
+[2026-06-17T01:06:35.400+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2026-06-17T01:06:35.401+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:06:35.400+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py
+[2026-06-17T01:06:35.410+0800] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py
+[2026-06-17T01:06:35.510+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:06:35.509+0800] {override.py:1930} INFO - Created Permission View: can read on DAG:example_skip_dag
+[2026-06-17T01:06:35.527+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:06:35.527+0800] {override.py:1930} INFO - Created Permission View: can edit on DAG:example_skip_dag
+[2026-06-17T01:06:35.544+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:06:35.543+0800] {override.py:1930} INFO - Created Permission View: can delete on DAG:example_skip_dag
+[2026-06-17T01:06:35.565+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:06:35.564+0800] {override.py:1930} INFO - Created Permission View: can read on DAG Run:example_skip_dag
+[2026-06-17T01:06:35.578+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:06:35.578+0800] {override.py:1930} INFO - Created Permission View: menu access on DAG Run:example_skip_dag
+[2026-06-17T01:06:35.588+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:06:35.588+0800] {override.py:1930} INFO - Created Permission View: can delete on DAG Run:example_skip_dag
+[2026-06-17T01:06:35.598+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:06:35.598+0800] {override.py:1930} INFO - Created Permission View: can create on DAG Run:example_skip_dag
+[2026-06-17T01:06:35.599+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:06:35.598+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T01:06:35.605+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:06:35.605+0800] {dag.py:3262} INFO - Creating ORM DAG for example_skip_dag
+[2026-06-17T01:06:35.610+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:06:35.610+0800] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2026-06-15 00:00:00+00:00, run_after=2026-06-16 00:00:00+00:00
+[2026-06-17T01:06:35.628+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py took 0.233 seconds
+[2026-06-17T01:14:57.488+0800] {processor.py:186} INFO - Started process (PID=34725) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py
+[2026-06-17T01:14:57.490+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2026-06-17T01:14:57.491+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:14:57.490+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py
+[2026-06-17T01:14:57.498+0800] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py
+[2026-06-17T01:14:57.512+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:14:57.512+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T01:14:57.527+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:14:57.527+0800] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2026-06-15 00:00:00+00:00, run_after=2026-06-16 00:00:00+00:00
+[2026-06-17T01:14:57.548+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py took 0.064 seconds
+[2026-06-17T01:16:07.556+0800] {processor.py:186} INFO - Started process (PID=35022) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py
+[2026-06-17T01:16:07.558+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2026-06-17T01:16:07.559+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:16:07.559+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py
+[2026-06-17T01:16:07.566+0800] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py
+[2026-06-17T01:16:07.581+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:16:07.581+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T01:16:07.600+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:16:07.600+0800] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2026-06-15 00:00:00+00:00, run_after=2026-06-16 00:00:00+00:00
+[2026-06-17T01:16:07.620+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py took 0.068 seconds
+[2026-06-17T01:17:05.326+0800] {processor.py:186} INFO - Started process (PID=35185) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py
+[2026-06-17T01:17:05.350+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2026-06-17T01:17:05.351+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:17:05.351+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py
+[2026-06-17T01:17:05.359+0800] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py
+[2026-06-17T01:17:05.374+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:17:05.374+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T01:17:05.388+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:17:05.388+0800] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2026-06-15 00:00:00+00:00, run_after=2026-06-16 00:00:00+00:00
+[2026-06-17T01:17:05.413+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py took 0.090 seconds
+[2026-06-17T01:18:06.530+0800] {processor.py:186} INFO - Started process (PID=35388) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py
+[2026-06-17T01:18:06.554+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2026-06-17T01:18:06.555+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:18:06.555+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py
+[2026-06-17T01:18:06.563+0800] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py
+[2026-06-17T01:18:06.577+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:18:06.576+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T01:18:06.592+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:18:06.592+0800] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2026-06-15 00:00:00+00:00, run_after=2026-06-16 00:00:00+00:00
+[2026-06-17T01:18:06.615+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py took 0.089 seconds
+[2026-06-17T01:19:01.437+0800] {processor.py:186} INFO - Started process (PID=35497) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py
+[2026-06-17T01:19:01.461+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2026-06-17T01:19:01.463+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:19:01.462+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py
+[2026-06-17T01:19:01.471+0800] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py
+[2026-06-17T01:19:01.484+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:19:01.484+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T01:19:01.498+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:19:01.497+0800] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2026-06-15 00:00:00+00:00, run_after=2026-06-16 00:00:00+00:00
+[2026-06-17T01:19:01.518+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py took 0.085 seconds
+[2026-06-17T01:20:06.531+0800] {processor.py:186} INFO - Started process (PID=35751) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py
+[2026-06-17T01:20:06.534+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2026-06-17T01:20:06.536+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:20:06.536+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py
+[2026-06-17T01:20:06.686+0800] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py
+[2026-06-17T01:20:06.702+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:20:06.702+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T01:20:06.728+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:20:06.728+0800] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2026-06-15 00:00:00+00:00, run_after=2026-06-16 00:00:00+00:00
+[2026-06-17T01:20:06.776+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py took 0.251 seconds
+[2026-06-17T01:21:11.143+0800] {processor.py:186} INFO - Started process (PID=35834) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py
+[2026-06-17T01:21:11.145+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2026-06-17T01:21:11.146+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:21:11.145+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py
+[2026-06-17T01:21:11.156+0800] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py
+[2026-06-17T01:21:11.175+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:21:11.174+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T01:21:11.196+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:21:11.196+0800] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2026-06-15 00:00:00+00:00, run_after=2026-06-16 00:00:00+00:00
+[2026-06-17T01:21:11.233+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py took 0.097 seconds
+[2026-06-17T01:22:12.532+0800] {processor.py:186} INFO - Started process (PID=35919) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py
+[2026-06-17T01:22:12.557+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2026-06-17T01:22:12.558+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:22:12.558+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py
+[2026-06-17T01:22:12.569+0800] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py
+[2026-06-17T01:22:12.587+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:22:12.586+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T01:22:12.607+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:22:12.607+0800] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2026-06-15 00:00:00+00:00, run_after=2026-06-16 00:00:00+00:00
+[2026-06-17T01:22:12.639+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py took 0.114 seconds
+[2026-06-17T01:23:11.457+0800] {processor.py:186} INFO - Started process (PID=36002) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py
+[2026-06-17T01:23:11.459+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2026-06-17T01:23:11.461+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:23:11.460+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py
+[2026-06-17T01:23:11.470+0800] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py
+[2026-06-17T01:23:11.489+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:23:11.488+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T01:23:11.506+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:23:11.506+0800] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2026-06-15 00:00:00+00:00, run_after=2026-06-16 00:00:00+00:00
+[2026-06-17T01:23:11.525+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py took 0.076 seconds
+[2026-06-17T01:24:09.705+0800] {processor.py:186} INFO - Started process (PID=36083) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py
+[2026-06-17T01:24:09.707+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2026-06-17T01:24:09.709+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:24:09.708+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py
+[2026-06-17T01:24:09.722+0800] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py
+[2026-06-17T01:24:09.741+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:24:09.740+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T01:24:09.763+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:24:09.763+0800] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2026-06-15 00:00:00+00:00, run_after=2026-06-16 00:00:00+00:00
+[2026-06-17T01:24:09.809+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py took 0.109 seconds
+[2026-06-17T01:25:10.730+0800] {processor.py:186} INFO - Started process (PID=36162) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py
+[2026-06-17T01:25:10.755+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2026-06-17T01:25:10.757+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:25:10.756+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py
+[2026-06-17T01:25:10.767+0800] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py
+[2026-06-17T01:25:10.795+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:25:10.794+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T01:25:10.811+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:25:10.811+0800] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2026-06-15 00:00:00+00:00, run_after=2026-06-16 00:00:00+00:00
+[2026-06-17T01:25:10.832+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py took 0.107 seconds

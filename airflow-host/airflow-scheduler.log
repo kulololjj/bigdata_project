@@ -1,0 +1,364 @@
+2026-06-17 01:06:25,183 WARNING - Could not import pandas. Holidays will not be considered.
+2026-06-17 01:06:25,185 INFO - Loaded executor: SequentialExecutor
+2026-06-17 01:06:25,281 INFO - Starting the scheduler
+2026-06-17 01:06:25,285 INFO - Processing each file at most -1 times
+2026-06-17 01:06:25,303 INFO - Launched DagFileProcessorManager with pid: 34041
+2026-06-17 01:06:25,309 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-06-17 01:06:25,317 INFO - Configured default timezone UTC
+2026-06-17 01:07:02,500 INFO - DAG ecommerce_etl_pipeline is at (or above) max_active_runs (1 of 1), not creating any more runs
+2026-06-17 01:07:02,559 INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.generate_data scheduled__2026-06-16T16:00:00+00:00 [scheduled]>
+2026-06-17 01:07:02,559 INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+2026-06-17 01:07:02,560 INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.generate_data scheduled__2026-06-16T16:00:00+00:00 [scheduled]>
+2026-06-17 01:07:02,561 INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.generate_data scheduled__2026-06-16T16:00:00+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+2026-06-17 01:07:02,561 INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='generate_data', run_id='scheduled__2026-06-16T16:00:00+00:00', try_number=1, map_index=-1) to SequentialExecutor with priority 5 and queue default
+2026-06-17 01:07:02,561 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'generate_data', 'scheduled__2026-06-16T16:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 01:07:02,568 INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'generate_data', 'scheduled__2026-06-16T16:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 01:07:02,607 ERROR - Exception when executing SchedulerJob._run_scheduler_loop
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/jobs/scheduler_job_runner.py", line 999, in _execute
+    self._run_scheduler_loop()
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/jobs/scheduler_job_runner.py", line 1144, in _run_scheduler_loop
+    executor.heartbeat()
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/traces/tracer.py", line 58, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/executors/base_executor.py", line 248, in heartbeat
+    self.sync()
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/executors/sequential_executor.py", line 87, in sync
+    subprocess.check_call(command, close_fds=True)
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/subprocess.py", line 408, in check_call
+    retcode = call(*popenargs, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/subprocess.py", line 389, in call
+    with Popen(*popenargs, **kwargs) as p:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'airflow'
+2026-06-17 01:07:02,612 INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'generate_data', 'scheduled__2026-06-16T16:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 01:07:02,643 ERROR - Exception when executing Executor.end on SequentialExecutor(parallelism=32)
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/jobs/scheduler_job_runner.py", line 999, in _execute
+    self._run_scheduler_loop()
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/jobs/scheduler_job_runner.py", line 1144, in _run_scheduler_loop
+    executor.heartbeat()
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/traces/tracer.py", line 58, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/executors/base_executor.py", line 248, in heartbeat
+    self.sync()
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/executors/sequential_executor.py", line 87, in sync
+    subprocess.check_call(command, close_fds=True)
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/subprocess.py", line 408, in check_call
+    retcode = call(*popenargs, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/subprocess.py", line 389, in call
+    with Popen(*popenargs, **kwargs) as p:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'airflow'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/jobs/scheduler_job_runner.py", line 1021, in _execute
+    executor.end()
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/executors/sequential_executor.py", line 97, in end
+    self.heartbeat()
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/traces/tracer.py", line 58, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/executors/base_executor.py", line 248, in heartbeat
+    self.sync()
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/executors/sequential_executor.py", line 87, in sync
+    subprocess.check_call(command, close_fds=True)
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/subprocess.py", line 408, in check_call
+    retcode = call(*popenargs, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/subprocess.py", line 389, in call
+    with Popen(*popenargs, **kwargs) as p:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/home/kulolo/miniconda3/envs/airflow/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'airflow'
+2026-06-17 01:07:03,646 INFO - Sending 15 to group 34041. PIDs of all processes in the group: [34041]
+2026-06-17 01:07:03,647 INFO - Sending the signal 15 to group 34041
+2026-06-17 01:07:03,740 INFO - Process psutil.Process(pid=34041, status='terminated', exitcode=0) (34041) terminated with exit code 0
+2026-06-17 01:07:03,741 INFO - Exited execute loop
+2026-06-17 01:14:47,053 WARNING - Could not import pandas. Holidays will not be considered.
+2026-06-17 01:14:47,057 INFO - Loaded executor: SequentialExecutor
+2026-06-17 01:14:47,095 INFO - Starting the scheduler
+2026-06-17 01:14:47,096 INFO - Processing each file at most -1 times
+2026-06-17 01:14:47,100 INFO - Launched DagFileProcessorManager with pid: 34696
+2026-06-17 01:14:47,101 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-06-17 01:14:47,103 INFO - Configured default timezone UTC
+2026-06-17 01:14:47,120 INFO - Reset the following 1 orphaned TaskInstances:
+	<TaskInstance: ecommerce_etl_pipeline.generate_data scheduled__2026-06-16T16:00:00+00:00 [queued]>
+2026-06-17 01:14:47,331 INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.generate_data scheduled__2026-06-16T16:00:00+00:00 [scheduled]>
+2026-06-17 01:14:47,332 INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+2026-06-17 01:14:47,332 INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.generate_data scheduled__2026-06-16T16:00:00+00:00 [scheduled]>
+2026-06-17 01:14:47,333 INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.generate_data scheduled__2026-06-16T16:00:00+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+2026-06-17 01:14:47,333 INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='generate_data', run_id='scheduled__2026-06-16T16:00:00+00:00', try_number=2, map_index=-1) to SequentialExecutor with priority 5 and queue default
+2026-06-17 01:14:47,334 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'generate_data', 'scheduled__2026-06-16T16:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 01:14:47,344 INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'generate_data', 'scheduled__2026-06-16T16:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 01:14:49,192 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='generate_data', run_id='scheduled__2026-06-16T16:00:00+00:00', try_number=2, map_index=-1)
+2026-06-17 01:14:49,197 INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=generate_data, run_id=scheduled__2026-06-16T16:00:00+00:00, map_index=-1, run_start_date=2026-06-16 17:14:48.673248+00:00, run_end_date=2026-06-16 17:14:48.822814+00:00, run_duration=0.149566, state=success, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=2, max_tries=1, job_id=3, pool=default_pool, queue=default, priority_weight=5, operator=BashOperator, queued_dttm=2026-06-16 17:14:47.332687+00:00, queued_by_job_id=2, pid=34705
+2026-06-17 01:14:49,347 INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-16T16:00:00+00:00 [scheduled]>
+2026-06-17 01:14:49,347 INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+2026-06-17 01:14:49,347 INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-16T16:00:00+00:00 [scheduled]>
+2026-06-17 01:14:49,348 INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-16T16:00:00+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+2026-06-17 01:14:49,348 INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='scheduled__2026-06-16T16:00:00+00:00', try_number=1, map_index=-1) to SequentialExecutor with priority 4 and queue default
+2026-06-17 01:14:49,349 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'scheduled__2026-06-16T16:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 01:14:49,358 INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'scheduled__2026-06-16T16:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 01:14:51,308 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='scheduled__2026-06-16T16:00:00+00:00', try_number=1, map_index=-1)
+2026-06-17 01:14:51,310 INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=spark_batch_analysis, run_id=scheduled__2026-06-16T16:00:00+00:00, map_index=-1, run_start_date=2026-06-16 17:14:50.759511+00:00, run_end_date=2026-06-16 17:14:50.893017+00:00, run_duration=0.133506, state=up_for_retry, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=1, max_tries=1, job_id=4, pool=default_pool, queue=default, priority_weight=4, operator=PythonOperator, queued_dttm=2026-06-16 17:14:49.347881+00:00, queued_by_job_id=2, pid=34714
+2026-06-17 01:15:52,773 INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-16T16:00:00+00:00 [scheduled]>
+2026-06-17 01:15:52,773 INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+2026-06-17 01:15:52,774 INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-16T16:00:00+00:00 [scheduled]>
+2026-06-17 01:15:52,774 INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-16T16:00:00+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+2026-06-17 01:15:52,775 INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='scheduled__2026-06-16T16:00:00+00:00', try_number=2, map_index=-1) to SequentialExecutor with priority 4 and queue default
+2026-06-17 01:15:52,775 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'scheduled__2026-06-16T16:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 01:15:52,785 INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'scheduled__2026-06-16T16:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 01:15:54,471 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='scheduled__2026-06-16T16:00:00+00:00', try_number=2, map_index=-1)
+2026-06-17 01:15:54,474 INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=spark_batch_analysis, run_id=scheduled__2026-06-16T16:00:00+00:00, map_index=-1, run_start_date=2026-06-16 17:15:53.994346+00:00, run_end_date=2026-06-16 17:15:54.100244+00:00, run_duration=0.105898, state=failed, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=2, max_tries=1, job_id=5, pool=default_pool, queue=default, priority_weight=4, operator=PythonOperator, queued_dttm=2026-06-16 17:15:52.774281+00:00, queued_by_job_id=2, pid=34929
+2026-06-17 01:15:55,765 INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.data_quality_check scheduled__2026-06-16T16:00:00+00:00 [scheduled]>
+2026-06-17 01:15:55,765 INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+2026-06-17 01:15:55,766 INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.data_quality_check scheduled__2026-06-16T16:00:00+00:00 [scheduled]>
+2026-06-17 01:15:55,766 INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.data_quality_check scheduled__2026-06-16T16:00:00+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+2026-06-17 01:15:55,767 INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='data_quality_check', run_id='scheduled__2026-06-16T16:00:00+00:00', try_number=1, map_index=-1) to SequentialExecutor with priority 1 and queue default
+2026-06-17 01:15:55,767 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'data_quality_check', 'scheduled__2026-06-16T16:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 01:15:55,776 INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'data_quality_check', 'scheduled__2026-06-16T16:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 01:15:57,623 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='data_quality_check', run_id='scheduled__2026-06-16T16:00:00+00:00', try_number=1, map_index=-1)
+2026-06-17 01:15:57,625 INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=data_quality_check, run_id=scheduled__2026-06-16T16:00:00+00:00, map_index=-1, run_start_date=2026-06-16 17:15:57.074966+00:00, run_end_date=2026-06-16 17:15:57.201661+00:00, run_duration=0.126695, state=success, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=1, max_tries=1, job_id=6, pool=default_pool, queue=default, priority_weight=1, operator=PythonOperator, queued_dttm=2026-06-16 17:15:55.766428+00:00, queued_by_job_id=2, pid=34936
+2026-06-17 01:15:57,763 INFO - Marking run <DagRun ecommerce_etl_pipeline @ 2026-06-16 16:00:00+00:00: scheduled__2026-06-16T16:00:00+00:00, state:running, queued_at: 2026-06-16 17:07:02.493995+00:00. externally triggered: False> successful
+2026-06-17 01:15:57,763 INFO - DagRun Finished: dag_id=ecommerce_etl_pipeline, execution_date=2026-06-16 16:00:00+00:00, run_id=scheduled__2026-06-16T16:00:00+00:00, run_start_date=2026-06-16 17:07:02.521893+00:00, run_end_date=2026-06-16 17:15:57.763482+00:00, run_duration=535.241589, state=success, external_trigger=False, run_type=scheduled, data_interval_start=2026-06-16 16:00:00+00:00, data_interval_end=2026-06-16 17:00:00+00:00, dag_hash=58017b42e50a6ccb25b624ce0455248b
+2026-06-17 01:15:57,765 INFO - DAG ecommerce_etl_pipeline is at (or above) max_active_runs (1 of 1), not creating any more runs
+2026-06-17 01:15:59,034 INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.generate_data manual__2026-06-16T17:07:03+00:00 [scheduled]>
+2026-06-17 01:15:59,034 INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+2026-06-17 01:15:59,034 INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.generate_data manual__2026-06-16T17:07:03+00:00 [scheduled]>
+2026-06-17 01:15:59,035 INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.generate_data manual__2026-06-16T17:07:03+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+2026-06-17 01:15:59,036 INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='generate_data', run_id='manual__2026-06-16T17:07:03+00:00', try_number=1, map_index=-1) to SequentialExecutor with priority 5 and queue default
+2026-06-17 01:15:59,036 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'generate_data', 'manual__2026-06-16T17:07:03+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 01:15:59,047 INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'generate_data', 'manual__2026-06-16T17:07:03+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 01:16:00,908 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='generate_data', run_id='manual__2026-06-16T17:07:03+00:00', try_number=1, map_index=-1)
+2026-06-17 01:16:00,911 INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=generate_data, run_id=manual__2026-06-16T17:07:03+00:00, map_index=-1, run_start_date=2026-06-16 17:16:00.391235+00:00, run_end_date=2026-06-16 17:16:00.553824+00:00, run_duration=0.162589, state=success, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=1, max_tries=1, job_id=7, pool=default_pool, queue=default, priority_weight=5, operator=BashOperator, queued_dttm=2026-06-16 17:15:59.035097+00:00, queued_by_job_id=2, pid=35005
+2026-06-17 01:16:01,055 INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis manual__2026-06-16T17:07:03+00:00 [scheduled]>
+2026-06-17 01:16:01,055 INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+2026-06-17 01:16:01,056 INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis manual__2026-06-16T17:07:03+00:00 [scheduled]>
+2026-06-17 01:16:01,056 INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis manual__2026-06-16T17:07:03+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+2026-06-17 01:16:01,057 INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='manual__2026-06-16T17:07:03+00:00', try_number=1, map_index=-1) to SequentialExecutor with priority 4 and queue default
+2026-06-17 01:16:01,057 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'manual__2026-06-16T17:07:03+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 01:16:01,066 INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'manual__2026-06-16T17:07:03+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 01:16:03,026 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='manual__2026-06-16T17:07:03+00:00', try_number=1, map_index=-1)
+2026-06-17 01:16:03,029 INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=spark_batch_analysis, run_id=manual__2026-06-16T17:07:03+00:00, map_index=-1, run_start_date=2026-06-16 17:16:02.449729+00:00, run_end_date=2026-06-16 17:16:02.581591+00:00, run_duration=0.131862, state=up_for_retry, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=1, max_tries=1, job_id=8, pool=default_pool, queue=default, priority_weight=4, operator=PythonOperator, queued_dttm=2026-06-16 17:16:01.056399+00:00, queued_by_job_id=2, pid=35015
+2026-06-17 01:17:03,100 INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis manual__2026-06-16T17:07:03+00:00 [scheduled]>
+2026-06-17 01:17:03,101 INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+2026-06-17 01:17:03,101 INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis manual__2026-06-16T17:07:03+00:00 [scheduled]>
+2026-06-17 01:17:03,102 INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis manual__2026-06-16T17:07:03+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+2026-06-17 01:17:03,102 INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='manual__2026-06-16T17:07:03+00:00', try_number=2, map_index=-1) to SequentialExecutor with priority 4 and queue default
+2026-06-17 01:17:03,102 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'manual__2026-06-16T17:07:03+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 01:17:03,114 INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'manual__2026-06-16T17:07:03+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 01:17:04,910 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='manual__2026-06-16T17:07:03+00:00', try_number=2, map_index=-1)
+2026-06-17 01:17:04,913 INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=spark_batch_analysis, run_id=manual__2026-06-16T17:07:03+00:00, map_index=-1, run_start_date=2026-06-16 17:17:04.413317+00:00, run_end_date=2026-06-16 17:17:04.538092+00:00, run_duration=0.124775, state=failed, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=2, max_tries=1, job_id=9, pool=default_pool, queue=default, priority_weight=4, operator=PythonOperator, queued_dttm=2026-06-16 17:17:03.101624+00:00, queued_by_job_id=2, pid=35181
+2026-06-17 01:17:05,446 INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.data_quality_check manual__2026-06-16T17:07:03+00:00 [scheduled]>
+2026-06-17 01:17:05,446 INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+2026-06-17 01:17:05,446 INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.data_quality_check manual__2026-06-16T17:07:03+00:00 [scheduled]>
+2026-06-17 01:17:05,447 INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.data_quality_check manual__2026-06-16T17:07:03+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+2026-06-17 01:17:05,447 INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='data_quality_check', run_id='manual__2026-06-16T17:07:03+00:00', try_number=1, map_index=-1) to SequentialExecutor with priority 1 and queue default
+2026-06-17 01:17:05,447 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'data_quality_check', 'manual__2026-06-16T17:07:03+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 01:17:05,457 INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'data_quality_check', 'manual__2026-06-16T17:07:03+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 01:17:07,271 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='data_quality_check', run_id='manual__2026-06-16T17:07:03+00:00', try_number=1, map_index=-1)
+2026-06-17 01:17:07,273 INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=data_quality_check, run_id=manual__2026-06-16T17:07:03+00:00, map_index=-1, run_start_date=2026-06-16 17:17:06.771461+00:00, run_end_date=2026-06-16 17:17:06.910182+00:00, run_duration=0.138721, state=success, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=1, max_tries=1, job_id=10, pool=default_pool, queue=default, priority_weight=1, operator=PythonOperator, queued_dttm=2026-06-16 17:17:05.446917+00:00, queued_by_job_id=2, pid=35188
+2026-06-17 01:17:07,437 INFO - Marking run <DagRun ecommerce_etl_pipeline @ 2026-06-16 17:07:03+00:00: manual__2026-06-16T17:07:03+00:00, state:running, queued_at: 2026-06-16 17:07:03.732857+00:00. externally triggered: True> successful
+2026-06-17 01:17:07,438 INFO - DagRun Finished: dag_id=ecommerce_etl_pipeline, execution_date=2026-06-16 17:07:03+00:00, run_id=manual__2026-06-16T17:07:03+00:00, run_start_date=2026-06-16 17:15:59.004689+00:00, run_end_date=2026-06-16 17:17:07.438155+00:00, run_duration=68.433466, state=success, external_trigger=True, run_type=manual, data_interval_start=2026-06-16 16:00:00+00:00, data_interval_end=2026-06-16 17:00:00+00:00, dag_hash=58017b42e50a6ccb25b624ce0455248b
+2026-06-17 01:19:47,316 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-06-17 01:24:47,661 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-06-17 02:24:40,732 INFO - DAG ecommerce_etl_pipeline is at (or above) max_active_runs (1 of 1), not creating any more runs
+2026-06-17 02:24:40,816 INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.generate_data scheduled__2026-06-16T17:00:00+00:00 [scheduled]>
+2026-06-17 02:24:40,816 INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+2026-06-17 02:24:40,817 INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.generate_data scheduled__2026-06-16T17:00:00+00:00 [scheduled]>
+2026-06-17 02:24:40,818 INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.generate_data scheduled__2026-06-16T17:00:00+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+2026-06-17 02:24:40,822 INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='generate_data', run_id='scheduled__2026-06-16T17:00:00+00:00', try_number=1, map_index=-1) to SequentialExecutor with priority 5 and queue default
+2026-06-17 02:24:40,825 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'generate_data', 'scheduled__2026-06-16T17:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 02:24:40,839 INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'generate_data', 'scheduled__2026-06-16T17:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 02:52:28,923 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='generate_data', run_id='scheduled__2026-06-16T17:00:00+00:00', try_number=1, map_index=-1)
+2026-06-17 02:52:28,927 INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=generate_data, run_id=scheduled__2026-06-16T17:00:00+00:00, map_index=-1, run_start_date=2026-06-16 18:52:28.348861+00:00, run_end_date=2026-06-16 18:52:28.505829+00:00, run_duration=0.156968, state=success, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=1, max_tries=1, job_id=11, pool=default_pool, queue=default, priority_weight=5, operator=BashOperator, queued_dttm=2026-06-16 18:24:40.817607+00:00, queued_by_job_id=2, pid=36251
+2026-06-17 02:52:28,954 INFO - Heartbeat recovered after 5195.87 seconds
+2026-06-17 02:52:29,232 INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-16T17:00:00+00:00 [scheduled]>
+2026-06-17 02:52:29,233 INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+2026-06-17 02:52:29,233 INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-16T17:00:00+00:00 [scheduled]>
+2026-06-17 02:52:29,233 INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-16T17:00:00+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+2026-06-17 02:52:29,234 INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='scheduled__2026-06-16T17:00:00+00:00', try_number=1, map_index=-1) to SequentialExecutor with priority 4 and queue default
+2026-06-17 02:52:29,234 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'scheduled__2026-06-16T17:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 02:52:29,241 INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'scheduled__2026-06-16T17:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 06:01:25,866 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='scheduled__2026-06-16T17:00:00+00:00', try_number=1, map_index=-1)
+2026-06-17 06:01:25,869 INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=spark_batch_analysis, run_id=scheduled__2026-06-16T17:00:00+00:00, map_index=-1, run_start_date=2026-06-16 22:01:25.429434+00:00, run_end_date=2026-06-16 22:01:25.531469+00:00, run_duration=0.102035, state=up_for_retry, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=1, max_tries=1, job_id=12, pool=default_pool, queue=default, priority_weight=4, operator=PythonOperator, queued_dttm=2026-06-16 18:52:29.233473+00:00, queued_by_job_id=2, pid=36262
+2026-06-17 06:01:25,890 INFO - Heartbeat recovered after 11336.95 seconds
+2026-06-17 11:03:17,993 INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-16T17:00:00+00:00 [scheduled]>
+2026-06-17 11:03:17,997 INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+2026-06-17 11:03:17,997 INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-16T17:00:00+00:00 [scheduled]>
+2026-06-17 11:03:17,999 INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-16T17:00:00+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+2026-06-17 11:03:18,000 INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='scheduled__2026-06-16T17:00:00+00:00', try_number=2, map_index=-1) to SequentialExecutor with priority 4 and queue default
+2026-06-17 11:03:18,000 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'scheduled__2026-06-16T17:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 11:03:18,094 INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'scheduled__2026-06-16T17:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 11:03:22,926 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='scheduled__2026-06-16T17:00:00+00:00', try_number=2, map_index=-1)
+2026-06-17 11:03:22,931 INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=spark_batch_analysis, run_id=scheduled__2026-06-16T17:00:00+00:00, map_index=-1, run_start_date=2026-06-17 03:03:22.080099+00:00, run_end_date=2026-06-17 03:03:22.277325+00:00, run_duration=0.197226, state=failed, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=2, max_tries=1, job_id=13, pool=default_pool, queue=default, priority_weight=4, operator=PythonOperator, queued_dttm=2026-06-17 03:03:17.998816+00:00, queued_by_job_id=2, pid=36370
+2026-06-17 11:03:22,954 INFO - Heartbeat recovered after 18117.07 seconds
+2026-06-17 11:03:23,865 INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.data_quality_check scheduled__2026-06-16T17:00:00+00:00 [scheduled]>
+2026-06-17 11:03:23,865 INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+2026-06-17 11:03:23,865 INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.data_quality_check scheduled__2026-06-16T17:00:00+00:00 [scheduled]>
+2026-06-17 11:03:23,866 INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.data_quality_check scheduled__2026-06-16T17:00:00+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+2026-06-17 11:03:23,866 INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='data_quality_check', run_id='scheduled__2026-06-16T17:00:00+00:00', try_number=1, map_index=-1) to SequentialExecutor with priority 1 and queue default
+2026-06-17 11:03:23,866 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'data_quality_check', 'scheduled__2026-06-16T17:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 11:03:23,872 INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'data_quality_check', 'scheduled__2026-06-16T17:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 11:03:25,776 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='data_quality_check', run_id='scheduled__2026-06-16T17:00:00+00:00', try_number=1, map_index=-1)
+2026-06-17 11:03:25,778 INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=data_quality_check, run_id=scheduled__2026-06-16T17:00:00+00:00, map_index=-1, run_start_date=2026-06-17 03:03:25.291938+00:00, run_end_date=2026-06-17 03:03:25.434118+00:00, run_duration=0.14218, state=success, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=1, max_tries=1, job_id=14, pool=default_pool, queue=default, priority_weight=1, operator=PythonOperator, queued_dttm=2026-06-17 03:03:23.865984+00:00, queued_by_job_id=2, pid=36379
+2026-06-17 11:03:25,908 INFO - Marking run <DagRun ecommerce_etl_pipeline @ 2026-06-16 17:00:00+00:00: scheduled__2026-06-16T17:00:00+00:00, state:running, queued_at: 2026-06-16 18:24:40.717394+00:00. externally triggered: False> successful
+2026-06-17 11:03:25,908 INFO - DagRun Finished: dag_id=ecommerce_etl_pipeline, execution_date=2026-06-16 17:00:00+00:00, run_id=scheduled__2026-06-16T17:00:00+00:00, run_start_date=2026-06-16 18:24:40.768637+00:00, run_end_date=2026-06-17 03:03:25.908724+00:00, run_duration=31125.140087, state=success, external_trigger=False, run_type=scheduled, data_interval_start=2026-06-16 17:00:00+00:00, data_interval_end=2026-06-16 18:00:00+00:00, dag_hash=58017b42e50a6ccb25b624ce0455248b
+2026-06-17 11:03:25,912 INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 02:00:00+00:00, run_after=2026-06-17 03:00:00+00:00
+2026-06-17 11:03:27,045 INFO - DAG ecommerce_etl_pipeline is at (or above) max_active_runs (1 of 1), not creating any more runs
+2026-06-17 11:03:27,077 INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.generate_data scheduled__2026-06-17T02:00:00+00:00 [scheduled]>
+2026-06-17 11:03:27,078 INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+2026-06-17 11:03:27,078 INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.generate_data scheduled__2026-06-17T02:00:00+00:00 [scheduled]>
+2026-06-17 11:03:27,079 INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.generate_data scheduled__2026-06-17T02:00:00+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+2026-06-17 11:03:27,079 INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='generate_data', run_id='scheduled__2026-06-17T02:00:00+00:00', try_number=1, map_index=-1) to SequentialExecutor with priority 5 and queue default
+2026-06-17 11:03:27,080 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'generate_data', 'scheduled__2026-06-17T02:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 11:03:27,086 INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'generate_data', 'scheduled__2026-06-17T02:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 11:03:28,510 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='generate_data', run_id='scheduled__2026-06-17T02:00:00+00:00', try_number=1, map_index=-1)
+2026-06-17 11:03:28,512 INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=generate_data, run_id=scheduled__2026-06-17T02:00:00+00:00, map_index=-1, run_start_date=2026-06-17 03:03:28.103767+00:00, run_end_date=2026-06-17 03:03:28.221218+00:00, run_duration=0.117451, state=success, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=1, max_tries=1, job_id=15, pool=default_pool, queue=default, priority_weight=5, operator=BashOperator, queued_dttm=2026-06-17 03:03:27.078877+00:00, queued_by_job_id=2, pid=36385
+2026-06-17 11:03:28,657 INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-17T02:00:00+00:00 [scheduled]>
+2026-06-17 11:03:28,657 INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+2026-06-17 11:03:28,658 INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-17T02:00:00+00:00 [scheduled]>
+2026-06-17 11:03:28,658 INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-17T02:00:00+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+2026-06-17 11:03:28,659 INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='scheduled__2026-06-17T02:00:00+00:00', try_number=1, map_index=-1) to SequentialExecutor with priority 4 and queue default
+2026-06-17 11:03:28,659 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'scheduled__2026-06-17T02:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 11:03:28,669 INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'scheduled__2026-06-17T02:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 11:03:30,017 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='scheduled__2026-06-17T02:00:00+00:00', try_number=1, map_index=-1)
+2026-06-17 11:03:30,019 INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=spark_batch_analysis, run_id=scheduled__2026-06-17T02:00:00+00:00, map_index=-1, run_start_date=2026-06-17 03:03:29.685626+00:00, run_end_date=2026-06-17 03:03:29.767201+00:00, run_duration=0.081575, state=up_for_retry, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=1, max_tries=1, job_id=16, pool=default_pool, queue=default, priority_weight=4, operator=PythonOperator, queued_dttm=2026-06-17 03:03:28.658337+00:00, queued_by_job_id=2, pid=36394
+2026-06-17 11:04:30,170 INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-17T02:00:00+00:00 [scheduled]>
+2026-06-17 11:04:30,170 INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+2026-06-17 11:04:30,170 INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-17T02:00:00+00:00 [scheduled]>
+2026-06-17 11:04:30,171 INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-17T02:00:00+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+2026-06-17 11:04:30,171 INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='scheduled__2026-06-17T02:00:00+00:00', try_number=2, map_index=-1) to SequentialExecutor with priority 4 and queue default
+2026-06-17 11:04:30,171 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'scheduled__2026-06-17T02:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 11:04:30,176 INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'scheduled__2026-06-17T02:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 11:04:31,338 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='scheduled__2026-06-17T02:00:00+00:00', try_number=2, map_index=-1)
+2026-06-17 11:04:31,340 INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=spark_batch_analysis, run_id=scheduled__2026-06-17T02:00:00+00:00, map_index=-1, run_start_date=2026-06-17 03:04:31.026672+00:00, run_end_date=2026-06-17 03:04:31.103647+00:00, run_duration=0.076975, state=failed, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=2, max_tries=1, job_id=17, pool=default_pool, queue=default, priority_weight=4, operator=PythonOperator, queued_dttm=2026-06-17 03:04:30.171187+00:00, queued_by_job_id=2, pid=38487
+2026-06-17 11:04:32,615 INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.data_quality_check scheduled__2026-06-17T02:00:00+00:00 [scheduled]>
+2026-06-17 11:04:32,615 INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+2026-06-17 11:04:32,616 INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.data_quality_check scheduled__2026-06-17T02:00:00+00:00 [scheduled]>
+2026-06-17 11:04:32,616 INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.data_quality_check scheduled__2026-06-17T02:00:00+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+2026-06-17 11:04:32,616 INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='data_quality_check', run_id='scheduled__2026-06-17T02:00:00+00:00', try_number=1, map_index=-1) to SequentialExecutor with priority 1 and queue default
+2026-06-17 11:04:32,617 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'data_quality_check', 'scheduled__2026-06-17T02:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 11:04:32,620 INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'data_quality_check', 'scheduled__2026-06-17T02:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 11:04:33,911 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='data_quality_check', run_id='scheduled__2026-06-17T02:00:00+00:00', try_number=1, map_index=-1)
+2026-06-17 11:04:33,913 INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=data_quality_check, run_id=scheduled__2026-06-17T02:00:00+00:00, map_index=-1, run_start_date=2026-06-17 03:04:33.531624+00:00, run_end_date=2026-06-17 03:04:33.642727+00:00, run_duration=0.111103, state=success, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=1, max_tries=1, job_id=18, pool=default_pool, queue=default, priority_weight=1, operator=PythonOperator, queued_dttm=2026-06-17 03:04:32.616243+00:00, queued_by_job_id=2, pid=38496
+2026-06-17 11:04:34,038 INFO - Marking run <DagRun ecommerce_etl_pipeline @ 2026-06-17 02:00:00+00:00: scheduled__2026-06-17T02:00:00+00:00, state:running, queued_at: 2026-06-17 03:03:27.043682+00:00. externally triggered: False> successful
+2026-06-17 11:04:34,038 INFO - DagRun Finished: dag_id=ecommerce_etl_pipeline, execution_date=2026-06-17 02:00:00+00:00, run_id=scheduled__2026-06-17T02:00:00+00:00, run_start_date=2026-06-17 03:03:27.055458+00:00, run_end_date=2026-06-17 03:04:34.038591+00:00, run_duration=66.983133, state=success, external_trigger=False, run_type=scheduled, data_interval_start=2026-06-17 02:00:00+00:00, data_interval_end=2026-06-17 03:00:00+00:00, dag_hash=58017b42e50a6ccb25b624ce0455248b
+2026-06-17 11:04:34,040 INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+2026-06-17 11:06:58,625 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-06-17 11:11:58,749 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-06-17 11:16:58,874 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-06-17 11:21:59,101 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-06-17 11:26:59,099 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-06-17 11:31:59,302 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-06-17 11:36:59,518 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-06-17 11:41:59,635 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-06-17 11:46:59,750 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-06-17 11:51:59,868 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-06-17 11:57:00,184 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-06-17 12:00:01,526 INFO - DAG ecommerce_etl_pipeline is at (or above) max_active_runs (1 of 1), not creating any more runs
+2026-06-17 12:00:01,625 INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.generate_data scheduled__2026-06-17T03:00:00+00:00 [scheduled]>
+2026-06-17 12:00:01,626 INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+2026-06-17 12:00:01,626 INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.generate_data scheduled__2026-06-17T03:00:00+00:00 [scheduled]>
+2026-06-17 12:00:01,629 INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.generate_data scheduled__2026-06-17T03:00:00+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+2026-06-17 12:00:01,630 INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='generate_data', run_id='scheduled__2026-06-17T03:00:00+00:00', try_number=1, map_index=-1) to SequentialExecutor with priority 5 and queue default
+2026-06-17 12:00:01,631 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'generate_data', 'scheduled__2026-06-17T03:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 12:00:01,645 INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'generate_data', 'scheduled__2026-06-17T03:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 12:00:05,528 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='generate_data', run_id='scheduled__2026-06-17T03:00:00+00:00', try_number=1, map_index=-1)
+2026-06-17 12:00:05,532 INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=generate_data, run_id=scheduled__2026-06-17T03:00:00+00:00, map_index=-1, run_start_date=2026-06-17 04:00:04.613749+00:00, run_end_date=2026-06-17 04:00:04.914233+00:00, run_duration=0.300484, state=success, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=1, max_tries=1, job_id=19, pool=default_pool, queue=default, priority_weight=5, operator=BashOperator, queued_dttm=2026-06-17 04:00:01.627540+00:00, queued_by_job_id=2, pid=45260
+2026-06-17 12:00:05,741 INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-17T03:00:00+00:00 [scheduled]>
+2026-06-17 12:00:05,741 INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+2026-06-17 12:00:05,741 INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-17T03:00:00+00:00 [scheduled]>
+2026-06-17 12:00:05,743 INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-17T03:00:00+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+2026-06-17 12:00:05,743 INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='scheduled__2026-06-17T03:00:00+00:00', try_number=1, map_index=-1) to SequentialExecutor with priority 4 and queue default
+2026-06-17 12:00:05,743 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'scheduled__2026-06-17T03:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 12:00:05,758 INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'scheduled__2026-06-17T03:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 12:00:08,477 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='scheduled__2026-06-17T03:00:00+00:00', try_number=1, map_index=-1)
+2026-06-17 12:00:08,481 INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=spark_batch_analysis, run_id=scheduled__2026-06-17T03:00:00+00:00, map_index=-1, run_start_date=2026-06-17 04:00:07.825957+00:00, run_end_date=2026-06-17 04:00:08.010852+00:00, run_duration=0.184895, state=up_for_retry, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=1, max_tries=1, job_id=20, pool=default_pool, queue=default, priority_weight=4, operator=PythonOperator, queued_dttm=2026-06-17 04:00:05.742270+00:00, queued_by_job_id=2, pid=45270
+2026-06-17 12:01:08,049 INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-17T03:00:00+00:00 [scheduled]>
+2026-06-17 12:01:08,050 INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+2026-06-17 12:01:08,050 INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-17T03:00:00+00:00 [scheduled]>
+2026-06-17 12:01:08,051 INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.spark_batch_analysis scheduled__2026-06-17T03:00:00+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+2026-06-17 12:01:08,052 INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='scheduled__2026-06-17T03:00:00+00:00', try_number=2, map_index=-1) to SequentialExecutor with priority 4 and queue default
+2026-06-17 12:01:08,052 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'scheduled__2026-06-17T03:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 12:01:08,067 INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'spark_batch_analysis', 'scheduled__2026-06-17T03:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 12:01:11,205 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='spark_batch_analysis', run_id='scheduled__2026-06-17T03:00:00+00:00', try_number=2, map_index=-1)
+2026-06-17 12:01:11,209 INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=spark_batch_analysis, run_id=scheduled__2026-06-17T03:00:00+00:00, map_index=-1, run_start_date=2026-06-17 04:01:10.352379+00:00, run_end_date=2026-06-17 04:01:10.561570+00:00, run_duration=0.209191, state=failed, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=2, max_tries=1, job_id=21, pool=default_pool, queue=default, priority_weight=4, operator=PythonOperator, queued_dttm=2026-06-17 04:01:08.051039+00:00, queued_by_job_id=2, pid=45357
+2026-06-17 12:01:12,791 INFO - 1 tasks up for execution:
+	<TaskInstance: ecommerce_etl_pipeline.data_quality_check scheduled__2026-06-17T03:00:00+00:00 [scheduled]>
+2026-06-17 12:01:12,791 INFO - DAG ecommerce_etl_pipeline has 0/16 running and queued tasks
+2026-06-17 12:01:12,792 INFO - Setting the following tasks to queued state:
+	<TaskInstance: ecommerce_etl_pipeline.data_quality_check scheduled__2026-06-17T03:00:00+00:00 [scheduled]>
+2026-06-17 12:01:12,793 INFO - Trying to enqueue tasks: [<TaskInstance: ecommerce_etl_pipeline.data_quality_check scheduled__2026-06-17T03:00:00+00:00 [scheduled]>] for executor: SequentialExecutor(parallelism=32)
+2026-06-17 12:01:12,794 INFO - Sending TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='data_quality_check', run_id='scheduled__2026-06-17T03:00:00+00:00', try_number=1, map_index=-1) to SequentialExecutor with priority 1 and queue default
+2026-06-17 12:01:12,794 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'data_quality_check', 'scheduled__2026-06-17T03:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 12:01:12,807 INFO - Executing command: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'data_quality_check', 'scheduled__2026-06-17T03:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/etl_pipeline.py']
+2026-06-17 12:01:15,882 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='ecommerce_etl_pipeline', task_id='data_quality_check', run_id='scheduled__2026-06-17T03:00:00+00:00', try_number=1, map_index=-1)
+2026-06-17 12:01:15,884 INFO - TaskInstance Finished: dag_id=ecommerce_etl_pipeline, task_id=data_quality_check, run_id=scheduled__2026-06-17T03:00:00+00:00, map_index=-1, run_start_date=2026-06-17 04:01:15.193259+00:00, run_end_date=2026-06-17 04:01:15.498741+00:00, run_duration=0.305482, state=success, executor=SequentialExecutor(parallelism=32), executor_state=success, try_number=1, max_tries=1, job_id=22, pool=default_pool, queue=default, priority_weight=1, operator=PythonOperator, queued_dttm=2026-06-17 04:01:12.792653+00:00, queued_by_job_id=2, pid=45364
+2026-06-17 12:01:16,010 INFO - Marking run <DagRun ecommerce_etl_pipeline @ 2026-06-17 03:00:00+00:00: scheduled__2026-06-17T03:00:00+00:00, state:running, queued_at: 2026-06-17 04:00:01.519649+00:00. externally triggered: False> successful
+2026-06-17 12:01:16,011 INFO - DagRun Finished: dag_id=ecommerce_etl_pipeline, execution_date=2026-06-17 03:00:00+00:00, run_id=scheduled__2026-06-17T03:00:00+00:00, run_start_date=2026-06-17 04:00:01.555924+00:00, run_end_date=2026-06-17 04:01:16.011615+00:00, run_duration=74.455691, state=success, external_trigger=False, run_type=scheduled, data_interval_start=2026-06-17 03:00:00+00:00, data_interval_end=2026-06-17 04:00:00+00:00, dag_hash=58017b42e50a6ccb25b624ce0455248b
+2026-06-17 12:01:16,015 INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 04:00:00+00:00, run_after=2026-06-17 05:00:00+00:00
+2026-06-17 12:02:00,411 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-06-17 12:07:00,698 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-06-17 12:12:00,817 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-06-17 12:17:00,946 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-06-17 12:22:01,262 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-06-17 12:27:01,502 INFO - Adopting or resetting orphaned tasks for active dag runs

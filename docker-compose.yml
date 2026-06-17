@@ -1,0 +1,268 @@
+# ============================================================
+# Big Data Pipeline — 生产级学习集群
+# HDFS + Kafka(持久化) + Hive(PostgreSQL Metastore) + Airflow
+# 内存 ~6GB
+# ============================================================
+
+services:
+  # ============================================================
+  # HDFS
+  # ============================================================
+  namenode:
+    image: apache/hadoop:3
+    container_name: hdfs-namenode
+    user: root
+    ports:
+      - "9870:9870"
+      - "8020:8020"
+    environment:
+      HDFS_NAMENODE_OPTS: "-Xmx512m"
+      HDFS_DATANODE_OPTS: "-Xmx512m"
+      ENSURE_NAMENODE_DIR: "/tmp/hadoop-root/dfs/name"
+      ENSURE_NAMENODE_FORMAT: "yes"
+    volumes:
+      - hdfs-data:/tmp/hadoop-root
+      - ./config/core-site.xml:/opt/hadoop/etc/hadoop/core-site.xml:ro
+      - ./config/hdfs-site.xml:/opt/hadoop/etc/hadoop/hdfs-site.xml:ro
+    command: ["hdfs", "namenode"]
+    healthcheck:
+      test: ["CMD", "hdfs", "dfsadmin", "-report"]
+      interval: 15s
+      retries: 10
+      start_period: 20s
+    mem_limit: 768m
+    networks:
+      - bigdata
+
+  datanode:
+    image: apache/hadoop:3
+    container_name: hdfs-datanode
+    user: root
+    ports:
+      - "9864:9864"
+      - "9866:9866"
+    environment:
+      HDFS_DATANODE_OPTS: "-Xmx512m"
+    volumes:
+      - hdfs-data:/tmp/hadoop-root
+      - ./config/core-site.xml:/opt/hadoop/etc/hadoop/core-site.xml:ro
+      - ./config/hdfs-site.xml:/opt/hadoop/etc/hadoop/hdfs-site.xml:ro
+    command: ["hdfs", "datanode"]
+    depends_on:
+      namenode:
+        condition: service_healthy
+    mem_limit: 768m
+    networks:
+      - bigdata
+
+  # ============================================================
+  # PostgreSQL (Hive Metastore DB)
+  # ============================================================
+  postgres:
+    image: postgres:15
+    container_name: hive-postgres
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_USER: hive
+      POSTGRES_PASSWORD: hivepass
+      POSTGRES_DB: metastore
+    mem_limit: 256m
+    volumes:
+      - pg-data:/var/lib/postgresql/data
+    networks:
+      - bigdata
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U hive -d metastore"]
+      interval: 5s
+      retries: 10
+
+  # ============================================================
+  # MySQL — 业务数据库
+  # ============================================================
+  mysql:
+    image: mysql:8.0
+    container_name: mysql
+    ports:
+      - "3306:3306"
+    environment:
+      MYSQL_ROOT_PASSWORD: root123
+      MYSQL_DATABASE: ecommerce
+      MYSQL_USER: spark
+      MYSQL_PASSWORD: spark123
+    mem_limit: 384m
+    volumes:
+      - mysql-data:/var/lib/mysql
+      - ./config/mysql_init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    networks:
+      - bigdata
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      interval: 5s
+      retries: 10
+
+  # ============================================================
+  # Redis — 缓存 + 实时排行榜
+  # ============================================================
+  redis:
+    image: redis:7-alpine
+    container_name: redis
+    ports:
+      - "6379:6379"
+    command: redis-server --appendonly yes --maxmemory 128mb --maxmemory-policy allkeys-lru
+    mem_limit: 192m
+    volumes:
+      - redis-data:/data
+    networks:
+      - bigdata
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      retries: 10
+
+  # ============================================================
+  # Kafka Broker (KRaft + 持久化)
+  # ============================================================
+  kafka:
+    image: apache/kafka:latest
+    container_name: kafka-broker
+    hostname: kafka
+    ports:
+      - "9092:9092"
+      - "9093:9093"
+    environment:
+      KAFKA_PROCESS_ROLES: "broker,controller"
+      KAFKA_NODE_ID: 1
+      KAFKA_CONTROLLER_QUORUM_VOTERS: "1@kafka:9094"
+      KAFKA_LISTENERS: "INTERNAL://0.0.0.0:9092,EXTERNAL://0.0.0.0:9093,CONTROLLER://0.0.0.0:9094"
+      KAFKA_ADVERTISED_LISTENERS: "INTERNAL://kafka:9092,EXTERNAL://localhost:9093"
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: "INTERNAL:PLAINTEXT,EXTERNAL:PLAINTEXT,CONTROLLER:PLAINTEXT"
+      KAFKA_INTER_BROKER_LISTENER_NAME: "INTERNAL"
+      KAFKA_CONTROLLER_LISTENER_NAMES: "CONTROLLER"
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_LOG_RETENTION_HOURS: 168
+      KAFKA_LOG_DIRS: "/var/lib/kafka/data"
+      KAFKA_HEAP_OPTS: "-Xmx512m"
+      CLUSTER_ID: "bigdata-learning-cluster"
+    volumes:
+      - kafka-data:/var/lib/kafka/data
+    mem_limit: 768m
+    networks:
+      - bigdata
+    healthcheck:
+      test: ["CMD", "bash", "-c", "echo > /dev/tcp/localhost/9092"]
+      interval: 15s
+      retries: 10
+      start_period: 30s
+
+  # ============================================================
+  # Hive Metastore (PostgreSQL)
+  # ============================================================
+  hive-metastore:
+    image: apache/hive:4.0.0
+    container_name: hive-metastore
+    ports:
+      - "9083:9083"
+    environment:
+      SERVICE_NAME: "metastore"
+      HIVE_METASTORE_URIS: "thrift://hive-metastore:9083"
+      HIVE_METASTORE_WAREHOUSE_DIR: "hdfs://namenode:8020/warehouse"
+      DB_DRIVER: "postgres"
+      DB_URL: "jdbc:postgresql://postgres:5432/metastore"
+      DB_USER: "hive"
+      DB_PASSWORD: "hivepass"
+      JAVA_OPTS: "-Xmx512m"
+    volumes:
+      - ./config/hive-site.xml:/opt/hive/conf/hive-site.xml:ro
+      - ./config/postgresql-42.7.3.jar:/opt/hive/lib/postgresql-42.7.3.jar:ro
+    depends_on:
+      postgres:
+        condition: service_healthy
+      namenode:
+        condition: service_healthy
+    mem_limit: 768m
+    networks:
+      - bigdata
+
+  # ============================================================
+  # HiveServer2 (连 Metastore，跳过 schema init)
+  # ============================================================
+  hive-server:
+    image: apache/hive:4.0.0
+    container_name: hive-server2
+    entrypoint: ["/bin/bash", "-c"]
+    ports:
+      - "10000:10000"
+      - "10002:10002"
+    environment:
+      HIVE_METASTORE_URIS: "thrift://hive-metastore:9083"
+      HIVE_METASTORE_WAREHOUSE_DIR: "hdfs://namenode:8020/warehouse"
+      DB_DRIVER: "postgres"
+      DB_URL: "jdbc:postgresql://postgres:5432/metastore"
+      DB_USER: "hive"
+      DB_PASSWORD: "hivepass"
+    volumes:
+      - ./config/hive-site.xml:/opt/hive/conf/hive-site.xml:ro
+      - ./config/postgresql-42.7.3.jar:/opt/hive/lib/postgresql-42.7.3.jar:ro
+    command:
+      - |
+        export HADOOP_CLIENT_OPTS="-Xmx512m -Dhive.root.logger=INFO,console"
+        export HIVE_CONF_DIR=/opt/hive/conf
+        exec /opt/hive/bin/hive --skiphadoopversion --skiphbasecp --service hiveserver2
+    depends_on:
+      hive-metastore:
+        condition: service_started
+    mem_limit: 768m
+    networks:
+      - bigdata
+
+  # ============================================================
+  # Airflow (含 PySpark + Java)
+  # ============================================================
+  airflow:
+    image: apache/airflow:2.10.0-python3.11
+    container_name: airflow
+    ports:
+      - "8082:8080"
+    environment:
+      AIRFLOW__CORE__EXECUTOR: "SequentialExecutor"
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__WEBSERVER__SECRET_KEY: "bigdata-learning"
+      AIRFLOW__CORE__FERNET_KEY: "46BKJoQYlPPd_NcW8Bz5MfEz4HOVCKy7E4o5kMkrRqY="
+      JAVA_HOME: "/opt/java"
+      PATH: "/opt/java/bin:/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+    volumes:
+      - ./dags:/opt/airflow/dags:ro
+      - ./scripts:/opt/airflow/scripts:ro
+      - ./config:/opt/airflow/config:ro
+      - /home/kulolo/local/jdk-11.0.31+11:/opt/java:ro
+      - airflow-data:/opt/airflow
+    command: >
+      bash -c "
+      echo '[Airflow] Init DB...' &&
+      airflow db migrate &&
+      airflow users create -u admin -f Admin -l User -r Admin -e admin@example.com -p admin || true &&
+      echo '[Airflow] Starting...' &&
+      airflow webserver -p 8080 -D &&
+      airflow scheduler -D &&
+      sleep infinity
+      "
+    mem_limit: 1g
+    networks:
+      - bigdata
+    healthcheck:
+      test: ["CMD-SHELL", "curl -s http://localhost:8080/health | grep -q metadatabase || exit 1"]
+      interval: 15s
+      retries: 20
+      start_period: 60s
+
+networks:
+  bigdata:
+
+volumes:
+  hdfs-data:
+  pg-data:
+  mysql-data:
+  redis-data:
+  kafka-data:
+  airflow-data:

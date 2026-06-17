@@ -1,0 +1,85 @@
+[2026-06-17T01:15:38.070+0800] {processor.py:186} INFO - Started process (PID=34893) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py
+[2026-06-17T01:15:38.071+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2026-06-17T01:15:38.071+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:15:38.071+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py
+[2026-06-17T01:15:38.079+0800] {processor.py:925} INFO - DAG(s) 'latest_only' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py
+[2026-06-17T01:15:38.165+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:15:38.165+0800] {override.py:1930} INFO - Created Permission View: can delete on DAG:latest_only
+[2026-06-17T01:15:38.181+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:15:38.181+0800] {override.py:1930} INFO - Created Permission View: can read on DAG:latest_only
+[2026-06-17T01:15:38.196+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:15:38.195+0800] {override.py:1930} INFO - Created Permission View: can edit on DAG:latest_only
+[2026-06-17T01:15:38.218+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:15:38.218+0800] {override.py:1930} INFO - Created Permission View: can delete on DAG Run:latest_only
+[2026-06-17T01:15:38.231+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:15:38.231+0800] {override.py:1930} INFO - Created Permission View: menu access on DAG Run:latest_only
+[2026-06-17T01:15:38.247+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:15:38.246+0800] {override.py:1930} INFO - Created Permission View: can read on DAG Run:latest_only
+[2026-06-17T01:15:38.259+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:15:38.259+0800] {override.py:1930} INFO - Created Permission View: can create on DAG Run:latest_only
+[2026-06-17T01:15:38.260+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:15:38.259+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T01:15:38.267+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:15:38.267+0800] {dag.py:3262} INFO - Creating ORM DAG for latest_only
+[2026-06-17T01:15:38.273+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:15:38.272+0800] {dag.py:4180} INFO - Setting next_dagrun for latest_only to 2026-06-16 12:00:00+00:00, run_after=2026-06-16 16:00:00+00:00
+[2026-06-17T01:15:38.293+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py took 0.227 seconds
+[2026-06-17T01:16:48.666+0800] {processor.py:186} INFO - Started process (PID=35140) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py
+[2026-06-17T01:16:48.668+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2026-06-17T01:16:48.671+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:16:48.668+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py
+[2026-06-17T01:16:48.679+0800] {processor.py:925} INFO - DAG(s) 'latest_only' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py
+[2026-06-17T01:16:48.707+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:16:48.706+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T01:16:48.733+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:16:48.733+0800] {dag.py:4180} INFO - Setting next_dagrun for latest_only to 2026-06-16 12:00:00+00:00, run_after=2026-06-16 16:00:00+00:00
+[2026-06-17T01:16:48.766+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py took 0.108 seconds
+[2026-06-17T01:17:50.268+0800] {processor.py:186} INFO - Started process (PID=35371) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py
+[2026-06-17T01:17:50.272+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2026-06-17T01:17:50.275+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:17:50.273+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py
+[2026-06-17T01:17:50.283+0800] {processor.py:925} INFO - DAG(s) 'latest_only' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py
+[2026-06-17T01:17:50.302+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:17:50.302+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T01:17:50.324+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:17:50.324+0800] {dag.py:4180} INFO - Setting next_dagrun for latest_only to 2026-06-16 12:00:00+00:00, run_after=2026-06-16 16:00:00+00:00
+[2026-06-17T01:17:50.350+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py took 0.088 seconds
+[2026-06-17T01:18:47.803+0800] {processor.py:186} INFO - Started process (PID=35450) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py
+[2026-06-17T01:18:47.805+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2026-06-17T01:18:47.806+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:18:47.806+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py
+[2026-06-17T01:18:47.814+0800] {processor.py:925} INFO - DAG(s) 'latest_only' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py
+[2026-06-17T01:18:47.826+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:18:47.826+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T01:18:47.844+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:18:47.844+0800] {dag.py:4180} INFO - Setting next_dagrun for latest_only to 2026-06-16 12:00:00+00:00, run_after=2026-06-16 16:00:00+00:00
+[2026-06-17T01:18:47.865+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py took 0.066 seconds
+[2026-06-17T01:19:47.934+0800] {processor.py:186} INFO - Started process (PID=35701) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py
+[2026-06-17T01:19:47.937+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2026-06-17T01:19:47.939+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:19:47.938+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py
+[2026-06-17T01:19:47.947+0800] {processor.py:925} INFO - DAG(s) 'latest_only' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py
+[2026-06-17T01:19:48.090+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:19:48.090+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T01:19:48.107+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:19:48.106+0800] {dag.py:4180} INFO - Setting next_dagrun for latest_only to 2026-06-16 12:00:00+00:00, run_after=2026-06-16 16:00:00+00:00
+[2026-06-17T01:19:48.135+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py took 0.206 seconds
+[2026-06-17T01:20:54.661+0800] {processor.py:186} INFO - Started process (PID=35819) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py
+[2026-06-17T01:20:54.664+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2026-06-17T01:20:54.665+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:20:54.665+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py
+[2026-06-17T01:20:54.675+0800] {processor.py:925} INFO - DAG(s) 'latest_only' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py
+[2026-06-17T01:20:54.692+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:20:54.692+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T01:20:54.713+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:20:54.713+0800] {dag.py:4180} INFO - Setting next_dagrun for latest_only to 2026-06-16 12:00:00+00:00, run_after=2026-06-16 16:00:00+00:00
+[2026-06-17T01:20:54.748+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py took 0.093 seconds
+[2026-06-17T01:21:57.634+0800] {processor.py:186} INFO - Started process (PID=35904) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py
+[2026-06-17T01:21:57.660+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2026-06-17T01:21:57.661+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:21:57.661+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py
+[2026-06-17T01:21:57.669+0800] {processor.py:925} INFO - DAG(s) 'latest_only' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py
+[2026-06-17T01:21:57.684+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:21:57.684+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T01:21:57.705+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:21:57.705+0800] {dag.py:4180} INFO - Setting next_dagrun for latest_only to 2026-06-16 12:00:00+00:00, run_after=2026-06-16 16:00:00+00:00
+[2026-06-17T01:21:57.738+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py took 0.111 seconds
+[2026-06-17T01:22:57.020+0800] {processor.py:186} INFO - Started process (PID=35987) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py
+[2026-06-17T01:22:57.046+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2026-06-17T01:22:57.048+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:22:57.047+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py
+[2026-06-17T01:22:57.056+0800] {processor.py:925} INFO - DAG(s) 'latest_only' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py
+[2026-06-17T01:22:57.069+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:22:57.069+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T01:22:57.083+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:22:57.083+0800] {dag.py:4180} INFO - Setting next_dagrun for latest_only to 2026-06-16 12:00:00+00:00, run_after=2026-06-16 16:00:00+00:00
+[2026-06-17T01:22:57.122+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py took 0.109 seconds
+[2026-06-17T01:23:55.706+0800] {processor.py:186} INFO - Started process (PID=36069) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py
+[2026-06-17T01:23:55.731+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2026-06-17T01:23:55.732+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:23:55.732+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py
+[2026-06-17T01:23:55.741+0800] {processor.py:925} INFO - DAG(s) 'latest_only' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py
+[2026-06-17T01:23:55.757+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:23:55.757+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T01:23:55.779+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:23:55.779+0800] {dag.py:4180} INFO - Setting next_dagrun for latest_only to 2026-06-16 12:00:00+00:00, run_after=2026-06-16 16:00:00+00:00
+[2026-06-17T01:23:55.816+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py took 0.116 seconds
+[2026-06-17T01:24:56.072+0800] {processor.py:186} INFO - Started process (PID=36148) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py
+[2026-06-17T01:24:56.075+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2026-06-17T01:24:56.076+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:24:56.075+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py
+[2026-06-17T01:24:56.085+0800] {processor.py:925} INFO - DAG(s) 'latest_only' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py
+[2026-06-17T01:24:56.100+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:24:56.100+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T01:24:56.120+0800] {logging_mixin.py:190} INFO - [2026-06-17T01:24:56.120+0800] {dag.py:4180} INFO - Setting next_dagrun for latest_only to 2026-06-16 12:00:00+00:00, run_after=2026-06-16 16:00:00+00:00
+[2026-06-17T01:24:56.150+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py took 0.083 seconds
+[2026-06-17T06:01:28.570+0800] {processor.py:186} INFO - Started process (PID=36268) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py
+[2026-06-17T06:01:28.571+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2026-06-17T06:01:28.573+0800] {logging_mixin.py:190} INFO - [2026-06-17T06:01:28.572+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py
+[2026-06-17T06:01:28.581+0800] {processor.py:925} INFO - DAG(s) 'latest_only' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py
+[2026-06-17T06:01:28.597+0800] {logging_mixin.py:190} INFO - [2026-06-17T06:01:28.596+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T06:01:28.613+0800] {logging_mixin.py:190} INFO - [2026-06-17T06:01:28.613+0800] {dag.py:4180} INFO - Setting next_dagrun for latest_only to 2026-06-16 16:00:00+00:00, run_after=2026-06-16 20:00:00+00:00
+[2026-06-17T06:01:28.631+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py took 0.065 seconds

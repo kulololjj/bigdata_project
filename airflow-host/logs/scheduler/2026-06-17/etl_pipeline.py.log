@@ -1,0 +1,815 @@
+[2026-06-17T11:03:33.449+0800] {processor.py:186} INFO - Started process (PID=36511) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:03:33.450+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:03:33.451+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:03:33.450+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:03:33.459+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:03:33.470+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:03:33.470+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:03:33.500+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.055 seconds
+[2026-06-17T11:04:22.051+0800] {processor.py:186} INFO - Started process (PID=38473) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:04:22.052+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:04:22.053+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:04:22.053+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:04:22.060+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:04:22.070+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:04:22.070+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:04:22.096+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.049 seconds
+[2026-06-17T11:05:10.537+0800] {processor.py:186} INFO - Started process (PID=38559) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:05:10.538+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:05:10.539+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:05:10.539+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:05:10.547+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:05:10.558+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:05:10.558+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:05:10.570+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:05:10.570+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:05:10.584+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.051 seconds
+[2026-06-17T11:06:00.336+0800] {processor.py:186} INFO - Started process (PID=38679) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:06:00.337+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:06:00.338+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:06:00.338+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:06:00.346+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:06:00.359+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:06:00.359+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:06:00.374+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:06:00.374+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:06:00.388+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.056 seconds
+[2026-06-17T11:06:53.005+0800] {processor.py:186} INFO - Started process (PID=38755) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:06:53.006+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:06:53.007+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:06:53.006+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:06:53.015+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:06:53.025+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:06:53.025+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:06:53.038+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:06:53.037+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:06:53.051+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.051 seconds
+[2026-06-17T11:07:42.870+0800] {processor.py:186} INFO - Started process (PID=38830) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:07:42.871+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:07:42.872+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:07:42.872+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:07:42.879+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:07:42.889+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:07:42.888+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:07:42.905+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:07:42.905+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:07:42.924+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.057 seconds
+[2026-06-17T11:08:34.481+0800] {processor.py:186} INFO - Started process (PID=38893) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:08:34.482+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:08:34.483+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:08:34.483+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:08:34.489+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:08:34.499+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:08:34.499+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:08:34.511+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:08:34.510+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:08:34.523+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.046 seconds
+[2026-06-17T11:09:28.011+0800] {processor.py:186} INFO - Started process (PID=38969) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:09:28.013+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:09:28.014+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:09:28.013+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:09:28.020+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:09:28.029+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:09:28.029+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:09:28.040+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:09:28.040+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:09:28.054+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.045 seconds
+[2026-06-17T11:10:19.986+0800] {processor.py:186} INFO - Started process (PID=39043) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:10:20.009+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:10:20.011+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:10:20.010+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:10:20.023+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:10:20.039+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:10:20.038+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:10:20.061+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:10:20.060+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:10:20.106+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.126 seconds
+[2026-06-17T11:11:17.460+0800] {processor.py:186} INFO - Started process (PID=39120) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:11:17.462+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:11:17.463+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:11:17.463+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:11:17.475+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:11:17.495+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:11:17.494+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:11:17.521+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:11:17.521+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:11:17.559+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.106 seconds
+[2026-06-17T11:12:12.608+0800] {processor.py:186} INFO - Started process (PID=39185) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:12:12.633+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:12:12.634+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:12:12.634+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:12:12.646+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:12:12.663+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:12:12.662+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:12:12.683+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:12:12.683+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:12:12.709+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.107 seconds
+[2026-06-17T11:13:11.905+0800] {processor.py:186} INFO - Started process (PID=39253) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:13:11.916+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:13:11.917+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:13:11.917+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:13:11.933+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:13:11.950+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:13:11.950+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:13:11.972+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:13:11.972+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:13:12.004+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.105 seconds
+[2026-06-17T11:13:43.137+0800] {processor.py:186} INFO - Started process (PID=39298) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:13:43.138+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:13:43.139+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:13:43.139+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:13:43.152+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:13:43.172+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:13:43.171+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:13:43.201+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:13:43.201+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:13:43.233+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.102 seconds
+[2026-06-17T11:14:14.236+0800] {processor.py:186} INFO - Started process (PID=39372) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:14:14.261+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:14:14.263+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:14:14.262+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:14:14.276+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:14:14.295+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:14:14.295+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:14:14.321+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:14:14.321+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:14:14.352+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.123 seconds
+[2026-06-17T11:14:45.383+0800] {processor.py:186} INFO - Started process (PID=39405) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:14:45.383+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:14:45.384+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:14:45.384+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:14:45.396+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:14:45.409+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:14:45.409+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:14:45.426+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:14:45.426+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:14:45.445+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.067 seconds
+[2026-06-17T11:15:38.910+0800] {processor.py:186} INFO - Started process (PID=39498) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:15:38.934+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:15:38.935+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:15:38.935+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:15:38.948+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:15:38.966+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:15:38.965+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:15:38.985+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:15:38.985+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:15:39.017+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.113 seconds
+[2026-06-17T11:16:39.031+0800] {processor.py:186} INFO - Started process (PID=39564) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:16:39.032+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:16:39.034+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:16:39.033+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:16:39.047+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:16:39.064+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:16:39.064+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:16:39.086+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:16:39.085+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:16:39.105+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.086 seconds
+[2026-06-17T11:17:36.897+0800] {processor.py:186} INFO - Started process (PID=39642) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:17:36.899+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:17:36.900+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:17:36.900+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:17:36.913+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:17:36.933+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:17:36.933+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:17:36.957+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:17:36.957+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:17:36.992+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.102 seconds
+[2026-06-17T11:18:35.441+0800] {processor.py:186} INFO - Started process (PID=39732) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:18:35.466+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:18:35.467+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:18:35.467+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:18:35.479+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:18:35.498+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:18:35.498+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:18:35.515+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:18:35.515+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:18:35.537+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.101 seconds
+[2026-06-17T11:19:34.759+0800] {processor.py:186} INFO - Started process (PID=39812) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:19:34.762+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:19:34.764+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:19:34.764+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:19:34.777+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:19:34.792+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:19:34.792+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:19:34.814+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:19:34.813+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:19:34.849+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.096 seconds
+[2026-06-17T11:20:34.735+0800] {processor.py:186} INFO - Started process (PID=39901) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:20:34.737+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:20:34.738+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:20:34.738+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:20:34.750+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:20:34.765+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:20:34.765+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:20:34.787+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:20:34.787+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:20:34.820+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.090 seconds
+[2026-06-17T11:21:04.853+0800] {processor.py:186} INFO - Started process (PID=39940) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:21:04.860+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:21:04.862+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:21:04.861+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:21:04.874+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:21:04.909+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:21:04.909+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:21:04.959+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:21:04.959+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:21:05.017+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.170 seconds
+[2026-06-17T11:22:01.755+0800] {processor.py:186} INFO - Started process (PID=40021) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:22:01.757+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:22:01.759+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:22:01.759+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:22:01.774+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:22:01.789+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:22:01.789+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:22:01.810+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:22:01.810+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:22:01.841+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.092 seconds
+[2026-06-17T11:23:01.243+0800] {processor.py:186} INFO - Started process (PID=40109) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:23:01.245+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:23:01.247+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:23:01.246+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:23:01.261+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:23:01.279+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:23:01.278+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:23:01.306+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:23:01.306+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:23:01.337+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.100 seconds
+[2026-06-17T11:24:00.767+0800] {processor.py:186} INFO - Started process (PID=40200) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:24:00.770+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:24:00.771+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:24:00.771+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:24:00.784+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:24:00.801+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:24:00.801+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:24:00.824+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:24:00.824+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:24:00.859+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.107 seconds
+[2026-06-17T11:25:00.276+0800] {processor.py:186} INFO - Started process (PID=40281) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:25:00.279+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:25:00.280+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:25:00.280+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:25:00.293+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:25:00.312+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:25:00.312+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:25:00.334+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:25:00.333+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:25:00.363+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.093 seconds
+[2026-06-17T11:25:59.323+0800] {processor.py:186} INFO - Started process (PID=40366) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:25:59.325+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:25:59.326+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:25:59.326+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:25:59.339+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:25:59.356+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:25:59.356+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:25:59.378+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:25:59.378+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:25:59.409+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.092 seconds
+[2026-06-17T11:26:29.565+0800] {processor.py:186} INFO - Started process (PID=40406) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:26:29.566+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:26:29.567+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:26:29.567+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:26:29.579+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:26:29.592+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:26:29.591+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:26:29.608+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:26:29.608+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:26:29.632+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.071 seconds
+[2026-06-17T11:27:26.880+0800] {processor.py:186} INFO - Started process (PID=40497) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:27:26.882+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:27:26.884+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:27:26.883+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:27:26.895+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:27:26.911+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:27:26.911+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:27:26.933+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:27:26.933+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:27:26.964+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.089 seconds
+[2026-06-17T11:28:26.232+0800] {processor.py:186} INFO - Started process (PID=40583) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:28:26.257+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:28:26.258+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:28:26.258+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:28:26.270+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:28:26.287+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:28:26.287+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:28:26.309+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:28:26.309+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:28:26.341+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.115 seconds
+[2026-06-17T11:28:59.746+0800] {processor.py:186} INFO - Started process (PID=40631) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:28:59.747+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:28:59.748+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:28:59.748+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:28:59.760+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:28:59.780+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:28:59.779+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:28:59.801+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:28:59.801+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:28:59.840+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.099 seconds
+[2026-06-17T11:29:31.085+0800] {processor.py:186} INFO - Started process (PID=40670) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:29:31.087+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:29:31.088+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:29:31.088+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:29:31.099+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:29:31.117+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:29:31.117+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:29:31.137+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:29:31.137+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:29:31.168+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.089 seconds
+[2026-06-17T11:30:02.373+0800] {processor.py:186} INFO - Started process (PID=40714) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:30:02.379+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:30:02.381+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:30:02.380+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:30:02.394+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:30:02.416+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:30:02.416+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:30:02.443+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:30:02.442+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:30:02.483+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.123 seconds
+[2026-06-17T11:30:34.411+0800] {processor.py:186} INFO - Started process (PID=40761) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:30:34.411+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:30:34.413+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:30:34.412+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:30:34.436+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:30:34.455+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:30:34.455+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:30:34.474+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:30:34.474+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:30:34.494+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.090 seconds
+[2026-06-17T11:31:33.008+0800] {processor.py:186} INFO - Started process (PID=40837) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:31:33.011+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:31:33.013+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:31:33.012+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:31:33.027+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:31:33.044+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:31:33.044+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:31:33.069+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:31:33.069+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:31:33.102+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.100 seconds
+[2026-06-17T11:32:31.326+0800] {processor.py:186} INFO - Started process (PID=40924) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:32:31.350+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:32:31.352+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:32:31.351+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:32:31.364+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:32:31.390+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:32:31.389+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:32:31.443+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:32:31.443+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:32:31.487+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.171 seconds
+[2026-06-17T11:33:30.326+0800] {processor.py:186} INFO - Started process (PID=40999) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:33:30.352+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:33:30.353+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:33:30.353+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:33:30.367+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:33:30.383+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:33:30.382+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:33:30.409+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:33:30.409+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:33:30.442+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.121 seconds
+[2026-06-17T11:34:00.625+0800] {processor.py:186} INFO - Started process (PID=41036) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:34:00.649+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:34:00.650+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:34:00.650+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:34:00.662+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:34:00.681+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:34:00.680+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:34:00.702+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:34:00.702+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:34:00.738+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.120 seconds
+[2026-06-17T11:34:31.255+0800] {processor.py:186} INFO - Started process (PID=41078) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:34:31.280+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:34:31.282+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:34:31.281+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:34:31.303+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:34:31.350+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:34:31.339+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:34:31.385+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:34:31.385+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:34:31.418+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.169 seconds
+[2026-06-17T11:35:01.766+0800] {processor.py:186} INFO - Started process (PID=41107) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:35:01.790+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:35:01.792+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:35:01.791+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:35:01.806+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:35:01.823+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:35:01.822+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:35:01.839+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:35:01.839+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:35:01.857+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.096 seconds
+[2026-06-17T11:36:01.445+0800] {processor.py:186} INFO - Started process (PID=41313) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:36:01.447+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:36:01.448+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:36:01.448+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:36:01.461+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:36:01.476+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:36:01.476+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:36:01.496+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:36:01.496+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:36:01.519+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.078 seconds
+[2026-06-17T11:36:32.827+0800] {processor.py:186} INFO - Started process (PID=41348) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:36:32.852+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:36:32.854+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:36:32.853+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:36:32.862+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:36:32.877+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:36:32.877+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:36:32.893+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:36:32.893+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:36:32.917+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.094 seconds
+[2026-06-17T11:37:03.926+0800] {processor.py:186} INFO - Started process (PID=41484) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:37:03.928+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:37:03.930+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:37:03.929+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:37:03.942+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:37:03.983+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:37:03.983+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:37:04.018+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:37:04.018+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:37:04.056+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.136 seconds
+[2026-06-17T11:37:35.152+0800] {processor.py:186} INFO - Started process (PID=41557) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:37:35.153+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:37:35.154+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:37:35.154+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:37:35.165+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:37:35.181+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:37:35.180+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:37:35.209+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:37:35.209+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:37:35.241+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.094 seconds
+[2026-06-17T11:38:32.557+0800] {processor.py:186} INFO - Started process (PID=41919) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:38:32.567+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:38:32.568+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:38:32.568+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:38:32.583+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:38:32.608+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:38:32.607+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:38:32.658+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:38:32.657+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:38:32.716+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.166 seconds
+[2026-06-17T11:39:31.060+0800] {processor.py:186} INFO - Started process (PID=42041) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:39:31.062+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:39:31.064+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:39:31.063+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:39:31.077+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:39:31.090+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:39:31.090+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:39:31.115+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:39:31.115+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:39:31.151+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.097 seconds
+[2026-06-17T11:40:01.675+0800] {processor.py:186} INFO - Started process (PID=42218) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:40:01.676+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:40:01.688+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:40:01.688+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:40:01.720+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:40:01.743+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:40:01.742+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:40:01.765+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:40:01.765+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:40:01.788+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.124 seconds
+[2026-06-17T11:40:33.033+0800] {processor.py:186} INFO - Started process (PID=42263) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:40:33.058+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:40:33.059+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:40:33.059+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:40:33.074+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:40:33.093+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:40:33.093+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:40:33.126+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:40:33.126+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:40:33.163+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.136 seconds
+[2026-06-17T11:41:31.647+0800] {processor.py:186} INFO - Started process (PID=42517) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:41:31.673+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:41:31.674+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:41:31.674+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:41:31.683+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:41:31.695+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:41:31.695+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:41:31.711+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:41:31.710+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:41:31.732+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.090 seconds
+[2026-06-17T11:42:28.384+0800] {processor.py:186} INFO - Started process (PID=42806) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:42:28.392+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:42:28.394+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:42:28.393+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:42:28.415+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:42:28.435+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:42:28.435+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:42:28.468+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:42:28.468+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:42:28.506+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.128 seconds
+[2026-06-17T11:43:27.832+0800] {processor.py:186} INFO - Started process (PID=43225) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:43:27.834+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:43:27.835+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:43:27.835+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:43:27.845+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:43:27.861+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:43:27.860+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:43:27.877+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:43:27.877+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:43:27.897+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.079 seconds
+[2026-06-17T11:43:58.766+0800] {processor.py:186} INFO - Started process (PID=43336) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:43:58.791+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:43:58.792+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:43:58.792+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:43:58.807+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:43:58.827+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:43:58.827+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:43:58.850+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:43:58.850+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:43:58.880+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.121 seconds
+[2026-06-17T11:44:29.606+0800] {processor.py:186} INFO - Started process (PID=43521) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:44:29.608+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:44:29.610+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:44:29.610+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:44:29.623+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:44:29.646+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:44:29.646+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:44:29.671+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:44:29.671+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:44:29.697+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.104 seconds
+[2026-06-17T11:45:00.242+0800] {processor.py:186} INFO - Started process (PID=43697) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:45:00.244+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:45:00.245+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:45:00.245+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:45:00.258+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:45:00.276+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:45:00.276+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:45:00.298+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:45:00.298+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:45:00.330+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.094 seconds
+[2026-06-17T11:45:32.032+0800] {processor.py:186} INFO - Started process (PID=43733) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:45:32.034+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:45:32.035+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:45:32.035+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:45:32.051+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:45:32.073+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:45:32.073+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:45:32.110+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:45:32.110+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:45:32.141+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.115 seconds
+[2026-06-17T11:46:02.944+0800] {processor.py:186} INFO - Started process (PID=44058) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:46:02.968+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:46:02.970+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:46:02.969+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:46:02.984+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:46:03.007+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:46:03.006+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:46:03.040+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:46:03.039+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:46:03.073+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.135 seconds
+[2026-06-17T11:46:34.596+0800] {processor.py:186} INFO - Started process (PID=44177) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:46:34.598+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:46:34.600+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:46:34.599+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:46:34.612+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:46:34.634+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:46:34.634+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:46:34.672+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:46:34.672+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:46:34.742+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.152 seconds
+[2026-06-17T11:47:06.134+0800] {processor.py:186} INFO - Started process (PID=44244) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:47:06.137+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:47:06.138+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:47:06.138+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:47:06.152+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:47:06.171+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:47:06.170+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:47:06.194+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:47:06.194+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:47:06.233+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.105 seconds
+[2026-06-17T11:48:06.146+0800] {processor.py:186} INFO - Started process (PID=44319) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:48:06.171+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:48:06.173+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:48:06.172+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:48:06.188+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:48:06.204+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:48:06.204+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:48:06.227+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:48:06.227+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:48:06.266+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.125 seconds
+[2026-06-17T11:48:36.557+0800] {processor.py:186} INFO - Started process (PID=44361) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:48:36.557+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:48:36.558+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:48:36.558+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:48:36.573+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:48:36.592+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:48:36.591+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:48:36.624+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:48:36.624+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:48:36.649+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.097 seconds
+[2026-06-17T11:49:08.082+0800] {processor.py:186} INFO - Started process (PID=44399) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:49:08.084+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:49:08.085+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:49:08.085+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:49:08.097+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:49:08.113+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:49:08.112+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:49:08.134+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:49:08.134+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:49:08.168+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.094 seconds
+[2026-06-17T11:49:38.765+0800] {processor.py:186} INFO - Started process (PID=44432) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:49:38.767+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:49:38.768+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:49:38.768+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:49:38.781+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:49:38.798+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:49:38.798+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:49:38.819+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:49:38.819+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:49:38.850+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.092 seconds
+[2026-06-17T11:50:41.209+0800] {processor.py:186} INFO - Started process (PID=44507) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:50:41.212+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:50:41.213+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:50:41.212+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:50:41.225+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:50:41.242+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:50:41.242+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:50:41.265+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:50:41.265+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:50:41.292+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.089 seconds
+[2026-06-17T11:51:12.649+0800] {processor.py:186} INFO - Started process (PID=44546) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:51:12.650+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:51:12.653+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:51:12.652+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:51:12.666+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:51:12.685+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:51:12.684+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:51:12.720+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:51:12.720+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:51:12.751+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.109 seconds
+[2026-06-17T11:51:43.665+0800] {processor.py:186} INFO - Started process (PID=44583) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:51:43.667+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:51:43.668+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:51:43.668+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:51:43.680+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:51:43.697+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:51:43.697+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:51:43.717+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:51:43.716+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:51:43.853+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.194 seconds
+[2026-06-17T11:52:16.277+0800] {processor.py:186} INFO - Started process (PID=44628) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:52:16.301+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:52:16.303+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:52:16.302+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:52:16.319+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:52:16.336+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:52:16.336+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:52:16.362+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:52:16.362+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:52:16.392+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.122 seconds
+[2026-06-17T11:52:48.910+0800] {processor.py:186} INFO - Started process (PID=44675) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:52:48.911+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:52:48.913+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:52:48.912+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:52:48.926+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:52:48.944+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:52:48.944+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:52:48.969+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:52:48.968+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:52:49.005+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.102 seconds
+[2026-06-17T11:53:20.083+0800] {processor.py:186} INFO - Started process (PID=44723) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:53:20.085+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:53:20.087+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:53:20.086+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:53:20.099+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:53:20.119+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:53:20.119+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:53:20.146+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:53:20.146+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:53:20.181+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.104 seconds
+[2026-06-17T11:53:52.104+0800] {processor.py:186} INFO - Started process (PID=44767) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:53:52.128+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:53:52.129+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:53:52.129+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:53:52.142+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:53:52.160+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:53:52.159+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:53:52.181+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:53:52.181+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:53:52.215+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.119 seconds
+[2026-06-17T11:54:23.932+0800] {processor.py:186} INFO - Started process (PID=44806) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:54:23.934+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:54:23.935+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:54:23.935+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:54:23.947+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:54:23.964+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:54:23.963+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:54:23.985+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:54:23.985+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:54:24.017+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.091 seconds
+[2026-06-17T11:54:55.241+0800] {processor.py:186} INFO - Started process (PID=44850) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:54:55.242+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:54:55.243+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:54:55.243+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:54:55.254+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:54:55.270+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:54:55.269+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:54:55.290+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:54:55.290+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:54:55.324+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.089 seconds
+[2026-06-17T11:55:27.809+0800] {processor.py:186} INFO - Started process (PID=44897) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:55:27.812+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:55:27.814+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:55:27.813+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:55:27.828+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:55:27.951+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:55:27.951+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:55:27.969+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:55:27.969+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:55:28.023+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.219 seconds
+[2026-06-17T11:56:00.475+0800] {processor.py:186} INFO - Started process (PID=44942) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:56:00.499+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:56:00.502+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:56:00.500+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:56:00.512+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:56:00.524+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:56:00.524+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:56:00.542+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:56:00.542+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:56:00.577+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.106 seconds
+[2026-06-17T11:56:33.101+0800] {processor.py:186} INFO - Started process (PID=44982) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:56:33.102+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:56:33.104+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:56:33.103+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:56:33.117+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:56:33.136+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:56:33.135+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:56:33.274+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:56:33.274+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:56:33.310+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.214 seconds
+[2026-06-17T11:57:08.325+0800] {processor.py:186} INFO - Started process (PID=45021) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:57:08.327+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:57:08.328+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:57:08.328+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:57:08.341+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:57:08.359+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:57:08.358+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:57:08.380+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:57:08.380+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:57:08.413+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.093 seconds
+[2026-06-17T11:57:41.820+0800] {processor.py:186} INFO - Started process (PID=45064) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:57:41.822+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:57:41.824+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:57:41.823+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:57:41.836+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:57:41.867+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:57:41.866+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:57:41.892+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:57:41.892+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:57:41.936+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.121 seconds
+[2026-06-17T11:58:41.552+0800] {processor.py:186} INFO - Started process (PID=45141) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:58:41.562+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:58:41.564+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:58:41.563+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:58:41.596+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:58:41.637+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:58:41.636+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:58:41.677+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:58:41.677+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:58:41.729+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.183 seconds
+[2026-06-17T11:59:12.179+0800] {processor.py:186} INFO - Started process (PID=45185) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:59:12.181+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T11:59:12.182+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:59:12.182+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:59:12.204+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T11:59:12.233+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:59:12.232+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:59:12.253+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:59:12.253+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 03:00:00+00:00, run_after=2026-06-17 04:00:00+00:00
+[2026-06-17T11:59:12.283+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.109 seconds
+[2026-06-17T12:00:14.224+0800] {processor.py:186} INFO - Started process (PID=45279) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:00:14.249+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T12:00:14.251+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:00:14.250+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:00:14.266+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:00:14.281+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:00:14.280+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:00:14.332+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.113 seconds
+[2026-06-17T12:00:49.219+0800] {processor.py:186} INFO - Started process (PID=45338) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:00:49.245+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T12:00:49.246+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:00:49.246+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:00:49.259+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:00:49.277+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:00:49.277+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:00:49.335+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.122 seconds
+[2026-06-17T12:01:26.143+0800] {processor.py:186} INFO - Started process (PID=45391) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:01:26.167+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T12:01:26.168+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:01:26.168+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:01:26.183+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:01:26.200+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:01:26.200+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:01:26.231+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:01:26.231+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 04:00:00+00:00, run_after=2026-06-17 05:00:00+00:00
+[2026-06-17T12:01:26.263+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.125 seconds
+[2026-06-17T12:02:01.982+0800] {processor.py:186} INFO - Started process (PID=45440) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:02:01.984+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T12:02:01.985+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:02:01.985+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:02:01.997+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:02:02.014+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:02:02.014+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:02:02.036+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:02:02.036+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 04:00:00+00:00, run_after=2026-06-17 05:00:00+00:00
+[2026-06-17T12:02:02.069+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.093 seconds
+[2026-06-17T12:02:33.655+0800] {processor.py:186} INFO - Started process (PID=45486) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:02:33.656+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T12:02:33.658+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:02:33.657+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:02:33.671+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:02:33.688+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:02:33.687+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:02:33.711+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:02:33.710+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 04:00:00+00:00, run_after=2026-06-17 05:00:00+00:00
+[2026-06-17T12:02:33.745+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.096 seconds
+[2026-06-17T12:03:05.156+0800] {processor.py:186} INFO - Started process (PID=45524) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:03:05.180+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T12:03:05.181+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:03:05.181+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:03:05.195+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:03:05.212+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:03:05.211+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:03:05.235+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:03:05.235+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 04:00:00+00:00, run_after=2026-06-17 05:00:00+00:00
+[2026-06-17T12:03:05.273+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.123 seconds
+[2026-06-17T12:04:04.153+0800] {processor.py:186} INFO - Started process (PID=45614) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:04:04.177+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T12:04:04.179+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:04:04.178+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:04:04.190+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:04:04.207+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:04:04.206+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:04:04.227+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:04:04.227+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 04:00:00+00:00, run_after=2026-06-17 05:00:00+00:00
+[2026-06-17T12:04:04.259+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.112 seconds
+[2026-06-17T12:05:03.794+0800] {processor.py:186} INFO - Started process (PID=45694) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:05:03.796+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T12:05:03.797+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:05:03.797+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:05:03.810+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:05:03.826+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:05:03.826+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:05:03.847+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:05:03.847+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 04:00:00+00:00, run_after=2026-06-17 05:00:00+00:00
+[2026-06-17T12:05:03.885+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.097 seconds
+[2026-06-17T12:06:02.261+0800] {processor.py:186} INFO - Started process (PID=45821) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:06:02.265+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T12:06:02.266+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:06:02.266+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:06:02.277+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:06:02.301+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:06:02.301+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:06:02.321+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:06:02.321+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 04:00:00+00:00, run_after=2026-06-17 05:00:00+00:00
+[2026-06-17T12:06:02.357+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.104 seconds
+[2026-06-17T12:06:32.758+0800] {processor.py:186} INFO - Started process (PID=45853) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:06:32.759+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T12:06:32.760+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:06:32.759+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:06:32.775+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:06:32.802+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:06:32.801+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:06:32.829+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:06:32.829+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 04:00:00+00:00, run_after=2026-06-17 05:00:00+00:00
+[2026-06-17T12:06:32.866+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.123 seconds
+[2026-06-17T12:07:30.989+0800] {processor.py:186} INFO - Started process (PID=45926) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:07:31.012+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T12:07:31.014+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:07:31.013+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:07:31.037+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:07:31.062+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:07:31.062+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:07:31.086+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:07:31.085+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 04:00:00+00:00, run_after=2026-06-17 05:00:00+00:00
+[2026-06-17T12:07:31.113+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.134 seconds
+[2026-06-17T12:08:02.893+0800] {processor.py:186} INFO - Started process (PID=45964) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:08:02.894+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T12:08:02.895+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:08:02.895+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:08:02.909+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:08:02.924+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:08:02.924+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:08:02.947+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:08:02.946+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 04:00:00+00:00, run_after=2026-06-17 05:00:00+00:00
+[2026-06-17T12:08:02.994+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.107 seconds
+[2026-06-17T12:09:03.156+0800] {processor.py:186} INFO - Started process (PID=46054) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:09:03.158+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T12:09:03.159+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:09:03.159+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:09:03.179+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:09:03.196+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:09:03.196+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:09:03.221+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:09:03.221+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 04:00:00+00:00, run_after=2026-06-17 05:00:00+00:00
+[2026-06-17T12:09:03.256+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.106 seconds
+[2026-06-17T12:09:34.705+0800] {processor.py:186} INFO - Started process (PID=46093) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:09:34.706+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T12:09:34.707+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:09:34.707+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:09:34.719+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:09:34.735+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:09:34.734+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:09:34.756+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:09:34.756+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 04:00:00+00:00, run_after=2026-06-17 05:00:00+00:00
+[2026-06-17T12:09:34.789+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.091 seconds
+[2026-06-17T12:10:06.643+0800] {processor.py:186} INFO - Started process (PID=46138) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:10:06.647+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T12:10:06.648+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:10:06.648+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:10:06.660+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:10:06.676+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:10:06.675+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:10:06.699+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:10:06.699+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 04:00:00+00:00, run_after=2026-06-17 05:00:00+00:00
+[2026-06-17T12:10:06.734+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.097 seconds
+[2026-06-17T12:10:39.115+0800] {processor.py:186} INFO - Started process (PID=46185) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:10:39.116+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T12:10:39.117+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:10:39.116+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:10:39.131+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:10:39.147+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:10:39.147+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:10:39.168+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:10:39.168+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 04:00:00+00:00, run_after=2026-06-17 05:00:00+00:00
+[2026-06-17T12:10:39.200+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.091 seconds
+[2026-06-17T12:11:10.951+0800] {processor.py:186} INFO - Started process (PID=46223) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:11:10.954+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T12:11:10.956+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:11:10.955+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:11:10.978+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:11:11.018+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:11:11.017+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:11:11.069+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:11:11.069+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 04:00:00+00:00, run_after=2026-06-17 05:00:00+00:00
+[2026-06-17T12:11:11.147+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.202 seconds
+[2026-06-17T12:11:42.145+0800] {processor.py:186} INFO - Started process (PID=46268) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:11:42.177+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T12:11:42.179+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:11:42.178+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:11:42.191+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:11:42.206+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:11:42.206+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:11:42.228+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:11:42.227+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 04:00:00+00:00, run_after=2026-06-17 05:00:00+00:00
+[2026-06-17T12:11:42.257+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.118 seconds
+[2026-06-17T12:12:38.802+0800] {processor.py:186} INFO - Started process (PID=46360) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:12:38.804+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T12:12:38.805+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:12:38.804+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:12:38.812+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:12:38.822+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:12:38.822+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:12:38.835+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:12:38.835+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 04:00:00+00:00, run_after=2026-06-17 05:00:00+00:00
+[2026-06-17T12:12:38.850+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.051 seconds
+[2026-06-17T12:13:30.710+0800] {processor.py:186} INFO - Started process (PID=46445) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:13:30.732+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T12:13:30.733+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:13:30.733+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:13:30.740+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:13:30.751+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:13:30.751+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:13:30.764+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:13:30.764+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 04:00:00+00:00, run_after=2026-06-17 05:00:00+00:00
+[2026-06-17T12:13:30.780+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.075 seconds
+[2026-06-17T12:14:21.100+0800] {processor.py:186} INFO - Started process (PID=46560) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:14:21.103+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T12:14:21.105+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:14:21.104+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:14:21.120+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:14:21.139+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:14:21.139+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:14:21.158+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:14:21.158+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 04:00:00+00:00, run_after=2026-06-17 05:00:00+00:00
+[2026-06-17T12:14:21.183+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.089 seconds
+[2026-06-17T12:15:15.237+0800] {processor.py:186} INFO - Started process (PID=46623) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:15:15.262+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T12:15:15.263+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:15:15.263+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:15:15.275+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:15:15.290+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:15:15.290+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:15:15.311+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:15:15.310+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 04:00:00+00:00, run_after=2026-06-17 05:00:00+00:00
+[2026-06-17T12:15:15.344+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.112 seconds
+[2026-06-17T12:16:14.596+0800] {processor.py:186} INFO - Started process (PID=46691) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:16:14.620+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T12:16:14.622+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:16:14.621+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:16:14.633+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:16:14.648+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:16:14.648+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:16:14.671+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:16:14.670+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 04:00:00+00:00, run_after=2026-06-17 05:00:00+00:00
+[2026-06-17T12:16:14.704+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.113 seconds
+[2026-06-17T12:16:44.955+0800] {processor.py:186} INFO - Started process (PID=46728) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:16:44.956+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T12:16:44.958+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:16:44.957+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:16:44.971+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:16:44.989+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:16:44.988+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:16:45.016+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:16:45.016+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 04:00:00+00:00, run_after=2026-06-17 05:00:00+00:00
+[2026-06-17T12:16:45.054+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.105 seconds
+[2026-06-17T12:17:17.363+0800] {processor.py:186} INFO - Started process (PID=46784) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:17:17.366+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T12:17:17.368+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:17:17.367+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:17:17.381+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:17:17.402+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:17:17.402+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:17:17.429+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:17:17.428+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 04:00:00+00:00, run_after=2026-06-17 05:00:00+00:00
+[2026-06-17T12:17:17.467+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.109 seconds
+[2026-06-17T12:18:15.040+0800] {processor.py:186} INFO - Started process (PID=46920) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:18:15.061+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T12:18:15.065+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:18:15.065+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:18:15.116+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:18:15.158+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:18:15.158+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:18:15.184+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:18:15.184+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 04:00:00+00:00, run_after=2026-06-17 05:00:00+00:00
+[2026-06-17T12:18:15.218+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.202 seconds
+[2026-06-17T12:19:15.248+0800] {processor.py:186} INFO - Started process (PID=47011) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:19:15.273+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T12:19:15.275+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:19:15.274+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:19:15.286+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:19:15.302+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:19:15.302+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:19:15.326+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:19:15.326+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 04:00:00+00:00, run_after=2026-06-17 05:00:00+00:00
+[2026-06-17T12:19:15.360+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.118 seconds
+[2026-06-17T12:20:13.560+0800] {processor.py:186} INFO - Started process (PID=47093) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:20:13.562+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T12:20:13.563+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:20:13.562+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:20:13.577+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:20:13.591+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:20:13.590+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:20:13.605+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:20:13.605+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 04:00:00+00:00, run_after=2026-06-17 05:00:00+00:00
+[2026-06-17T12:20:13.626+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.071 seconds
+[2026-06-17T12:21:11.289+0800] {processor.py:186} INFO - Started process (PID=47173) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:21:11.291+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T12:21:11.292+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:21:11.292+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:21:11.303+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:21:11.320+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:21:11.320+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:21:11.344+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:21:11.344+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 04:00:00+00:00, run_after=2026-06-17 05:00:00+00:00
+[2026-06-17T12:21:11.390+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.107 seconds
+[2026-06-17T12:22:07.657+0800] {processor.py:186} INFO - Started process (PID=47255) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:22:07.680+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T12:22:07.682+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:22:07.681+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:22:07.704+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:22:07.733+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:22:07.732+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:22:07.762+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:22:07.762+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 04:00:00+00:00, run_after=2026-06-17 05:00:00+00:00
+[2026-06-17T12:22:07.801+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.151 seconds
+[2026-06-17T12:23:02.325+0800] {processor.py:186} INFO - Started process (PID=47355) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:23:02.335+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T12:23:02.336+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:23:02.335+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:23:02.344+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:23:02.357+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:23:02.356+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:23:02.373+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:23:02.373+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 04:00:00+00:00, run_after=2026-06-17 05:00:00+00:00
+[2026-06-17T12:23:02.397+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.076 seconds
+[2026-06-17T12:23:33.210+0800] {processor.py:186} INFO - Started process (PID=47395) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:23:33.211+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T12:23:33.212+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:23:33.211+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:23:33.227+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:23:33.259+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:23:33.259+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:23:33.311+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:23:33.311+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 04:00:00+00:00, run_after=2026-06-17 05:00:00+00:00
+[2026-06-17T12:23:33.354+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.148 seconds
+[2026-06-17T12:24:04.108+0800] {processor.py:186} INFO - Started process (PID=47433) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:24:04.133+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T12:24:04.134+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:24:04.133+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:24:04.143+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:24:04.157+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:24:04.157+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:24:04.176+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:24:04.176+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 04:00:00+00:00, run_after=2026-06-17 05:00:00+00:00
+[2026-06-17T12:24:04.198+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.095 seconds
+[2026-06-17T12:24:59.872+0800] {processor.py:186} INFO - Started process (PID=47498) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:24:59.875+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T12:24:59.876+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:24:59.876+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:24:59.890+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:24:59.906+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:24:59.906+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:24:59.931+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:24:59.931+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 04:00:00+00:00, run_after=2026-06-17 05:00:00+00:00
+[2026-06-17T12:24:59.979+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.112 seconds
+[2026-06-17T12:25:57.519+0800] {processor.py:186} INFO - Started process (PID=47575) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:25:57.543+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T12:25:57.545+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:25:57.544+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:25:57.554+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:25:57.568+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:25:57.568+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:25:57.583+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:25:57.582+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 04:00:00+00:00, run_after=2026-06-17 05:00:00+00:00
+[2026-06-17T12:25:57.607+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.091 seconds
+[2026-06-17T12:26:49.897+0800] {processor.py:186} INFO - Started process (PID=47646) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:26:49.899+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T12:26:49.900+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:26:49.899+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:26:49.908+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:26:49.920+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:26:49.920+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:26:49.934+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:26:49.934+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 04:00:00+00:00, run_after=2026-06-17 05:00:00+00:00
+[2026-06-17T12:26:49.957+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.064 seconds
+[2026-06-17T12:27:20.454+0800] {processor.py:186} INFO - Started process (PID=47687) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:27:20.458+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T12:27:20.460+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:27:20.459+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:27:20.473+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:27:20.491+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:27:20.491+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:27:20.517+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:27:20.516+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 04:00:00+00:00, run_after=2026-06-17 05:00:00+00:00
+[2026-06-17T12:27:20.559+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.114 seconds
+[2026-06-17T12:28:17.897+0800] {processor.py:186} INFO - Started process (PID=47764) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:28:17.922+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T12:28:17.923+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:28:17.923+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:28:17.932+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:28:17.944+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:28:17.943+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:28:17.959+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:28:17.958+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 04:00:00+00:00, run_after=2026-06-17 05:00:00+00:00
+[2026-06-17T12:28:17.983+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.089 seconds
+[2026-06-17T12:29:14.971+0800] {processor.py:186} INFO - Started process (PID=47831) to work on /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:29:14.973+0800] {processor.py:914} INFO - Processing file /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py for tasks to queue
+[2026-06-17T12:29:14.975+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:29:14.975+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:29:14.985+0800] {processor.py:925} INFO - DAG(s) 'ecommerce_etl_pipeline' retrieved from /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py
+[2026-06-17T12:29:15.007+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:29:15.007+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:29:15.027+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:29:15.027+0800] {dag.py:4180} INFO - Setting next_dagrun for ecommerce_etl_pipeline to 2026-06-17 04:00:00+00:00, run_after=2026-06-17 05:00:00+00:00
+[2026-06-17T12:29:15.048+0800] {processor.py:208} INFO - Processing /home/kulolo/bigdata-project/airflow-host/dags/etl_pipeline.py took 0.091 seconds

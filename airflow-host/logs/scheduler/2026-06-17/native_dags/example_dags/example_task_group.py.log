@@ -1,0 +1,616 @@
+[2026-06-17T11:03:59.071+0800] {processor.py:186} INFO - Started process (PID=38270) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:03:59.071+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:03:59.072+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:03:59.072+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:03:59.078+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:03:59.095+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:03:59.095+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:03:59.109+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:03:59.109+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:03:59.123+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.056 seconds
+[2026-06-17T11:04:54.007+0800] {processor.py:186} INFO - Started process (PID=38536) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:04:54.008+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:04:54.009+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:04:54.009+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:04:54.015+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:04:54.026+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:04:54.026+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:04:54.034+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:04:54.033+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:04:54.051+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.048 seconds
+[2026-06-17T11:05:41.349+0800] {processor.py:186} INFO - Started process (PID=38648) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:05:41.350+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:05:41.351+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:05:41.351+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:05:41.357+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:05:41.367+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:05:41.367+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:05:41.375+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:05:41.374+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:05:41.389+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.044 seconds
+[2026-06-17T11:06:33.594+0800] {processor.py:186} INFO - Started process (PID=38729) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:06:33.595+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:06:33.596+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:06:33.596+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:06:33.602+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:06:33.612+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:06:33.612+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:06:33.619+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:06:33.619+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:06:33.633+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.043 seconds
+[2026-06-17T11:07:24.871+0800] {processor.py:186} INFO - Started process (PID=38800) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:07:24.872+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:07:24.873+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:07:24.873+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:07:24.879+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:07:24.889+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:07:24.889+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:07:24.897+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:07:24.897+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:07:24.911+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.045 seconds
+[2026-06-17T11:08:15.383+0800] {processor.py:186} INFO - Started process (PID=38874) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:08:15.384+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:08:15.385+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:08:15.385+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:08:15.390+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:08:15.400+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:08:15.400+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:08:15.409+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:08:15.409+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:08:15.425+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.045 seconds
+[2026-06-17T11:09:09.232+0800] {processor.py:186} INFO - Started process (PID=38946) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:09:09.234+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:09:09.235+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:09:09.234+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:09:09.240+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:09:09.251+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:09:09.251+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:09:09.259+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:09:09.259+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:09:09.273+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.044 seconds
+[2026-06-17T11:10:00.150+0800] {processor.py:186} INFO - Started process (PID=39010) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:10:00.152+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:10:00.152+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:10:00.152+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:10:00.158+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:10:00.168+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:10:00.168+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:10:00.175+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:10:00.175+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:10:00.190+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.044 seconds
+[2026-06-17T11:10:56.198+0800] {processor.py:186} INFO - Started process (PID=39088) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:10:56.214+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:10:56.215+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:10:56.215+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:10:56.224+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:10:56.239+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:10:56.239+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:10:56.251+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:10:56.251+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:10:56.282+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.089 seconds
+[2026-06-17T11:11:52.186+0800] {processor.py:186} INFO - Started process (PID=39163) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:11:52.187+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:11:52.189+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:11:52.188+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:11:52.198+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:11:52.225+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:11:52.224+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:11:52.241+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:11:52.241+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:11:52.269+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.092 seconds
+[2026-06-17T11:12:49.490+0800] {processor.py:186} INFO - Started process (PID=39231) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:12:49.492+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:12:49.493+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:12:49.492+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:12:49.501+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:12:49.515+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:12:49.515+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:12:49.526+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:12:49.525+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:12:49.545+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.060 seconds
+[2026-06-17T11:13:51.329+0800] {processor.py:186} INFO - Started process (PID=39323) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:13:51.354+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:13:51.356+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:13:51.355+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:13:51.367+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:13:51.395+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:13:51.394+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:13:51.416+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:13:51.416+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:13:51.455+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.131 seconds
+[2026-06-17T11:14:53.408+0800] {processor.py:186} INFO - Started process (PID=39415) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:14:53.432+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:14:53.433+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:14:53.433+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:14:53.441+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:14:53.459+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:14:53.459+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:14:53.471+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:14:53.471+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:14:53.490+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.086 seconds
+[2026-06-17T11:15:48.343+0800] {processor.py:186} INFO - Started process (PID=39510) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:15:48.345+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:15:48.347+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:15:48.346+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:15:48.359+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:15:48.379+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:15:48.379+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:15:48.394+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:15:48.393+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:15:48.417+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.079 seconds
+[2026-06-17T11:16:49.018+0800] {processor.py:186} INFO - Started process (PID=39581) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:16:49.020+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:16:49.021+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:16:49.021+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:16:49.030+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:16:49.044+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:16:49.044+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:16:49.057+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:16:49.057+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:16:49.082+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.068 seconds
+[2026-06-17T11:17:48.559+0800] {processor.py:186} INFO - Started process (PID=39659) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:17:48.561+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:17:48.562+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:17:48.561+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:17:48.572+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:17:48.587+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:17:48.587+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:17:48.599+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:17:48.599+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:17:48.633+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.079 seconds
+[2026-06-17T11:18:46.405+0800] {processor.py:186} INFO - Started process (PID=39749) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:18:46.408+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:18:46.409+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:18:46.409+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:18:46.420+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:18:46.438+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:18:46.437+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:18:46.450+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:18:46.450+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:18:46.484+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.085 seconds
+[2026-06-17T11:19:44.076+0800] {processor.py:186} INFO - Started process (PID=39822) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:19:44.087+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:19:44.090+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:19:44.089+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:19:44.104+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:19:44.124+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:19:44.124+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:19:44.140+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:19:44.137+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:19:44.174+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.104 seconds
+[2026-06-17T11:20:45.284+0800] {processor.py:186} INFO - Started process (PID=39913) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:20:45.308+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:20:45.310+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:20:45.309+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:20:45.320+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:20:45.339+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:20:45.338+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:20:45.353+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:20:45.353+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:20:45.386+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.115 seconds
+[2026-06-17T11:21:42.796+0800] {processor.py:186} INFO - Started process (PID=39987) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:21:42.822+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:21:42.824+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:21:42.824+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:21:42.837+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:21:42.861+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:21:42.861+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:21:42.875+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:21:42.874+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:21:42.907+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.120 seconds
+[2026-06-17T11:22:39.121+0800] {processor.py:186} INFO - Started process (PID=40073) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:22:39.146+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:22:39.147+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:22:39.147+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:22:39.163+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:22:39.186+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:22:39.186+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:22:39.202+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:22:39.201+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:22:39.234+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.119 seconds
+[2026-06-17T11:23:38.989+0800] {processor.py:186} INFO - Started process (PID=40163) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:23:39.014+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:23:39.015+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:23:39.015+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:23:39.025+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:23:39.040+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:23:39.040+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:23:39.049+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:23:39.048+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:23:39.079+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.096 seconds
+[2026-06-17T11:24:39.143+0800] {processor.py:186} INFO - Started process (PID=40246) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:24:39.167+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:24:39.169+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:24:39.168+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:24:39.178+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:24:39.201+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:24:39.200+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:24:39.216+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:24:39.216+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:24:39.249+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.113 seconds
+[2026-06-17T11:25:37.807+0800] {processor.py:186} INFO - Started process (PID=40338) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:25:37.809+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:25:37.810+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:25:37.810+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:25:37.821+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:25:37.838+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:25:37.838+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:25:37.853+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:25:37.852+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:25:37.883+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.082 seconds
+[2026-06-17T11:26:38.839+0800] {processor.py:186} INFO - Started process (PID=40415) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:26:38.841+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:26:38.842+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:26:38.842+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:26:38.850+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:26:38.861+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:26:38.861+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:26:38.871+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:26:38.871+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:26:38.891+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.055 seconds
+[2026-06-17T11:27:36.761+0800] {processor.py:186} INFO - Started process (PID=40506) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:27:36.765+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:27:36.766+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:27:36.766+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:27:36.776+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:27:36.794+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:27:36.793+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:27:36.809+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:27:36.809+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:27:36.843+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.088 seconds
+[2026-06-17T11:28:37.776+0800] {processor.py:186} INFO - Started process (PID=40593) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:28:37.801+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:28:37.803+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:28:37.802+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:28:37.818+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:28:37.846+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:28:37.846+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:28:37.864+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:28:37.864+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:28:37.899+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.132 seconds
+[2026-06-17T11:29:41.286+0800] {processor.py:186} INFO - Started process (PID=40679) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:29:41.311+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:29:41.313+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:29:41.312+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:29:41.320+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:29:41.334+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:29:41.334+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:29:41.343+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:29:41.343+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:29:41.365+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.083 seconds
+[2026-06-17T11:30:43.573+0800] {processor.py:186} INFO - Started process (PID=40770) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:30:43.575+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:30:43.577+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:30:43.576+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:30:43.586+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:30:43.603+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:30:43.603+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:30:43.615+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:30:43.615+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:30:43.645+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.077 seconds
+[2026-06-17T11:31:42.221+0800] {processor.py:186} INFO - Started process (PID=40846) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:31:42.245+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:31:42.247+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:31:42.247+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:31:42.256+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:31:42.273+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:31:42.273+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:31:42.288+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:31:42.288+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:31:42.318+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.103 seconds
+[2026-06-17T11:32:40.761+0800] {processor.py:186} INFO - Started process (PID=40933) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:32:40.764+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:32:40.765+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:32:40.765+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:32:40.775+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:32:40.793+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:32:40.793+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:32:40.807+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:32:40.807+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:32:40.841+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.085 seconds
+[2026-06-17T11:33:40.101+0800] {processor.py:186} INFO - Started process (PID=41008) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:33:40.126+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:33:40.128+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:33:40.127+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:33:40.139+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:33:40.154+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:33:40.154+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:33:40.167+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:33:40.166+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:33:40.199+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.105 seconds
+[2026-06-17T11:34:40.859+0800] {processor.py:186} INFO - Started process (PID=41087) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:34:40.884+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:34:40.885+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:34:40.885+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:34:40.901+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:34:40.923+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:34:40.923+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:34:40.947+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:34:40.947+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:34:40.989+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.135 seconds
+[2026-06-17T11:35:39.990+0800] {processor.py:186} INFO - Started process (PID=41272) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:35:40.017+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:35:40.021+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:35:40.021+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:35:40.042+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:35:40.094+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:35:40.094+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:35:40.145+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:35:40.144+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:35:40.180+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.196 seconds
+[2026-06-17T11:36:44.404+0800] {processor.py:186} INFO - Started process (PID=41366) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:36:44.406+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:36:44.409+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:36:44.408+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:36:44.422+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:36:44.439+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:36:44.439+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:36:44.456+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:36:44.455+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:36:44.488+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.090 seconds
+[2026-06-17T11:37:45.902+0800] {processor.py:186} INFO - Started process (PID=41646) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:37:45.904+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:37:45.907+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:37:45.906+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:37:45.937+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:37:45.961+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:37:45.961+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:37:45.986+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:37:45.986+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:37:46.026+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.133 seconds
+[2026-06-17T11:38:42.771+0800] {processor.py:186} INFO - Started process (PID=41936) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:38:42.796+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:38:42.797+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:38:42.797+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:38:42.805+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:38:42.821+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:38:42.821+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:38:42.834+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:38:42.834+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:38:42.866+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.100 seconds
+[2026-06-17T11:39:42.184+0800] {processor.py:186} INFO - Started process (PID=42105) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:39:42.190+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:39:42.208+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:39:42.206+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:39:42.231+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:39:42.262+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:39:42.262+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:39:42.277+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:39:42.277+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:39:42.334+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.158 seconds
+[2026-06-17T11:40:43.607+0800] {processor.py:186} INFO - Started process (PID=42421) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:40:43.609+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:40:43.611+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:40:43.610+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:40:43.620+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:40:43.638+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:40:43.638+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:40:43.650+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:40:43.650+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:40:43.673+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.071 seconds
+[2026-06-17T11:41:43.262+0800] {processor.py:186} INFO - Started process (PID=42529) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:41:43.288+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:41:43.290+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:41:43.289+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:41:43.299+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:41:43.328+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:41:43.328+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:41:43.340+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:41:43.340+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:41:43.377+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.124 seconds
+[2026-06-17T11:42:39.120+0800] {processor.py:186} INFO - Started process (PID=42965) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:42:39.146+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:42:39.148+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:42:39.147+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:42:39.157+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:42:39.175+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:42:39.175+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:42:39.191+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:42:39.191+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:42:39.226+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.111 seconds
+[2026-06-17T11:43:39.936+0800] {processor.py:186} INFO - Started process (PID=43270) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:43:39.938+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:43:39.940+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:43:39.939+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:43:39.957+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:43:39.976+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:43:39.976+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:43:39.994+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:43:39.994+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:43:40.034+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.116 seconds
+[2026-06-17T11:44:42.306+0800] {processor.py:186} INFO - Started process (PID=43678) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:44:42.330+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:44:42.331+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:44:42.331+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:44:42.343+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:44:42.371+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:44:42.370+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:44:42.391+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:44:42.391+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:44:42.434+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.133 seconds
+[2026-06-17T11:45:44.602+0800] {processor.py:186} INFO - Started process (PID=43898) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:45:44.604+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:45:44.605+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:45:44.605+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:45:44.615+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:45:44.629+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:45:44.629+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:45:44.639+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:45:44.639+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:45:44.667+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.069 seconds
+[2026-06-17T11:46:47.627+0800] {processor.py:186} INFO - Started process (PID=44223) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:46:47.651+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:46:47.653+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:46:47.652+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:46:47.672+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:46:47.717+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:46:47.717+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:46:47.738+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:46:47.737+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:46:47.775+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.163 seconds
+[2026-06-17T11:47:48.150+0800] {processor.py:186} INFO - Started process (PID=44301) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:47:48.174+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:47:48.176+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:47:48.175+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:47:48.186+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:47:48.203+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:47:48.202+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:47:48.217+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:47:48.216+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:47:48.249+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.106 seconds
+[2026-06-17T11:48:48.040+0800] {processor.py:186} INFO - Started process (PID=44380) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:48:48.065+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:48:48.067+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:48:48.067+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:48:48.080+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:48:48.096+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:48:48.096+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:48:48.110+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:48:48.110+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:48:48.143+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.109 seconds
+[2026-06-17T11:49:50.232+0800] {processor.py:186} INFO - Started process (PID=44450) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:49:50.257+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:49:50.258+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:49:50.258+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:49:50.269+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:49:50.285+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:49:50.285+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:49:50.297+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:49:50.297+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:49:50.339+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.114 seconds
+[2026-06-17T11:50:54.497+0800] {processor.py:186} INFO - Started process (PID=44528) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:50:54.521+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:50:54.523+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:50:54.523+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:50:54.533+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:50:54.550+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:50:54.549+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:50:54.566+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:50:54.566+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:50:54.598+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.107 seconds
+[2026-06-17T11:51:57.929+0800] {processor.py:186} INFO - Started process (PID=44603) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:51:57.953+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:51:57.955+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:51:57.954+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:51:57.965+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:51:57.981+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:51:57.981+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:51:57.997+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:51:57.997+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:51:58.030+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.107 seconds
+[2026-06-17T11:53:01.979+0800] {processor.py:186} INFO - Started process (PID=44687) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:53:01.981+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:53:01.982+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:53:01.982+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:53:01.994+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:53:02.010+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:53:02.010+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:53:02.022+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:53:02.022+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:53:02.059+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.086 seconds
+[2026-06-17T11:54:03.750+0800] {processor.py:186} INFO - Started process (PID=44779) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:54:03.752+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:54:03.753+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:54:03.753+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:54:03.763+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:54:03.779+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:54:03.779+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:54:03.791+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:54:03.791+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:54:03.822+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.078 seconds
+[2026-06-17T11:55:08.399+0800] {processor.py:186} INFO - Started process (PID=44863) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:55:08.400+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:55:08.402+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:55:08.401+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:55:08.423+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:55:08.460+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:55:08.460+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:55:08.485+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:55:08.484+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:55:08.515+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.133 seconds
+[2026-06-17T11:56:12.145+0800] {processor.py:186} INFO - Started process (PID=44954) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:56:12.169+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:56:12.171+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:56:12.170+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:56:12.181+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:56:12.200+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:56:12.199+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:56:12.214+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:56:12.213+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:56:12.254+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.114 seconds
+[2026-06-17T11:57:24.432+0800] {processor.py:186} INFO - Started process (PID=45045) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:57:24.457+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:57:24.459+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:57:24.459+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:57:24.470+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:57:24.488+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:57:24.487+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:57:24.502+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:57:24.501+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:57:24.536+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.112 seconds
+[2026-06-17T11:58:22.289+0800] {processor.py:186} INFO - Started process (PID=45116) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:58:22.314+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:58:22.316+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:58:22.315+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:58:22.325+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:58:22.345+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:58:22.345+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:58:22.358+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:58:22.358+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:58:22.391+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.109 seconds
+[2026-06-17T11:59:24.634+0800] {processor.py:186} INFO - Started process (PID=45205) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:59:24.658+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T11:59:24.659+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:59:24.659+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:59:24.671+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T11:59:24.690+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:59:24.690+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T11:59:24.704+0800] {logging_mixin.py:190} INFO - [2026-06-17T11:59:24.704+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T11:59:24.739+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.111 seconds
+[2026-06-17T12:00:31.422+0800] {processor.py:186} INFO - Started process (PID=45310) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:00:31.424+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T12:00:31.425+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:00:31.425+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:00:31.437+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:00:31.454+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:00:31.454+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:00:31.467+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:00:31.466+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T12:00:31.496+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.080 seconds
+[2026-06-17T12:01:42.422+0800] {processor.py:186} INFO - Started process (PID=45407) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:01:42.433+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T12:01:42.434+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:01:42.434+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:01:42.444+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:01:42.460+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:01:42.459+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:01:42.471+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:01:42.471+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T12:01:42.503+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.086 seconds
+[2026-06-17T12:02:44.644+0800] {processor.py:186} INFO - Started process (PID=45498) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:02:44.670+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T12:02:44.671+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:02:44.671+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:02:44.683+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:02:44.703+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:02:44.703+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:02:44.716+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:02:44.716+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T12:02:44.749+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.110 seconds
+[2026-06-17T12:03:45.010+0800] {processor.py:186} INFO - Started process (PID=45581) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:03:45.013+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T12:03:45.014+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:03:45.013+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:03:45.023+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:03:45.040+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:03:45.040+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:03:45.056+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:03:45.055+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T12:03:45.087+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.083 seconds
+[2026-06-17T12:04:44.396+0800] {processor.py:186} INFO - Started process (PID=45662) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:04:44.421+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T12:04:44.422+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:04:44.422+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:04:44.434+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:04:44.450+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:04:44.450+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:04:44.462+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:04:44.461+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T12:04:44.493+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.103 seconds
+[2026-06-17T12:05:43.904+0800] {processor.py:186} INFO - Started process (PID=45803) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:05:43.929+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T12:05:43.930+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:05:43.930+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:05:43.941+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:05:43.960+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:05:43.960+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:05:43.974+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:05:43.974+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T12:05:44.022+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.133 seconds
+[2026-06-17T12:06:44.811+0800] {processor.py:186} INFO - Started process (PID=45871) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:06:44.836+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T12:06:44.838+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:06:44.837+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:06:44.848+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:06:44.866+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:06:44.865+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:06:44.880+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:06:44.880+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T12:06:44.913+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.107 seconds
+[2026-06-17T12:07:43.296+0800] {processor.py:186} INFO - Started process (PID=45945) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:07:43.320+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T12:07:43.322+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:07:43.321+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:07:43.333+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:07:43.353+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:07:43.353+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:07:43.366+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:07:43.366+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T12:07:43.401+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.112 seconds
+[2026-06-17T12:08:43.489+0800] {processor.py:186} INFO - Started process (PID=46028) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:08:43.492+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T12:08:43.496+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:08:43.493+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:08:43.505+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:08:43.524+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:08:43.524+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:08:43.538+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:08:43.537+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T12:08:43.571+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.088 seconds
+[2026-06-17T12:09:47.358+0800] {processor.py:186} INFO - Started process (PID=46111) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:09:47.382+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T12:09:47.384+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:09:47.383+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:09:47.399+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:09:47.418+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:09:47.418+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:09:47.430+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:09:47.430+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T12:09:47.460+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.109 seconds
+[2026-06-17T12:10:51.215+0800] {processor.py:186} INFO - Started process (PID=46204) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:10:51.218+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T12:10:51.221+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:10:51.221+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:10:51.233+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:10:51.252+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:10:51.251+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:10:51.266+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:10:51.266+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T12:10:51.295+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.085 seconds
+[2026-06-17T12:11:53.565+0800] {processor.py:186} INFO - Started process (PID=46286) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:11:53.590+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T12:11:53.591+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:11:53.590+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:11:53.599+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:11:53.617+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:11:53.617+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:11:53.629+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:11:53.628+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T12:11:53.650+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.091 seconds
+[2026-06-17T12:12:49.084+0800] {processor.py:186} INFO - Started process (PID=46378) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:12:49.085+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T12:12:49.086+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:12:49.086+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:12:49.095+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:12:49.107+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:12:49.107+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:12:49.115+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:12:49.115+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T12:12:49.131+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.051 seconds
+[2026-06-17T12:13:40.994+0800] {processor.py:186} INFO - Started process (PID=46456) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:13:41.012+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T12:13:41.013+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:13:41.013+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:13:41.019+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:13:41.030+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:13:41.030+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:13:41.039+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:13:41.039+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T12:13:41.058+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.069 seconds
+[2026-06-17T12:14:32.494+0800] {processor.py:186} INFO - Started process (PID=46572) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:14:32.519+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T12:14:32.521+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:14:32.520+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:14:32.543+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:14:32.579+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:14:32.578+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:14:32.597+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:14:32.596+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T12:14:32.620+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.133 seconds
+[2026-06-17T12:15:26.606+0800] {processor.py:186} INFO - Started process (PID=46644) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:15:26.618+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T12:15:26.620+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:15:26.620+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:15:26.632+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:15:26.650+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:15:26.650+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:15:26.666+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:15:26.666+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T12:15:26.705+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.104 seconds
+[2026-06-17T12:16:26.921+0800] {processor.py:186} INFO - Started process (PID=46711) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:16:26.923+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T12:16:26.925+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:16:26.924+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:16:26.938+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:16:26.955+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:16:26.954+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:16:26.968+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:16:26.968+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T12:16:27.002+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.088 seconds
+[2026-06-17T12:17:29.139+0800] {processor.py:186} INFO - Started process (PID=46805) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:17:29.165+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T12:17:29.166+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:17:29.166+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:17:29.176+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:17:29.207+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:17:29.207+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:17:29.219+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:17:29.218+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T12:17:29.249+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.115 seconds
+[2026-06-17T12:18:27.405+0800] {processor.py:186} INFO - Started process (PID=46948) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:18:27.407+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T12:18:27.408+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:18:27.408+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:18:27.417+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:18:27.434+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:18:27.434+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:18:27.447+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:18:27.446+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T12:18:27.480+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.081 seconds
+[2026-06-17T12:19:28.638+0800] {processor.py:186} INFO - Started process (PID=47033) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:19:28.663+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T12:19:28.664+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:19:28.664+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:19:28.674+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:19:28.692+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:19:28.691+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:19:28.704+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:19:28.704+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T12:19:28.739+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.107 seconds
+[2026-06-17T12:20:26.537+0800] {processor.py:186} INFO - Started process (PID=47122) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:20:26.539+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T12:20:26.541+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:20:26.540+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:20:26.555+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:20:26.576+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:20:26.576+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:20:26.591+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:20:26.591+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T12:20:26.621+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.095 seconds
+[2026-06-17T12:21:23.470+0800] {processor.py:186} INFO - Started process (PID=47195) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:21:23.472+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T12:21:23.474+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:21:23.473+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:21:23.485+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:21:23.502+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:21:23.502+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:21:23.515+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:21:23.514+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T12:21:23.546+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.082 seconds
+[2026-06-17T12:22:19.330+0800] {processor.py:186} INFO - Started process (PID=47304) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:22:19.348+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T12:22:19.350+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:22:19.349+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:22:19.359+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:22:19.381+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:22:19.381+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:22:19.395+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:22:19.395+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T12:22:19.426+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.102 seconds
+[2026-06-17T12:23:16.684+0800] {processor.py:186} INFO - Started process (PID=47377) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:23:16.687+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T12:23:16.690+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:23:16.689+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:23:16.715+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:23:16.749+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:23:16.749+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:23:16.770+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:23:16.770+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T12:23:16.807+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.134 seconds
+[2026-06-17T12:24:16.057+0800] {processor.py:186} INFO - Started process (PID=47446) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:24:16.060+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T12:24:16.062+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:24:16.062+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:24:16.073+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:24:16.093+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:24:16.093+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:24:16.106+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:24:16.106+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T12:24:16.141+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.091 seconds
+[2026-06-17T12:25:12.745+0800] {processor.py:186} INFO - Started process (PID=47512) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:25:12.771+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T12:25:12.773+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:25:12.772+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:25:12.782+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:25:12.795+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:25:12.795+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:25:12.807+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:25:12.806+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T12:25:12.843+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.109 seconds
+[2026-06-17T12:26:09.027+0800] {processor.py:186} INFO - Started process (PID=47589) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:26:09.051+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T12:26:09.053+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:26:09.053+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:26:09.065+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:26:09.083+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:26:09.083+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:26:09.098+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:26:09.098+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T12:26:09.136+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.116 seconds
+[2026-06-17T12:27:03.773+0800] {processor.py:186} INFO - Started process (PID=47661) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:27:03.798+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T12:27:03.799+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:27:03.799+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:27:03.810+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:27:03.852+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:27:03.841+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:27:03.888+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:27:03.888+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T12:27:03.927+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.159 seconds
+[2026-06-17T12:28:01.258+0800] {processor.py:186} INFO - Started process (PID=47737) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:28:01.260+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T12:28:01.261+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:28:01.261+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:28:01.270+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:28:01.287+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:28:01.287+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:28:01.298+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:28:01.298+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T12:28:01.319+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.066 seconds
+[2026-06-17T12:28:57.338+0800] {processor.py:186} INFO - Started process (PID=47814) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:28:57.363+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T12:28:57.365+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:28:57.365+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:28:57.375+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:28:57.401+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:28:57.401+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:28:57.419+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:28:57.419+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T12:28:57.446+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.115 seconds
+[2026-06-17T12:29:56.924+0800] {processor.py:186} INFO - Started process (PID=47882) to work on /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:29:56.949+0800] {processor.py:914} INFO - Processing file /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-06-17T12:29:56.950+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:29:56.950+0800] {dagbag.py:588} INFO - Filling up the DagBag from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:29:56.961+0800] {processor.py:925} INFO - DAG(s) 'example_task_group' retrieved from /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-06-17T12:29:56.980+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:29:56.979+0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-17T12:29:56.994+0800] {logging_mixin.py:190} INFO - [2026-06-17T12:29:56.994+0800] {dag.py:4180} INFO - Setting next_dagrun for example_task_group to None, run_after=None
+[2026-06-17T12:29:57.030+0800] {processor.py:208} INFO - Processing /home/kulolo/miniconda3/envs/airflow/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.110 seconds

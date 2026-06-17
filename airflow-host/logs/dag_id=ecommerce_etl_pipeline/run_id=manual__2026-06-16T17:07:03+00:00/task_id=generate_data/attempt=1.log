@@ -1,0 +1,31 @@
+[2026-06-17T01:16:00.376+0800] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-06-17T01:16:00.390+0800] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: ecommerce_etl_pipeline.generate_data manual__2026-06-16T17:07:03+00:00 [queued]>
+[2026-06-17T01:16:00.402+0800] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: ecommerce_etl_pipeline.generate_data manual__2026-06-16T17:07:03+00:00 [queued]>
+[2026-06-17T01:16:00.403+0800] {taskinstance.py:2867} INFO - Starting attempt 1 of 2
+[2026-06-17T01:16:00.418+0800] {taskinstance.py:2890} INFO - Executing <Task(BashOperator): generate_data> on 2026-06-16 17:07:03+00:00
+[2026-06-17T01:16:00.421+0800] {standard_task_runner.py:72} INFO - Started process 35005 to run task
+[2026-06-17T01:16:00.423+0800] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'ecommerce_etl_pipeline', 'generate_data', 'manual__2026-06-16T17:07:03+00:00', '--job-id', '7', '--raw', '--subdir', 'DAGS_FOLDER/etl_pipeline.py', '--cfg-path', '/tmp/tmpublw0cp9']
+[2026-06-17T01:16:00.424+0800] {standard_task_runner.py:105} INFO - Job 7: Subtask generate_data
+[2026-06-17T01:16:00.462+0800] {task_command.py:467} INFO - Running <TaskInstance: ecommerce_etl_pipeline.generate_data manual__2026-06-16T17:07:03+00:00 [running]> on host LAPTOP-LM30PIHT.localdomain
+[2026-06-17T01:16:00.513+0800] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='bigdata-learner' AIRFLOW_CTX_DAG_ID='ecommerce_etl_pipeline' AIRFLOW_CTX_TASK_ID='generate_data' AIRFLOW_CTX_EXECUTION_DATE='2026-06-16T17:07:03+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-06-16T17:07:03+00:00'
+[2026-06-17T01:16:00.513+0800] {logging_mixin.py:190} INFO - Task instance is in running state
+[2026-06-17T01:16:00.514+0800] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2026-06-17T01:16:00.514+0800] {logging_mixin.py:190} INFO - Current task name:generate_data state:running start_date:2026-06-16 17:16:00.391235+00:00
+[2026-06-17T01:16:00.514+0800] {logging_mixin.py:190} INFO - Dag name:ecommerce_etl_pipeline and current dag run status:running
+[2026-06-17T01:16:00.514+0800] {taskinstance.py:732} INFO - ::endgroup::
+[2026-06-17T01:16:00.514+0800] {subprocess.py:78} INFO - Tmp dir root location: /tmp
+[2026-06-17T01:16:00.515+0800] {subprocess.py:88} INFO - Running command: ['/usr/bin/bash', '-c', '\n            echo "[$(date)] Generating 5000 events to Kafka..."\n            /opt/conda/bin/python3 /opt/airflow/scripts/data_generator.py kafka                 --count 5000                 --bootstrap-server kafka:9092                 --topic events                 --rate 500\n            echo "[$(date)] Done - 5000 events sent."\n        ']
+[2026-06-17T01:16:00.519+0800] {subprocess.py:99} INFO - Output:
+[2026-06-17T01:16:00.526+0800] {subprocess.py:106} INFO - [Wed Jun 17 01:16:00 CST 2026] Generating 5000 events to Kafka...
+[2026-06-17T01:16:00.530+0800] {subprocess.py:106} INFO - /usr/bin/bash: line 3: /opt/conda/bin/python3: No such file or directory
+[2026-06-17T01:16:00.532+0800] {subprocess.py:106} INFO - [Wed Jun 17 01:16:00 CST 2026] Done - 5000 events sent.
+[2026-06-17T01:16:00.533+0800] {subprocess.py:110} INFO - Command exited with return code 0
+[2026-06-17T01:16:00.553+0800] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-06-17T01:16:00.553+0800] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=ecommerce_etl_pipeline, task_id=generate_data, run_id=manual__2026-06-16T17:07:03+00:00, execution_date=20260616T170703, start_date=20260616T171600, end_date=20260616T171600
+[2026-06-17T01:16:00.573+0800] {logging_mixin.py:190} INFO - Task instance in success state
+[2026-06-17T01:16:00.573+0800] {logging_mixin.py:190} INFO -  Previous state of the Task instance: running
+[2026-06-17T01:16:00.573+0800] {logging_mixin.py:190} INFO - Dag name:ecommerce_etl_pipeline queued_at:2026-06-16 17:07:03.732857+00:00
+[2026-06-17T01:16:00.573+0800] {logging_mixin.py:190} INFO - Task hostname:LAPTOP-LM30PIHT.localdomain operator:BashOperator
+[2026-06-17T01:16:00.596+0800] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-06-17T01:16:00.616+0800] {taskinstance.py:3901} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-06-17T01:16:00.624+0800] {local_task_job_runner.py:245} INFO - ::endgroup::
