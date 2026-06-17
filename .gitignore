@@ -1,0 +1,41 @@
+# Data files
+data/events*.csv
+data/reports/
+data/reports_history/
+data/chroma_reports/
+data/streaming_events/
+data/_checkpoint/
+
+# Derby leftovers
+metastore_db/
+derby.log
+
+# Kafka
+kafka/
+kafka-logs/
+
+# Airflow
+airflow-host/
+airflow/
+airflow-data/
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.eggs/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Docker volumes
+pg-data/
+hdfs-data/
+mysql-data/
+redis-data/
+
+# Environment
+.env
+*.log
