@@ -1,0 +1,6 @@
+# Airflow 调度器（需 Python 3.12 独立环境）
+# conda create -n airflow python=3.12
+# conda activate airflow
+# pip install -r requirements-airflow.txt
+
+apache-airflow==2.10.5
